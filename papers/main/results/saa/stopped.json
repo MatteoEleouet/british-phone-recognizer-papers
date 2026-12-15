@@ -1,0 +1,146 @@
+{
+ "runs": {
+  "base": "base",
+  "limited": "k-plain-a3m-cl11-s0@a3-9-16",
+  "free": "k-plain-cl11-s0",
+  "stopped": "k-plain-stop-cl11-s0"
+ },
+ "native validation PER (best_val_per)": {
+  "limited": 0.12646,
+  "free": 0.06301,
+  "stopped": 0.11719
+ },
+ "AUC": {
+  "base": {
+   "L2-ARCTIC": [
+    0.7867,
+    0.7355,
+    0.827
+   ],
+   "new learners": [
+    0.7846,
+    0.7617,
+    0.8049
+   ]
+  },
+  "limited": {
+   "L2-ARCTIC": [
+    0.7864,
+    0.7427,
+    0.8209
+   ],
+   "new learners": [
+    0.7711,
+    0.7465,
+    0.7922
+   ]
+  },
+  "free": {
+   "L2-ARCTIC": [
+    0.7448,
+    0.6955,
+    0.7844
+   ],
+   "new learners": [
+    0.7479,
+    0.7237,
+    0.7716
+   ]
+  },
+  "stopped": {
+   "L2-ARCTIC": [
+    0.7735,
+    0.7225,
+    0.8153
+   ],
+   "new learners": [
+    0.7763,
+    0.751,
+    0.7958
+   ]
+  }
+ },
+ "minus": {
+  "stopped - limited": {
+   "L2-ARCTIC": [
+    -0.0129,
+    -0.0283,
+    -0.0004
+   ],
+   "new learners": [
+    0.0052,
+    -0.0085,
+    0.0178
+   ]
+  },
+  "stopped - base": {
+   "L2-ARCTIC": [
+    -0.0132,
+    -0.0198,
+    -0.0071
+   ],
+   "new learners": [
+    -0.0083,
+    -0.0155,
+    -0.0028
+   ]
+  },
+  "stopped - free": {
+   "L2-ARCTIC": [
+    0.0287,
+    0.0189,
+    0.0373
+   ],
+   "new learners": [
+    0.0285,
+    0.0181,
+    0.0366
+   ]
+  },
+  "limited - base": {
+   "L2-ARCTIC": [
+    -0.0003,
+    -0.0129,
+    0.0151
+   ],
+   "new learners": [
+    -0.0135,
+    -0.0248,
+    -0.0022
+   ]
+  },
+  "free - base": {
+   "L2-ARCTIC": [
+    -0.0419,
+    -0.0527,
+    -0.0298
+   ],
+   "new learners": [
+    -0.0367,
+    -0.0486,
+    -0.0241
+   ]
+  },
+  "limited - free": {
+   "L2-ARCTIC": [
+    0.0416,
+    0.0289,
+    0.0552
+   ],
+   "new learners": [
+    0.0233,
+    0.0066,
+    0.0396
+   ]
+  }
+ },
+ "stop": {
+  "stopped_at_step": 100,
+  "val_per": 0.11719,
+  "stop_at_per": 0.12646
+ },
+ "predictions": {
+  "1. a(stop) - a(limited) within +-0.010 on both corpora (point estimates)": false,
+  "2. the stopped run is not above the base on L2-ARCTIC (interval includes or is below zero)": true
+ }
+}

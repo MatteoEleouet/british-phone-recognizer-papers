@@ -1,0 +1,22 @@
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Output & MCC (canonical phones) & NEC$_b$ & NEC$_2$ & Insertion rate (\%) \\
+\midrule
+Released hypotheses & \val{ko.rel.mcc} & \val{ko.rel.necb} & \val{ko.rel.nec2} & \val{ko.rel.ins.v} \\
+Retrieval, re-implemented & \val{ko.retr.mcc} & \val{ko.retr.necb} & \val{ko.retr.nec2} & \val{ko.retr.ins.v} \\
+Base recognizer & \val{ko.base.mcc} & \val{ko.base.necb} & \val{ko.base.nec2} & \val{ko.base.ins.v} \\
+Other learners' errors & \val{ko.text.mcc} & \val{ko.text.necb} & \val{ko.text.nec2} & \val{ko.text.ins.v} \\
+Phone prior & \val{ko.prior.mcc} & \val{ko.prior.necb} & \val{ko.prior.nec2} & \val{ko.prior.ins.v} \\
+Base, 1 random phone added & \val{ko.rand1.mcc} & \val{ko.rand1.necb} & \val{ko.rand1.nec2} & \val{ko.rand1.ins.v} \\
+All 39 phones at each place & \val{ko.all.mcc} & \val{ko.all.necb} & \val{ko.all.nec2} & \val{ko.all.ins.v} \\
+Empty output & \val{ko.empty.mcc} & \val{ko.empty.necb} & \val{ko.empty.nec2} & \val{ko.empty.ins.v} \\
+Oracle & \val{ko.oracle.mcc} & \val{ko.oracle.necb} & \val{ko.oracle.nec2} & \val{ko.oracle.ins.v} \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Paired differences, same resamplings}} \\
+Base $+$ 1 random phone $-$ base & \val{k.rand1-base.mcc} & \val{k.rand1-base.necb} & \val{k.rand1-base.nec2} & \\
+Released $-$ other learners' errors & \val{k.rel-text.mcc} & \val{k.rel-text.necb} & \val{k.rel-text.nec2} & \\
+Released $-$ phone prior & \val{k.rel-prior.mcc} & \val{k.rel-prior.necb} & \val{k.rel-prior.nec2} & \\
+Released $-$ base & \val{k.rel-base.mcc} & \val{k.rel-base.necb} & \val{k.rel-base.nec2} & \\
+Retrieval $-$ released & \val{k.retr-rel.mcc} & \val{k.retr-rel.necb} & \val{k.retr-rel.nec2} & \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,3293 @@
+{
+ "arms": {
+  "base": {
+   "runs": [
+    "base"
+   ],
+   "AUC reliable": [
+    0.784202,
+    0.720141,
+    0.826936
+   ],
+   "AUC contrasts": [
+    0.850035,
+    0.788706,
+    0.898579
+   ],
+   "AUC taught phones": [
+    0.800653,
+    0.727063,
+    0.860295
+   ],
+   "AUC other phones": [
+    0.74128,
+    0.64005,
+    0.806158
+   ],
+   "AUC L2-ARCTIC": [
+    0.786689,
+    0.736348,
+    0.826609
+   ],
+   "errors caught": [
+    0.469894,
+    0.360476,
+    0.56875
+   ],
+   "learners' right units flagged": [
+    0.07598,
+    0.056452,
+    0.098794
+   ],
+   "natives' units flagged": [
+    0.056894,
+    0.036067,
+    0.081396
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.412043,
+    0.297771,
+    0.496903
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.850035,
+     0.786689
+    ]
+   ]
+  },
+  "KoelLabs": {
+   "runs": [
+    "koel"
+   ],
+   "AUC reliable": [
+    0.806716,
+    0.753277,
+    0.844976
+   ],
+   "AUC contrasts": [
+    0.836254,
+    0.768013,
+    0.898123
+   ],
+   "AUC taught phones": [
+    0.815916,
+    0.759212,
+    0.866729
+   ],
+   "AUC other phones": [
+    0.782712,
+    0.658963,
+    0.846942
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.393152,
+    0.293754,
+    0.485132
+   ],
+   "learners' right units flagged": [
+    0.071943,
+    0.053868,
+    0.09275
+   ],
+   "natives' units flagged": [
+    0.053987,
+    0.031968,
+    0.080607
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.317591,
+    0.224686,
+    0.410762
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.836254,
+     NaN
+    ]
+   ]
+  },
+  "KoelLabs + base": {
+   "runs": [
+    "koel+base"
+   ],
+   "AUC reliable": [
+    0.815314,
+    0.759066,
+    0.853576
+   ],
+   "AUC contrasts": [
+    0.859862,
+    0.797481,
+    0.914572
+   ],
+   "AUC taught phones": [
+    0.825017,
+    0.760771,
+    0.879089
+   ],
+   "AUC other phones": [
+    0.789998,
+    0.680126,
+    0.846891
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.459268,
+    0.352164,
+    0.554102
+   ],
+   "learners' right units flagged": [
+    0.073385,
+    0.054676,
+    0.09479
+   ],
+   "natives' units flagged": [
+    0.057724,
+    0.034205,
+    0.087034
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.394333,
+    0.293534,
+    0.494131
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.859862,
+     NaN
+    ]
+   ]
+  },
+  "L2-ARCTIC only (r11)": {
+   "runs": [
+    "r11-lpft-l2a-only"
+   ],
+   "AUC reliable": [
+    0.782959,
+    0.719011,
+    0.830013
+   ],
+   "AUC contrasts": [
+    0.859813,
+    0.790482,
+    0.916281
+   ],
+   "AUC taught phones": [
+    0.805104,
+    0.736239,
+    0.867899
+   ],
+   "AUC other phones": [
+    0.725179,
+    0.622689,
+    0.789461
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.40732,
+    0.296918,
+    0.512035
+   ],
+   "learners' right units flagged": [
+    0.066321,
+    0.049092,
+    0.086433
+   ],
+   "natives' units flagged": [
+    0.059385,
+    0.037398,
+    0.084509
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.357733,
+    0.238682,
+    0.467107
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.859813,
+     NaN
+    ]
+   ]
+  },
+  "neutral 1.5 h": {
+   "runs": [
+    "k-neutral-cl1-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06631
+   ],
+   "AUC reliable": [
+    0.749696,
+    0.69259,
+    0.796659
+   ],
+   "AUC contrasts": [
+    0.801919,
+    0.72082,
+    0.877551
+   ],
+   "AUC taught phones": [
+    0.767151,
+    0.706288,
+    0.831342
+   ],
+   "AUC other phones": [
+    0.704155,
+    0.603738,
+    0.770315
+   ],
+   "AUC L2-ARCTIC": [
+    0.741298,
+    0.690853,
+    0.782607
+   ],
+   "errors caught": [
+    0.459268,
+    0.365866,
+    0.553221
+   ],
+   "learners' right units flagged": [
+    0.109429,
+    0.086522,
+    0.135547
+   ],
+   "natives' units flagged": [
+    0.05814,
+    0.038605,
+    0.080951
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.33294,
+    0.243588,
+    0.42811
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.801919,
+     0.741298
+    ]
+   ]
+  },
+  "synth 1.5 h": {
+   "runs": [
+    "k-synth-cl1-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06893
+   ],
+   "AUC reliable": [
+    0.780357,
+    0.721982,
+    0.824877
+   ],
+   "AUC contrasts": [
+    0.847663,
+    0.780815,
+    0.908239
+   ],
+   "AUC taught phones": [
+    0.807136,
+    0.753158,
+    0.862991
+   ],
+   "AUC other phones": [
+    0.710488,
+    0.611908,
+    0.774895
+   ],
+   "AUC L2-ARCTIC": [
+    0.765557,
+    0.71754,
+    0.804306
+   ],
+   "errors caught": [
+    0.541913,
+    0.444432,
+    0.635608
+   ],
+   "learners' right units flagged": [
+    0.126298,
+    0.099848,
+    0.155866
+   ],
+   "natives' units flagged": [
+    0.059801,
+    0.037827,
+    0.083373
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.378985,
+    0.278307,
+    0.480454
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.847663,
+     0.765557
+    ]
+   ]
+  },
+  "neutral 2.82 h": {
+   "runs": [
+    "k-neutral-cl3-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06526
+   ],
+   "AUC reliable": [
+    0.756357,
+    0.698691,
+    0.800596
+   ],
+   "AUC contrasts": [
+    0.809983,
+    0.731818,
+    0.881964
+   ],
+   "AUC taught phones": [
+    0.774349,
+    0.712242,
+    0.836131
+   ],
+   "AUC other phones": [
+    0.709416,
+    0.609018,
+    0.770482
+   ],
+   "AUC L2-ARCTIC": [
+    0.744053,
+    0.693864,
+    0.784751
+   ],
+   "errors caught": [
+    0.475797,
+    0.381885,
+    0.561166
+   ],
+   "learners' right units flagged": [
+    0.117935,
+    0.093967,
+    0.146291
+   ],
+   "natives' units flagged": [
+    0.064784,
+    0.042733,
+    0.089932
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.317591,
+    0.232367,
+    0.40358
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.809983,
+     0.744053
+    ]
+   ]
+  },
+  "synth 2.82 h": {
+   "runs": [
+    "k-synth-cl3-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06818
+   ],
+   "AUC reliable": [
+    0.780918,
+    0.721021,
+    0.82549
+   ],
+   "AUC contrasts": [
+    0.852273,
+    0.785595,
+    0.909418
+   ],
+   "AUC taught phones": [
+    0.806245,
+    0.745365,
+    0.863235
+   ],
+   "AUC other phones": [
+    0.714836,
+    0.610407,
+    0.779132
+   ],
+   "AUC L2-ARCTIC": [
+    0.768069,
+    0.720981,
+    0.806555
+   ],
+   "errors caught": [
+    0.531287,
+    0.425781,
+    0.627417
+   ],
+   "learners' right units flagged": [
+    0.126874,
+    0.101421,
+    0.155221
+   ],
+   "natives' units flagged": [
+    0.061877,
+    0.039514,
+    0.087609
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.368359,
+    0.266954,
+    0.468371
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.852273,
+     0.768069
+    ]
+   ]
+  },
+  "neutral 5.47 h": {
+   "runs": [
+    "k-neutral-cl5-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06613
+   ],
+   "AUC reliable": [
+    0.751874,
+    0.693153,
+    0.79771
+   ],
+   "AUC contrasts": [
+    0.80558,
+    0.727365,
+    0.880041
+   ],
+   "AUC taught phones": [
+    0.769091,
+    0.70992,
+    0.832307
+   ],
+   "AUC other phones": [
+    0.706954,
+    0.600368,
+    0.774912
+   ],
+   "AUC L2-ARCTIC": [
+    0.745511,
+    0.696477,
+    0.786084
+   ],
+   "errors caught": [
+    0.456907,
+    0.361779,
+    0.547096
+   ],
+   "learners' right units flagged": [
+    0.121396,
+    0.096237,
+    0.149681
+   ],
+   "natives' units flagged": [
+    0.062708,
+    0.038855,
+    0.088838
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.322314,
+    0.233634,
+    0.407545
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.80558,
+     0.745511
+    ]
+   ]
+  },
+  "synth 5.47 h": {
+   "runs": [
+    "k-synth-cl5-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06756
+   ],
+   "AUC reliable": [
+    0.782007,
+    0.723019,
+    0.825015
+   ],
+   "AUC contrasts": [
+    0.850205,
+    0.785992,
+    0.905885
+   ],
+   "AUC taught phones": [
+    0.806999,
+    0.750793,
+    0.861677
+   ],
+   "AUC other phones": [
+    0.716801,
+    0.611883,
+    0.781922
+   ],
+   "AUC L2-ARCTIC": [
+    0.766819,
+    0.721361,
+    0.804775
+   ],
+   "errors caught": [
+    0.558442,
+    0.463368,
+    0.645489
+   ],
+   "learners' right units flagged": [
+    0.133074,
+    0.106858,
+    0.162879
+   ],
+   "natives' units flagged": [
+    0.064369,
+    0.04076,
+    0.090652
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.364817,
+    0.267373,
+    0.461463
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.850205,
+     0.766819
+    ]
+   ]
+  },
+  "neutral 10.87 h": {
+   "runs": [
+    "k-neutral-cl11-s0",
+    "k-neutral-cl11-s1",
+    "k-neutral-cl11-s2"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06289,
+    0.0637,
+    0.06357
+   ],
+   "AUC reliable": [
+    0.758411,
+    0.697547,
+    0.804319
+   ],
+   "AUC contrasts": [
+    0.81276,
+    0.736739,
+    0.884833
+   ],
+   "AUC taught phones": [
+    0.778437,
+    0.716933,
+    0.84328
+   ],
+   "AUC other phones": [
+    0.70616,
+    0.602423,
+    0.772427
+   ],
+   "AUC L2-ARCTIC": [
+    0.74757,
+    0.699733,
+    0.787558
+   ],
+   "errors caught": [
+    0.480126,
+    0.389076,
+    0.566693
+   ],
+   "learners' right units flagged": [
+    0.119617,
+    0.095741,
+    0.146458
+   ],
+   "natives' units flagged": [
+    0.067691,
+    0.046171,
+    0.092544
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.323101,
+    0.235805,
+    0.416436
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.813389,
+     0.747935
+    ],
+    [
+     0.806602,
+     0.746486
+    ],
+    [
+     0.81829,
+     0.74829
+    ]
+   ]
+  },
+  "synth 10.87 h": {
+   "runs": [
+    "k-synth-cl11-s0",
+    "k-synth-cl11-s1",
+    "k-synth-cl11-s2"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06513,
+    0.06625,
+    0.06644
+   ],
+   "AUC reliable": [
+    0.782675,
+    0.722459,
+    0.826662
+   ],
+   "AUC contrasts": [
+    0.849739,
+    0.782942,
+    0.908792
+   ],
+   "AUC taught phones": [
+    0.808589,
+    0.748976,
+    0.866138
+   ],
+   "AUC other phones": [
+    0.715061,
+    0.609831,
+    0.781661
+   ],
+   "AUC L2-ARCTIC": [
+    0.767493,
+    0.722577,
+    0.805269
+   ],
+   "errors caught": [
+    0.541519,
+    0.443176,
+    0.629197
+   ],
+   "learners' right units flagged": [
+    0.131296,
+    0.104788,
+    0.160334
+   ],
+   "natives' units flagged": [
+    0.060908,
+    0.038951,
+    0.08747
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.368752,
+    0.257121,
+    0.463932
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.847505,
+     0.76774
+    ],
+    [
+     0.849293,
+     0.767269
+    ],
+    [
+     0.852419,
+     0.767472
+    ]
+   ]
+  },
+  "wide 10.87 h": {
+   "runs": [
+    "k-wide-cl11-s0",
+    "k-wide-cl11-s1",
+    "k-wide-cl11-s2"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06569,
+    0.06625,
+    0.06582
+   ],
+   "AUC reliable": [
+    0.771959,
+    0.715883,
+    0.816426
+   ],
+   "AUC contrasts": [
+    0.821205,
+    0.752333,
+    0.89186
+   ],
+   "AUC taught phones": [
+    0.78999,
+    0.73448,
+    0.850772
+   ],
+   "AUC other phones": [
+    0.724914,
+    0.615412,
+    0.791139
+   ],
+   "AUC L2-ARCTIC": [
+    0.765099,
+    0.716927,
+    0.80512
+   ],
+   "errors caught": [
+    0.511216,
+    0.414752,
+    0.59851
+   ],
+   "learners' right units flagged": [
+    0.124519,
+    0.098709,
+    0.153225
+   ],
+   "natives' units flagged": [
+    0.0616,
+    0.041527,
+    0.085596
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.347501,
+    0.258657,
+    0.439475
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.82453,
+     0.76481
+    ],
+    [
+     0.819093,
+     0.764667
+    ],
+    [
+     0.819993,
+     0.76582
+    ]
+   ]
+  },
+  "neutral 19.64 h": {
+   "runs": [
+    "k-neutral-cl21-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06544
+   ],
+   "AUC reliable": [
+    0.759498,
+    0.698298,
+    0.806341
+   ],
+   "AUC contrasts": [
+    0.814775,
+    0.736308,
+    0.886281
+   ],
+   "AUC taught phones": [
+    0.777438,
+    0.713503,
+    0.841949
+   ],
+   "AUC other phones": [
+    0.712692,
+    0.606505,
+    0.779967
+   ],
+   "AUC L2-ARCTIC": [
+    0.746037,
+    0.697521,
+    0.785045
+   ],
+   "errors caught": [
+    0.454545,
+    0.3572,
+    0.548425
+   ],
+   "learners' right units flagged": [
+    0.112024,
+    0.089012,
+    0.137984
+   ],
+   "natives' units flagged": [
+    0.057724,
+    0.037022,
+    0.080709
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.321133,
+    0.233888,
+    0.409791
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.814775,
+     0.746037
+    ]
+   ]
+  },
+  "synth 19.64 h": {
+   "runs": [
+    "k-synth-cl21-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06731
+   ],
+   "AUC reliable": [
+    0.779543,
+    0.719532,
+    0.825752
+   ],
+   "AUC contrasts": [
+    0.848162,
+    0.779082,
+    0.908331
+   ],
+   "AUC taught phones": [
+    0.803331,
+    0.743523,
+    0.864218
+   ],
+   "AUC other phones": [
+    0.717476,
+    0.611338,
+    0.785652
+   ],
+   "AUC L2-ARCTIC": [
+    0.768734,
+    0.723329,
+    0.806035
+   ],
+   "errors caught": [
+    0.543093,
+    0.445609,
+    0.631214
+   ],
+   "learners' right units flagged": [
+    0.129325,
+    0.102748,
+    0.157632
+   ],
+   "natives' units flagged": [
+    0.063123,
+    0.041528,
+    0.086959
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.367178,
+    0.260741,
+    0.472068
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.848162,
+     0.768734
+    ]
+   ]
+  },
+  "plain 10.87 h": {
+   "runs": [
+    "k-plain-cl11-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06301
+   ],
+   "AUC reliable": [
+    0.753162,
+    0.695103,
+    0.797981
+   ],
+   "AUC contrasts": [
+    0.806638,
+    0.732816,
+    0.880109
+   ],
+   "AUC taught phones": [
+    0.771336,
+    0.707782,
+    0.8321
+   ],
+   "AUC other phones": [
+    0.705743,
+    0.604044,
+    0.771448
+   ],
+   "AUC L2-ARCTIC": [
+    0.744797,
+    0.697459,
+    0.783583
+   ],
+   "errors caught": [
+    0.472255,
+    0.382563,
+    0.558004
+   ],
+   "learners' right units flagged": [
+    0.114187,
+    0.091839,
+    0.139602
+   ],
+   "natives' units flagged": [
+    0.064784,
+    0.043511,
+    0.08914
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.322314,
+    0.234991,
+    0.409865
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.806638,
+     0.744797
+    ]
+   ]
+  },
+  "base at 500 ms": {
+   "runs": [
+    "base-w500"
+   ],
+   "AUC reliable": [
+    0.776688,
+    0.723222,
+    0.815129
+   ],
+   "AUC contrasts": [
+    0.790049,
+    0.721797,
+    0.854787
+   ],
+   "AUC taught phones": [
+    0.780291,
+    0.714183,
+    0.837233
+   ],
+   "AUC other phones": [
+    0.767287,
+    0.665505,
+    0.830678
+   ],
+   "AUC L2-ARCTIC": [
+    0.788317,
+    0.739734,
+    0.826421
+   ],
+   "errors caught": [
+    0.242031,
+    0.179549,
+    0.305067
+   ],
+   "learners' right units flagged": [
+    0.062428,
+    0.044817,
+    0.082835
+   ],
+   "natives' units flagged": [
+    0.063123,
+    0.038384,
+    0.091822
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.184179,
+    0.122418,
+    0.265004
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.790049,
+     0.788317
+    ]
+   ]
+  },
+  "plain 10.87 h at 500 ms": {
+   "runs": [
+    "k-plain-cl11-s0-w500"
+   ],
+   "AUC reliable": [
+    0.771484,
+    0.71656,
+    0.813584
+   ],
+   "AUC contrasts": [
+    0.788577,
+    0.716346,
+    0.853812
+   ],
+   "AUC taught phones": [
+    0.78023,
+    0.713108,
+    0.837075
+   ],
+   "AUC other phones": [
+    0.748665,
+    0.650014,
+    0.809175
+   ],
+   "AUC L2-ARCTIC": [
+    0.75834,
+    0.713581,
+    0.794006
+   ],
+   "errors caught": [
+    0.438017,
+    0.344242,
+    0.528998
+   ],
+   "learners' right units flagged": [
+    0.134948,
+    0.11002,
+    0.162206
+   ],
+   "natives' units flagged": [
+    0.08098,
+    0.049217,
+    0.119159
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.194805,
+    0.128157,
+    0.263746
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.788577,
+     0.75834
+    ]
+   ]
+  },
+  "plain 10.87 h, trained and read at 500 ms": {
+   "runs": [
+    "k-plain-b500-cl11-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.13169
+   ],
+   "AUC reliable": [
+    0.764168,
+    0.713612,
+    0.8041
+   ],
+   "AUC contrasts": [
+    0.786984,
+    0.717124,
+    0.856448
+   ],
+   "AUC taught phones": [
+    0.776966,
+    0.725402,
+    0.833614
+   ],
+   "AUC other phones": [
+    0.730778,
+    0.641454,
+    0.784435
+   ],
+   "AUC L2-ARCTIC": [
+    0.769143,
+    0.7286,
+    0.801811
+   ],
+   "errors caught": [
+    0.501771,
+    0.425202,
+    0.576507
+   ],
+   "learners' right units flagged": [
+    0.173443,
+    0.141721,
+    0.206875
+   ],
+   "natives' units flagged": [
+    0.086379,
+    0.057583,
+    0.119745
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.210153,
+    0.142042,
+    0.282155
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.786984,
+     0.769143
+    ]
+   ]
+  },
+  "KoelLabs + neutral 10.87 h": {
+   "runs": [
+    "koel+k-neutral-cl11-s0",
+    "koel+k-neutral-cl11-s1",
+    "koel+k-neutral-cl11-s2"
+   ],
+   "AUC reliable": [
+    0.810268,
+    0.755354,
+    0.848789
+   ],
+   "AUC contrasts": [
+    0.849751,
+    0.782601,
+    0.911793
+   ],
+   "AUC taught phones": [
+    0.822473,
+    0.765796,
+    0.875944
+   ],
+   "AUC other phones": [
+    0.778424,
+    0.667337,
+    0.837498
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.470287,
+    0.367571,
+    0.56522
+   ],
+   "learners' right units flagged": [
+    0.097414,
+    0.074979,
+    0.122895
+   ],
+   "natives' units flagged": [
+    0.05814,
+    0.034268,
+    0.085016
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.340417,
+    0.242914,
+    0.43681
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.849317,
+     NaN
+    ],
+    [
+     0.848149,
+     NaN
+    ],
+    [
+     0.851786,
+     NaN
+    ]
+   ]
+  },
+  "KoelLabs + synth 10.87 h": {
+   "runs": [
+    "koel+k-synth-cl11-s0",
+    "koel+k-synth-cl11-s1",
+    "koel+k-synth-cl11-s2"
+   ],
+   "AUC reliable": [
+    0.816986,
+    0.761389,
+    0.855515
+   ],
+   "AUC contrasts": [
+    0.857466,
+    0.791788,
+    0.917261
+   ],
+   "AUC taught phones": [
+    0.830254,
+    0.7761,
+    0.880792
+   ],
+   "AUC other phones": [
+    0.782368,
+    0.672771,
+    0.841369
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.526564,
+    0.410552,
+    0.623147
+   ],
+   "learners' right units flagged": [
+    0.103854,
+    0.080569,
+    0.129629
+   ],
+   "natives' units flagged": [
+    0.058693,
+    0.034454,
+    0.08576
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.365211,
+    0.265653,
+    0.465685
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.856104,
+     NaN
+    ],
+    [
+     0.857575,
+     NaN
+    ],
+    [
+     0.858719,
+     NaN
+    ]
+   ]
+  },
+  "KoelLabs + wide 10.87 h": {
+   "runs": [
+    "koel+k-wide-cl11-s0",
+    "koel+k-wide-cl11-s1",
+    "koel+k-wide-cl11-s2"
+   ],
+   "AUC reliable": [
+    0.81414,
+    0.76036,
+    0.853628
+   ],
+   "AUC contrasts": [
+    0.851887,
+    0.785835,
+    0.914482
+   ],
+   "AUC taught phones": [
+    0.825476,
+    0.770804,
+    0.879071
+   ],
+   "AUC other phones": [
+    0.784565,
+    0.674662,
+    0.844396
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.497835,
+    0.395171,
+    0.591399
+   ],
+   "learners' right units flagged": [
+    0.100586,
+    0.077657,
+    0.126275
+   ],
+   "natives' units flagged": [
+    0.059385,
+    0.03488,
+    0.08703
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.349075,
+    0.250568,
+    0.445105
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.853197,
+     NaN
+    ],
+    [
+     0.851494,
+     NaN
+    ],
+    [
+     0.850971,
+     NaN
+    ]
+   ]
+  },
+  "base, 4-bit": {
+   "runs": [
+    "app-base"
+   ],
+   "AUC reliable": [
+    0.788768,
+    0.726358,
+    0.831964
+   ],
+   "AUC contrasts": [
+    0.852187,
+    0.792405,
+    0.902161
+   ],
+   "AUC taught phones": [
+    0.806063,
+    0.73475,
+    0.864292
+   ],
+   "AUC other phones": [
+    0.743642,
+    0.645555,
+    0.80682
+   ],
+   "AUC L2-ARCTIC": [
+    0.78911,
+    0.739059,
+    0.828705
+   ],
+   "errors caught": [
+    0.475797,
+    0.3688,
+    0.571706
+   ],
+   "learners' right units flagged": [
+    0.072376,
+    0.054148,
+    0.09438
+   ],
+   "natives' units flagged": [
+    0.055648,
+    0.035587,
+    0.078325
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.415584,
+    0.309584,
+    0.508176
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.852187,
+     0.78911
+    ]
+   ]
+  },
+  "ASR encoder, wide 25 %": {
+   "runs": [
+    "l-asr-s0",
+    "l-asr-s1",
+    "l-asr-s2"
+   ],
+   "AUC reliable": [
+    0.773721,
+    0.716178,
+    0.814846
+   ],
+   "AUC contrasts": [
+    0.78927,
+    0.71484,
+    0.859144
+   ],
+   "AUC taught phones": [
+    0.793166,
+    0.73832,
+    0.843393
+   ],
+   "AUC other phones": [
+    0.722989,
+    0.617552,
+    0.794424
+   ],
+   "AUC L2-ARCTIC": [
+    0.740248,
+    0.688017,
+    0.784686
+   ],
+   "errors caught": [
+    0.447855,
+    0.354054,
+    0.539109
+   ],
+   "learners' right units flagged": [
+    0.159554,
+    0.125143,
+    0.196432
+   ],
+   "natives' units flagged": [
+    0.076966,
+    0.051879,
+    0.104616
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.27194,
+    0.199337,
+    0.355124
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.800946,
+     0.740492
+    ],
+    [
+     0.788796,
+     0.739047
+    ],
+    [
+     0.778068,
+     0.741206
+    ]
+   ]
+  },
+  "KoelLabs + ASR encoder": {
+   "runs": [
+    "koel+l-asr-s0",
+    "koel+l-asr-s1",
+    "koel+l-asr-s2"
+   ],
+   "AUC reliable": [
+    0.820538,
+    0.769785,
+    0.854965
+   ],
+   "AUC contrasts": [
+    0.840982,
+    0.772501,
+    0.90393
+   ],
+   "AUC taught phones": [
+    0.833501,
+    0.782282,
+    0.880139
+   ],
+   "AUC other phones": [
+    0.786716,
+    0.680857,
+    0.848007
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.509642,
+    0.40649,
+    0.605122
+   ],
+   "learners' right units flagged": [
+    0.121444,
+    0.092093,
+    0.154182
+   ],
+   "natives' units flagged": [
+    0.067553,
+    0.04264,
+    0.095786
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.328217,
+    0.228477,
+    0.426955
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.845194,
+     NaN
+    ],
+    [
+     0.842044,
+     NaN
+    ],
+    [
+     0.835707,
+     NaN
+    ]
+   ]
+  },
+  "synth 10.87 h seed 0, fp32": {
+   "runs": [
+    "k-synth-cl11-s0"
+   ],
+   "British PER, unseen sentences and speakers": [
+    0.06513
+   ],
+   "AUC reliable": [
+    0.782964,
+    0.724659,
+    0.827584
+   ],
+   "AUC contrasts": [
+    0.847505,
+    0.778568,
+    0.907568
+   ],
+   "AUC taught phones": [
+    0.808125,
+    0.753821,
+    0.865782
+   ],
+   "AUC other phones": [
+    0.717318,
+    0.608804,
+    0.783946
+   ],
+   "AUC L2-ARCTIC": [
+    0.76774,
+    0.72296,
+    0.80522
+   ],
+   "errors caught": [
+    0.539551,
+    0.440903,
+    0.628732
+   ],
+   "learners' right units flagged": [
+    0.133074,
+    0.106187,
+    0.162202
+   ],
+   "natives' units flagged": [
+    0.063538,
+    0.041316,
+    0.089698
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.362456,
+    0.256898,
+    0.465969
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.847505,
+     0.76774
+    ]
+   ]
+  },
+  "synth 10.87 h seed 0, 4-bit": {
+   "runs": [
+    "app-synth"
+   ],
+   "AUC reliable": [
+    0.78143,
+    0.723262,
+    0.823899
+   ],
+   "AUC contrasts": [
+    0.843674,
+    0.776081,
+    0.906052
+   ],
+   "AUC taught phones": [
+    0.807265,
+    0.753908,
+    0.863545
+   ],
+   "AUC other phones": [
+    0.714022,
+    0.611299,
+    0.779046
+   ],
+   "AUC L2-ARCTIC": [
+    0.771693,
+    0.72676,
+    0.809178
+   ],
+   "errors caught": [
+    0.532468,
+    0.427693,
+    0.628258
+   ],
+   "learners' right units flagged": [
+    0.130334,
+    0.104266,
+    0.157417
+   ],
+   "natives' units flagged": [
+    0.061877,
+    0.039492,
+    0.087374
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.354191,
+    0.244861,
+    0.44858
+   ],
+   "by seed, AUC contrasts and L2-ARCTIC": [
+    [
+     0.843674,
+     0.771693
+    ]
+   ]
+  }
+ },
+ "comparisons": {
+  "neutral 10.87 h - base": {
+   "AUC reliable": [
+    -0.025791,
+    -0.060268,
+    0.008636
+   ],
+   "AUC contrasts": [
+    -0.037274,
+    -0.081904,
+    0.011232
+   ],
+   "AUC taught phones": [
+    -0.022216,
+    -0.064469,
+    0.028274
+   ],
+   "AUC other phones": [
+    -0.035119,
+    -0.094551,
+    0.02331
+   ],
+   "AUC L2-ARCTIC": [
+    -0.039119,
+    -0.049965,
+    -0.027597
+   ],
+   "errors caught": [
+    0.010232,
+    -0.052192,
+    0.082529
+   ],
+   "learners' right units flagged": [
+    0.043637,
+    0.027346,
+    0.060184
+   ],
+   "natives' units flagged": [
+    0.010797,
+    -0.009318,
+    0.030676
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.088941,
+    -0.146046,
+    -0.011712
+   ]
+  },
+  "synth 10.87 h - neutral 10.87 h": {
+   "AUC reliable": [
+    0.024264,
+    0.003637,
+    0.044624
+   ],
+   "AUC contrasts": [
+    0.036978,
+    0.003801,
+    0.073306
+   ],
+   "AUC taught phones": [
+    0.030152,
+    0.004528,
+    0.058398
+   ],
+   "AUC other phones": [
+    0.008901,
+    -0.008756,
+    0.028285
+   ],
+   "AUC L2-ARCTIC": [
+    0.019923,
+    0.012912,
+    0.028253
+   ],
+   "errors caught": [
+    0.061393,
+    -0.000806,
+    0.113761
+   ],
+   "learners' right units flagged": [
+    0.011678,
+    -0.000315,
+    0.022695
+   ],
+   "natives' units flagged": [
+    -0.006783,
+    -0.023581,
+    0.008983
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.045651,
+    -0.006065,
+    0.088182
+   ]
+  },
+  "wide 10.87 h - neutral 10.87 h": {
+   "AUC reliable": [
+    0.013548,
+    -0.002468,
+    0.031324
+   ],
+   "AUC contrasts": [
+    0.008445,
+    -0.018899,
+    0.042768
+   ],
+   "AUC taught phones": [
+    0.011553,
+    -0.009269,
+    0.034013
+   ],
+   "AUC other phones": [
+    0.018754,
+    -0.006351,
+    0.043147
+   ],
+   "AUC L2-ARCTIC": [
+    0.017529,
+    0.011578,
+    0.024159
+   ],
+   "errors caught": [
+    0.03109,
+    -0.017965,
+    0.06841
+   ],
+   "learners' right units flagged": [
+    0.004902,
+    -0.007523,
+    0.015905
+   ],
+   "natives' units flagged": [
+    -0.006091,
+    -0.019082,
+    0.006533
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.0244,
+    -0.008406,
+    0.05269
+   ]
+  },
+  "wide 10.87 h - synth 10.87 h": {
+   "AUC reliable": [
+    -0.010715,
+    -0.031167,
+    0.008703
+   ],
+   "AUC contrasts": [
+    -0.028534,
+    -0.06116,
+    0.007575
+   ],
+   "AUC taught phones": [
+    -0.018599,
+    -0.045443,
+    0.007125
+   ],
+   "AUC other phones": [
+    0.009854,
+    -0.011081,
+    0.028931
+   ],
+   "AUC L2-ARCTIC": [
+    -0.002394,
+    -0.009481,
+    0.004502
+   ],
+   "errors caught": [
+    -0.030303,
+    -0.072082,
+    0.014533
+   ],
+   "learners' right units flagged": [
+    -0.006776,
+    -0.016298,
+    0.002311
+   ],
+   "natives' units flagged": [
+    0.000692,
+    -0.012101,
+    0.012961
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.021251,
+    -0.055344,
+    0.0249
+   ]
+  },
+  "synth 10.87 h - base": {
+   "AUC reliable": [
+    -0.001527,
+    -0.034872,
+    0.028135
+   ],
+   "AUC contrasts": [
+    -0.000296,
+    -0.038181,
+    0.040023
+   ],
+   "AUC taught phones": [
+    0.007936,
+    -0.026332,
+    0.049618
+   ],
+   "AUC other phones": [
+    -0.026219,
+    -0.089044,
+    0.032285
+   ],
+   "AUC L2-ARCTIC": [
+    -0.019196,
+    -0.030592,
+    -0.006061
+   ],
+   "errors caught": [
+    0.071625,
+    0.02378,
+    0.125399
+   ],
+   "learners' right units flagged": [
+    0.055315,
+    0.039028,
+    0.072574
+   ],
+   "natives' units flagged": [
+    0.004014,
+    -0.013741,
+    0.021831
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.04329,
+    -0.106671,
+    0.024058
+   ]
+  },
+  "wide 10.87 h - base": {
+   "AUC reliable": [
+    -0.012243,
+    -0.046807,
+    0.023163
+   ],
+   "AUC contrasts": [
+    -0.02883,
+    -0.069583,
+    0.022057
+   ],
+   "AUC taught phones": [
+    -0.010663,
+    -0.054497,
+    0.042206
+   ],
+   "AUC other phones": [
+    -0.016365,
+    -0.078391,
+    0.039428
+   ],
+   "AUC L2-ARCTIC": [
+    -0.02159,
+    -0.033195,
+    -0.008874
+   ],
+   "errors caught": [
+    0.041322,
+    -0.016185,
+    0.107472
+   ],
+   "learners' right units flagged": [
+    0.048539,
+    0.03184,
+    0.066128
+   ],
+   "natives' units flagged": [
+    0.004707,
+    -0.012853,
+    0.021411
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.064542,
+    -0.121518,
+    0.007176
+   ]
+  },
+  "KoelLabs + base - base": {
+   "AUC reliable": [
+    0.031112,
+    0.005953,
+    0.056587
+   ],
+   "AUC contrasts": [
+    0.009827,
+    -0.016106,
+    0.041715
+   ],
+   "AUC taught phones": [
+    0.024364,
+    0.00031,
+    0.051419
+   ],
+   "AUC other phones": [
+    0.048719,
+    -0.01624,
+    0.1015
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    -0.010626,
+    -0.060491,
+    0.034268
+   ],
+   "learners' right units flagged": [
+    -0.002595,
+    -0.016109,
+    0.009806
+   ],
+   "natives' units flagged": [
+    0.000831,
+    -0.013064,
+    0.015916
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.01771,
+    -0.060246,
+    0.038113
+   ]
+  },
+  "synth 10.87 h - KoelLabs + base": {
+   "AUC reliable": [
+    -0.032639,
+    -0.067091,
+    -0.003282
+   ],
+   "AUC contrasts": [
+    -0.010123,
+    -0.044963,
+    0.021293
+   ],
+   "AUC taught phones": [
+    -0.016428,
+    -0.052508,
+    0.016436
+   ],
+   "AUC other phones": [
+    -0.074937,
+    -0.134002,
+    -0.005017
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.082251,
+    0.028899,
+    0.144101
+   ],
+   "learners' right units flagged": [
+    0.05791,
+    0.039356,
+    0.077064
+   ],
+   "natives' units flagged": [
+    0.003184,
+    -0.017616,
+    0.022687
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.02558,
+    -0.095096,
+    0.03148
+   ]
+  },
+  "wide 10.87 h - KoelLabs + base": {
+   "AUC reliable": [
+    -0.043355,
+    -0.076959,
+    -0.009359
+   ],
+   "AUC contrasts": [
+    -0.038657,
+    -0.07573,
+    0.000301
+   ],
+   "AUC taught phones": [
+    -0.035027,
+    -0.072748,
+    0.006023
+   ],
+   "AUC other phones": [
+    -0.065084,
+    -0.128252,
+    0.005285
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.051948,
+    -0.013498,
+    0.134894
+   ],
+   "learners' right units flagged": [
+    0.051134,
+    0.032849,
+    0.07059
+   ],
+   "natives' units flagged": [
+    0.003876,
+    -0.017931,
+    0.022437
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.046832,
+    -0.110609,
+    0.020258
+   ]
+  },
+  "KoelLabs - base": {
+   "AUC reliable": [
+    0.022514,
+    -0.018014,
+    0.063473
+   ],
+   "AUC contrasts": [
+    -0.01378,
+    -0.058683,
+    0.035242
+   ],
+   "AUC taught phones": [
+    0.015264,
+    -0.02758,
+    0.065803
+   ],
+   "AUC other phones": [
+    0.041433,
+    -0.054755,
+    0.116991
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    -0.076741,
+    -0.150678,
+    -0.009483
+   ],
+   "learners' right units flagged": [
+    -0.004037,
+    -0.023696,
+    0.015325
+   ],
+   "natives' units flagged": [
+    -0.002907,
+    -0.021998,
+    0.017111
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.094451,
+    -0.163232,
+    -0.015064
+   ]
+  },
+  "KoelLabs + synth 10.87 h - base": {
+   "AUC reliable": [
+    0.032784,
+    0.001083,
+    0.065823
+   ],
+   "AUC contrasts": [
+    0.007431,
+    -0.03006,
+    0.051995
+   ],
+   "AUC taught phones": [
+    0.029601,
+    -0.004787,
+    0.072586
+   ],
+   "AUC other phones": [
+    0.041088,
+    -0.024221,
+    0.102887
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.056671,
+    -0.003908,
+    0.116962
+   ],
+   "learners' right units flagged": [
+    0.027874,
+    0.009764,
+    0.045075
+   ],
+   "natives' units flagged": [
+    0.0018,
+    -0.014708,
+    0.019131
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.046832,
+    -0.098237,
+    0.019301
+   ]
+  },
+  "KoelLabs + synth 10.87 h - KoelLabs + base": {
+   "AUC reliable": [
+    0.001672,
+    -0.014644,
+    0.018095
+   ],
+   "AUC contrasts": [
+    -0.002396,
+    -0.021816,
+    0.019719
+   ],
+   "AUC taught phones": [
+    0.005238,
+    -0.012317,
+    0.027974
+   ],
+   "AUC other phones": [
+    -0.00763,
+    -0.037643,
+    0.025183
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.067296,
+    0.022914,
+    0.112689
+   ],
+   "learners' right units flagged": [
+    0.030469,
+    0.019034,
+    0.042393
+   ],
+   "natives' units flagged": [
+    0.000969,
+    -0.010703,
+    0.012385
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.029122,
+    -0.072524,
+    0.013349
+   ]
+  },
+  "KoelLabs + wide 10.87 h - base": {
+   "AUC reliable": [
+    0.029938,
+    -0.002675,
+    0.063265
+   ],
+   "AUC contrasts": [
+    0.001853,
+    -0.035881,
+    0.048931
+   ],
+   "AUC taught phones": [
+    0.024823,
+    -0.011488,
+    0.069013
+   ],
+   "AUC other phones": [
+    0.043285,
+    -0.021125,
+    0.104656
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.027942,
+    -0.026277,
+    0.082069
+   ],
+   "learners' right units flagged": [
+    0.024606,
+    0.006348,
+    0.042431
+   ],
+   "natives' units flagged": [
+    0.002492,
+    -0.013714,
+    0.019956
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.062967,
+    -0.115045,
+    0.001525
+   ]
+  },
+  "KoelLabs + wide 10.87 h - KoelLabs + base": {
+   "AUC reliable": [
+    -0.001173,
+    -0.017636,
+    0.017374
+   ],
+   "AUC contrasts": [
+    -0.007975,
+    -0.027322,
+    0.018014
+   ],
+   "AUC taught phones": [
+    0.000459,
+    -0.018976,
+    0.025946
+   ],
+   "AUC other phones": [
+    -0.005433,
+    -0.033833,
+    0.030411
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.038567,
+    -0.0,
+    0.083799
+   ],
+   "learners' right units flagged": [
+    0.027201,
+    0.015214,
+    0.039364
+   ],
+   "natives' units flagged": [
+    0.001661,
+    -0.010272,
+    0.013288
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.045258,
+    -0.092933,
+    0.000871
+   ]
+  },
+  "synth 10.87 h seed 0, 4-bit - synth 10.87 h seed 0, fp32": {
+   "AUC reliable": [
+    -0.001535,
+    -0.016223,
+    0.011678
+   ],
+   "AUC contrasts": [
+    -0.003831,
+    -0.025282,
+    0.015062
+   ],
+   "AUC taught phones": [
+    -0.00086,
+    -0.018483,
+    0.014323
+   ],
+   "AUC other phones": [
+    -0.003296,
+    -0.030274,
+    0.021913
+   ],
+   "AUC L2-ARCTIC": [
+    0.003953,
+    0.00084,
+    0.006981
+   ],
+   "errors caught": [
+    -0.007084,
+    -0.03686,
+    0.020144
+   ],
+   "learners' right units flagged": [
+    -0.002739,
+    -0.012907,
+    0.006934
+   ],
+   "natives' units flagged": [
+    -0.001661,
+    -0.013635,
+    0.009757
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.008264,
+    -0.051071,
+    0.019611
+   ]
+  },
+  "synth 10.87 h seed 0, 4-bit - base": {
+   "AUC reliable": [
+    -0.002772,
+    -0.035828,
+    0.028377
+   ],
+   "AUC contrasts": [
+    -0.006361,
+    -0.043914,
+    0.037813
+   ],
+   "AUC taught phones": [
+    0.006612,
+    -0.029211,
+    0.052624
+   ],
+   "AUC other phones": [
+    -0.027258,
+    -0.089491,
+    0.03252
+   ],
+   "AUC L2-ARCTIC": [
+    -0.014997,
+    -0.026977,
+    -0.001363
+   ],
+   "errors caught": [
+    0.062574,
+    0.01108,
+    0.11485
+   ],
+   "learners' right units flagged": [
+    0.054354,
+    0.0383,
+    0.071105
+   ],
+   "natives' units flagged": [
+    0.004983,
+    -0.014395,
+    0.023947
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.057851,
+    -0.120098,
+    0.007138
+   ]
+  },
+  "base, 4-bit - base": {
+   "AUC reliable": [
+    0.004566,
+    -0.006949,
+    0.018337
+   ],
+   "AUC contrasts": [
+    0.002153,
+    -0.013786,
+    0.021148
+   ],
+   "AUC taught phones": [
+    0.00541,
+    -0.008707,
+    0.021405
+   ],
+   "AUC other phones": [
+    0.002362,
+    -0.014661,
+    0.022214
+   ],
+   "AUC L2-ARCTIC": [
+    0.002421,
+    -0.00054,
+    0.005582
+   ],
+   "errors caught": [
+    0.005903,
+    -0.017287,
+    0.030753
+   ],
+   "learners' right units flagged": [
+    -0.003604,
+    -0.011053,
+    0.0031
+   ],
+   "natives' units flagged": [
+    -0.001246,
+    -0.011925,
+    0.008734
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.003542,
+    -0.020662,
+    0.037551
+   ]
+  },
+  "plain 10.87 h - base": {
+   "AUC reliable": [
+    -0.03104,
+    -0.065117,
+    0.003897
+   ],
+   "AUC contrasts": [
+    -0.043396,
+    -0.09021,
+    0.004922
+   ],
+   "AUC taught phones": [
+    -0.029317,
+    -0.071025,
+    0.020001
+   ],
+   "AUC other phones": [
+    -0.035536,
+    -0.089709,
+    0.021749
+   ],
+   "AUC L2-ARCTIC": [
+    -0.041893,
+    -0.052919,
+    -0.029554
+   ],
+   "errors caught": [
+    0.002361,
+    -0.065814,
+    0.083621
+   ],
+   "learners' right units flagged": [
+    0.038206,
+    0.023458,
+    0.052724
+   ],
+   "natives' units flagged": [
+    0.00789,
+    -0.011714,
+    0.027391
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.089728,
+    -0.151558,
+    -0.011721
+   ]
+  },
+  "neutral 10.87 h - plain 10.87 h": {
+   "AUC reliable": [
+    0.00525,
+    -0.01132,
+    0.023266
+   ],
+   "AUC contrasts": [
+    0.006122,
+    -0.015057,
+    0.031276
+   ],
+   "AUC taught phones": [
+    0.007102,
+    -0.013939,
+    0.032089
+   ],
+   "AUC other phones": [
+    0.000417,
+    -0.024518,
+    0.026333
+   ],
+   "AUC L2-ARCTIC": [
+    0.002774,
+    -0.00148,
+    0.006702
+   ],
+   "errors caught": [
+    0.007871,
+    -0.028811,
+    0.041157
+   ],
+   "learners' right units flagged": [
+    0.005431,
+    -0.003049,
+    0.015272
+   ],
+   "natives' units flagged": [
+    0.002907,
+    -0.010002,
+    0.015802
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.000787,
+    -0.023779,
+    0.030209
+   ]
+  },
+  "synth 10.87 h - plain 10.87 h": {
+   "AUC reliable": [
+    0.029513,
+    0.005931,
+    0.05466
+   ],
+   "AUC contrasts": [
+    0.0431,
+    0.008211,
+    0.084754
+   ],
+   "AUC taught phones": [
+    0.037253,
+    0.008342,
+    0.071136
+   ],
+   "AUC other phones": [
+    0.009318,
+    -0.018969,
+    0.038748
+   ],
+   "AUC L2-ARCTIC": [
+    0.022697,
+    0.015429,
+    0.031043
+   ],
+   "errors caught": [
+    0.069264,
+    0.005869,
+    0.127712
+   ],
+   "learners' right units flagged": [
+    0.017109,
+    0.005149,
+    0.029878
+   ],
+   "natives' units flagged": [
+    -0.003876,
+    -0.019756,
+    0.011373
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.046438,
+    -0.004142,
+    0.091098
+   ]
+  },
+  "base at 500 ms - base": {
+   "AUC reliable": [
+    -0.007514,
+    -0.053774,
+    0.04253
+   ],
+   "AUC contrasts": [
+    -0.059986,
+    -0.110707,
+    -0.007289
+   ],
+   "AUC taught phones": [
+    -0.020362,
+    -0.081375,
+    0.043152
+   ],
+   "AUC other phones": [
+    0.026007,
+    -0.051423,
+    0.103531
+   ],
+   "AUC L2-ARCTIC": [
+    0.001628,
+    -0.010565,
+    0.015405
+   ],
+   "errors caught": [
+    -0.227863,
+    -0.325556,
+    -0.125929
+   ],
+   "learners' right units flagged": [
+    -0.013552,
+    -0.032648,
+    0.005108
+   ],
+   "natives' units flagged": [
+    0.006229,
+    -0.019464,
+    0.03057
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.227863,
+    -0.300132,
+    -0.123606
+   ]
+  },
+  "plain 10.87 h, trained and read at 500 ms - base at 500 ms": {
+   "AUC reliable": [
+    -0.01252,
+    -0.04987,
+    0.025996
+   ],
+   "AUC contrasts": [
+    -0.003065,
+    -0.045708,
+    0.048017
+   ],
+   "AUC taught phones": [
+    -0.003325,
+    -0.04603,
+    0.049395
+   ],
+   "AUC other phones": [
+    -0.036509,
+    -0.114903,
+    0.037685
+   ],
+   "AUC L2-ARCTIC": [
+    -0.019175,
+    -0.033849,
+    -0.003196
+   ],
+   "errors caught": [
+    0.25974,
+    0.175126,
+    0.349005
+   ],
+   "learners' right units flagged": [
+    0.111015,
+    0.082888,
+    0.139398
+   ],
+   "natives' units flagged": [
+    0.023256,
+    -0.001236,
+    0.048878
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.025974,
+    -0.060462,
+    0.102881
+   ]
+  },
+  "plain 10.87 h at 500 ms - base at 500 ms": {
+   "AUC reliable": [
+    -0.005204,
+    -0.035335,
+    0.023753
+   ],
+   "AUC contrasts": [
+    -0.001472,
+    -0.0391,
+    0.036428
+   ],
+   "AUC taught phones": [
+    -6.1e-05,
+    -0.034607,
+    0.035377
+   ],
+   "AUC other phones": [
+    -0.018622,
+    -0.080117,
+    0.041669
+   ],
+   "AUC L2-ARCTIC": [
+    -0.029977,
+    -0.041996,
+    -0.017055
+   ],
+   "errors caught": [
+    0.195986,
+    0.126842,
+    0.273569
+   ],
+   "learners' right units flagged": [
+    0.07252,
+    0.055383,
+    0.091175
+   ],
+   "natives' units flagged": [
+    0.017857,
+    -0.004497,
+    0.043671
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.010626,
+    -0.069491,
+    0.08365
+   ]
+  },
+  "plain 10.87 h, trained and read at 500 ms - plain 10.87 h at 500 ms": {
+   "AUC reliable": [
+    -0.007316,
+    -0.039335,
+    0.026986
+   ],
+   "AUC contrasts": [
+    -0.001593,
+    -0.043926,
+    0.050553
+   ],
+   "AUC taught phones": [
+    -0.003264,
+    -0.040592,
+    0.045898
+   ],
+   "AUC other phones": [
+    -0.017887,
+    -0.0715,
+    0.033575
+   ],
+   "AUC L2-ARCTIC": [
+    0.010802,
+    0.001518,
+    0.020833
+   ],
+   "errors caught": [
+    0.063754,
+    -0.005949,
+    0.139321
+   ],
+   "learners' right units flagged": [
+    0.038495,
+    0.018835,
+    0.059762
+   ],
+   "natives' units flagged": [
+    0.005399,
+    -0.014738,
+    0.025925
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.015348,
+    -0.042758,
+    0.073044
+   ]
+  },
+  "ASR encoder, wide 25 % - base": {
+   "AUC reliable": [
+    -0.010481,
+    -0.056323,
+    0.036669
+   ],
+   "AUC contrasts": [
+    -0.060765,
+    -0.11351,
+    -0.001016
+   ],
+   "AUC taught phones": [
+    -0.007487,
+    -0.063946,
+    0.055808
+   ],
+   "AUC other phones": [
+    -0.018291,
+    -0.095455,
+    0.064695
+   ],
+   "AUC L2-ARCTIC": [
+    -0.046441,
+    -0.064468,
+    -0.029116
+   ],
+   "errors caught": [
+    -0.022039,
+    -0.10073,
+    0.062989
+   ],
+   "learners' right units flagged": [
+    0.083574,
+    0.054151,
+    0.111874
+   ],
+   "natives' units flagged": [
+    0.020072,
+    -0.004112,
+    0.044554
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.140102,
+    -0.219909,
+    -0.042547
+   ]
+  },
+  "ASR encoder, wide 25 % - synth 10.87 h": {
+   "AUC reliable": [
+    -0.008953,
+    -0.049902,
+    0.036118
+   ],
+   "AUC contrasts": [
+    -0.060469,
+    -0.110326,
+    -0.009498
+   ],
+   "AUC taught phones": [
+    -0.015423,
+    -0.066403,
+    0.036373
+   ],
+   "AUC other phones": [
+    0.007928,
+    -0.06598,
+    0.082056
+   ],
+   "AUC L2-ARCTIC": [
+    -0.027245,
+    -0.04255,
+    -0.013258
+   ],
+   "errors caught": [
+    -0.093664,
+    -0.172396,
+    -0.014275
+   ],
+   "learners' right units flagged": [
+    0.028258,
+    0.002934,
+    0.053178
+   ],
+   "natives' units flagged": [
+    0.016058,
+    -0.006476,
+    0.038501
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.096812,
+    -0.180051,
+    0.002212
+   ]
+  },
+  "ASR encoder, wide 25 % - KoelLabs + base": {
+   "AUC reliable": [
+    -0.041593,
+    -0.083704,
+    0.00027
+   ],
+   "AUC contrasts": [
+    -0.070592,
+    -0.117607,
+    -0.022364
+   ],
+   "AUC taught phones": [
+    -0.031851,
+    -0.080314,
+    0.021762
+   ],
+   "AUC other phones": [
+    -0.067009,
+    -0.1441,
+    0.019248
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    -0.011413,
+    -0.089125,
+    0.074281
+   ],
+   "learners' right units flagged": [
+    0.086169,
+    0.058342,
+    0.112052
+   ],
+   "natives' units flagged": [
+    0.019241,
+    -0.005529,
+    0.043955
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.122393,
+    -0.20376,
+    -0.037159
+   ]
+  },
+  "KoelLabs + ASR encoder - KoelLabs + base": {
+   "AUC reliable": [
+    0.005224,
+    -0.019151,
+    0.031392
+   ],
+   "AUC contrasts": [
+    -0.01888,
+    -0.045021,
+    0.011266
+   ],
+   "AUC taught phones": [
+    0.008484,
+    -0.021578,
+    0.045264
+   ],
+   "AUC other phones": [
+    -0.003282,
+    -0.039145,
+    0.039405
+   ],
+   "AUC L2-ARCTIC": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "errors caught": [
+    0.050374,
+    0.004461,
+    0.09875
+   ],
+   "learners' right units flagged": [
+    0.048058,
+    0.030112,
+    0.067695
+   ],
+   "natives' units flagged": [
+    0.009828,
+    -0.00486,
+    0.02502
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.066116,
+    -0.125186,
+    -0.008984
+   ]
+  },
+  "synth 1.5 h - neutral 1.5 h": {
+   "AUC reliable": [
+    0.030661,
+    0.00882,
+    0.053374
+   ],
+   "AUC contrasts": [
+    0.045744,
+    0.011653,
+    0.088783
+   ],
+   "AUC taught phones": [
+    0.039985,
+    0.012459,
+    0.070108
+   ],
+   "AUC other phones": [
+    0.006333,
+    -0.013823,
+    0.027944
+   ],
+   "AUC L2-ARCTIC": [
+    0.024259,
+    0.016231,
+    0.03338
+   ],
+   "errors caught": [
+    0.082645,
+    0.035104,
+    0.127816
+   ],
+   "learners' right units flagged": [
+    0.016869,
+    0.006208,
+    0.02862
+   ],
+   "natives' units flagged": [
+    0.001661,
+    -0.013023,
+    0.015729
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.046045,
+    0.004591,
+    0.086289
+   ]
+  },
+  "synth 2.82 h - neutral 2.82 h": {
+   "AUC reliable": [
+    0.024561,
+    0.000978,
+    0.048053
+   ],
+   "AUC contrasts": [
+    0.042289,
+    0.002226,
+    0.084932
+   ],
+   "AUC taught phones": [
+    0.031897,
+    0.001062,
+    0.063938
+   ],
+   "AUC other phones": [
+    0.00542,
+    -0.01327,
+    0.02514
+   ],
+   "AUC L2-ARCTIC": [
+    0.024016,
+    0.01657,
+    0.032843
+   ],
+   "errors caught": [
+    0.05549,
+    -0.019257,
+    0.112026
+   ],
+   "learners' right units flagged": [
+    0.008939,
+    -0.002855,
+    0.019808
+   ],
+   "natives' units flagged": [
+    -0.002907,
+    -0.019542,
+    0.012942
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.050767,
+    0.002932,
+    0.101864
+   ]
+  },
+  "synth 5.47 h - neutral 5.47 h": {
+   "AUC reliable": [
+    0.030133,
+    0.007712,
+    0.051647
+   ],
+   "AUC contrasts": [
+    0.044625,
+    0.008505,
+    0.083664
+   ],
+   "AUC taught phones": [
+    0.037908,
+    0.009065,
+    0.066644
+   ],
+   "AUC other phones": [
+    0.009847,
+    -0.008981,
+    0.029522
+   ],
+   "AUC L2-ARCTIC": [
+    0.021308,
+    0.013763,
+    0.030508
+   ],
+   "errors caught": [
+    0.101535,
+    0.057165,
+    0.149254
+   ],
+   "learners' right units flagged": [
+    0.011678,
+    0.001268,
+    0.022266
+   ],
+   "natives' units flagged": [
+    0.001661,
+    -0.010582,
+    0.016463
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.042503,
+    0.006242,
+    0.089318
+   ]
+  },
+  "synth 19.64 h - neutral 19.64 h": {
+   "AUC reliable": [
+    0.020045,
+    -9.5e-05,
+    0.041072
+   ],
+   "AUC contrasts": [
+    0.033386,
+    0.001536,
+    0.069705
+   ],
+   "AUC taught phones": [
+    0.025893,
+    0.001458,
+    0.05367
+   ],
+   "AUC other phones": [
+    0.004784,
+    -0.016087,
+    0.026957
+   ],
+   "AUC L2-ARCTIC": [
+    0.022697,
+    0.015609,
+    0.030866
+   ],
+   "errors caught": [
+    0.088548,
+    0.046362,
+    0.132082
+   ],
+   "learners' right units flagged": [
+    0.017301,
+    0.006371,
+    0.028483
+   ],
+   "natives' units flagged": [
+    0.005399,
+    -0.007215,
+    0.018944
+   ],
+   "errors caught at 5 % of learners' right units": [
+    0.046045,
+    -0.00173,
+    0.094728
+   ]
+  }
+ },
+ "slope per doubling of hours": {
+  "neutral": {
+   "AUC reliable": [
+    0.00227,
+    -0.003137,
+    0.006869
+   ],
+   "AUC contrasts": [
+    0.002944,
+    -0.002702,
+    0.009356
+   ],
+   "AUC taught phones": [
+    0.003007,
+    -0.003298,
+    0.008649
+   ],
+   "AUC other phones": [
+    0.000345,
+    -0.009699,
+    0.008754
+   ],
+   "AUC L2-ARCTIC": [
+    0.002124,
+    0.000477,
+    0.003884
+   ],
+   "errors caught": [
+    0.004604,
+    -0.00631,
+    0.014635
+   ],
+   "learners' right units flagged": [
+    0.003525,
+    7.5e-05,
+    0.006828
+   ],
+   "natives' units flagged": [
+    0.002779,
+    -0.001498,
+    0.007378
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.002528,
+    -0.015192,
+    0.00924
+   ]
+  },
+  "synth": {
+   "AUC reliable": [
+    0.000844,
+    -0.004057,
+    0.00577
+   ],
+   "AUC contrasts": [
+    0.000413,
+    -0.004326,
+    0.005631
+   ],
+   "AUC taught phones": [
+    0.000547,
+    -0.005161,
+    0.006685
+   ],
+   "AUC other phones": [
+    0.001619,
+    -0.006681,
+    0.010291
+   ],
+   "AUC L2-ARCTIC": [
+    0.00047,
+    -0.001248,
+    0.0023
+   ],
+   "errors caught": [
+    0.002707,
+    -0.007732,
+    0.013026
+   ],
+   "learners' right units flagged": [
+    0.002215,
+    -0.001461,
+    0.005647
+   ],
+   "natives' units flagged": [
+    0.000586,
+    -0.004002,
+    0.004983
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.003528,
+    -0.018514,
+    0.006534
+   ]
+  },
+  "synth - neutral": {
+   "AUC reliable": [
+    -0.001425,
+    -0.006437,
+    0.003813
+   ],
+   "AUC contrasts": [
+    -0.002531,
+    -0.009688,
+    0.004219
+   ],
+   "AUC taught phones": [
+    -0.00246,
+    -0.008788,
+    0.003563
+   ],
+   "AUC other phones": [
+    0.001274,
+    -0.005767,
+    0.008632
+   ],
+   "AUC L2-ARCTIC": [
+    -0.001654,
+    -0.003134,
+    -0.000333
+   ],
+   "errors caught": [
+    -0.001897,
+    -0.015817,
+    0.012903
+   ],
+   "learners' right units flagged": [
+    -0.00131,
+    -0.005578,
+    0.002673
+   ],
+   "natives' units flagged": [
+    -0.002193,
+    -0.008149,
+    0.003521
+   ],
+   "errors caught at 5 % of learners' right units": [
+    -0.001001,
+    -0.016391,
+    0.011622
+   ]
+  }
+ }
+}

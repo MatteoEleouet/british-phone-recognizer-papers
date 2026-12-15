@@ -1,0 +1,492 @@
+{
+ "AUC": {
+  "new learners": {
+   "paper's score": {
+    "base": [
+     0.784614,
+     0.761306,
+     0.804774
+    ],
+    "dictionary": [
+     0.750031,
+     0.724794,
+     0.774368
+    ],
+    "dictionary s0": [
+     0.750319,
+     0.725112,
+     0.774151
+    ],
+    "entropy": [
+     0.713327,
+     0.691729,
+     0.736217
+    ]
+   },
+   "without blank": {
+    "base": [
+     0.788422,
+     0.76533,
+     0.808757
+    ],
+    "dictionary": [
+     0.766528,
+     0.743463,
+     0.788738
+    ],
+    "dictionary s0": [
+     0.766468,
+     0.743666,
+     0.788645
+    ],
+    "entropy": [
+     0.760257,
+     0.735977,
+     0.782618
+    ]
+   }
+  },
+  "L2-ARCTIC (24)": {
+   "paper's score": {
+    "base": [
+     0.786689,
+     0.738902,
+     0.82829
+    ],
+    "dictionary": [
+     0.74757,
+     0.700979,
+     0.787929
+    ],
+    "dictionary s0": [
+     0.747935,
+     0.701593,
+     0.788718
+    ],
+    "entropy": [
+     0.721056,
+     0.670073,
+     0.766082
+    ]
+   },
+   "without blank": {
+    "base": [
+     0.77346,
+     0.72919,
+     0.812582
+    ],
+    "dictionary": [
+     0.747238,
+     0.703469,
+     0.786875
+    ],
+    "dictionary s0": [
+     0.747263,
+     0.702884,
+     0.787205
+    ],
+    "entropy": [
+     0.729162,
+     0.681889,
+     0.771155
+    ]
+   }
+  },
+  "French learners": {
+   "paper's score": {
+    "base": [
+     0.784202,
+     0.722913,
+     0.827489
+    ],
+    "dictionary": [
+     0.758411,
+     0.699688,
+     0.80316
+    ],
+    "dictionary s0": [
+     0.755241,
+     0.69439,
+     0.80013
+    ],
+    "entropy": [
+     0.717478,
+     0.660841,
+     0.771451
+    ]
+   },
+   "without blank": {
+    "base": [
+     0.791721,
+     0.732836,
+     0.836352
+    ],
+    "dictionary": [
+     0.773844,
+     0.714293,
+     0.821394
+    ],
+    "dictionary s0": [
+     0.771941,
+     0.712523,
+     0.819892
+    ],
+    "entropy": [
+     0.780962,
+     0.72223,
+     0.825692
+    ]
+   }
+  }
+ },
+ "minus": {
+  "new learners": {
+   "paper's score": {
+    "entropy - base": [
+     -0.071287,
+     -0.089289,
+     -0.051952
+    ],
+    "entropy - dictionary": [
+     -0.036703,
+     -0.05006,
+     -0.022363
+    ],
+    "entropy - dictionary s0": [
+     -0.036992,
+     -0.050384,
+     -0.022844
+    ],
+    "dictionary - base": [
+     -0.034583,
+     -0.047259,
+     -0.020719
+    ]
+   },
+   "without blank": {
+    "entropy - base": [
+     -0.028165,
+     -0.039891,
+     -0.016035
+    ],
+    "entropy - dictionary": [
+     -0.006271,
+     -0.013219,
+     -0.000323
+    ],
+    "entropy - dictionary s0": [
+     -0.006211,
+     -0.012894,
+     -0.000322
+    ],
+    "dictionary - base": [
+     -0.021893,
+     -0.032509,
+     -0.009757
+    ]
+   }
+  },
+  "L2-ARCTIC (24)": {
+   "paper's score": {
+    "entropy - base": [
+     -0.065634,
+     -0.084876,
+     -0.048307
+    ],
+    "entropy - dictionary": [
+     -0.026515,
+     -0.040762,
+     -0.014108
+    ],
+    "entropy - dictionary s0": [
+     -0.02688,
+     -0.041389,
+     -0.013939
+    ],
+    "dictionary - base": [
+     -0.039119,
+     -0.049773,
+     -0.028522
+    ]
+   },
+   "without blank": {
+    "entropy - base": [
+     -0.044298,
+     -0.05784,
+     -0.031722
+    ],
+    "entropy - dictionary": [
+     -0.018076,
+     -0.025776,
+     -0.011127
+    ],
+    "entropy - dictionary s0": [
+     -0.018101,
+     -0.025593,
+     -0.011298
+    ],
+    "dictionary - base": [
+     -0.026222,
+     -0.036624,
+     -0.01579
+    ]
+   }
+  },
+  "French learners": {
+   "paper's score": {
+    "entropy - base": [
+     -0.066724,
+     -0.112551,
+     -0.015189
+    ],
+    "entropy - dictionary": [
+     -0.040933,
+     -0.075937,
+     -0.004278
+    ],
+    "entropy - dictionary s0": [
+     -0.037762,
+     -0.073259,
+     0.001038
+    ],
+    "dictionary - base": [
+     -0.025791,
+     -0.060221,
+     0.010108
+    ]
+   },
+   "without blank": {
+    "entropy - base": [
+     -0.010759,
+     -0.049003,
+     0.030342
+    ],
+    "entropy - dictionary": [
+     0.007118,
+     -0.013353,
+     0.02626
+    ],
+    "entropy - dictionary s0": [
+     0.009021,
+     -0.011648,
+     0.028833
+    ],
+    "dictionary - base": [
+     -0.017877,
+     -0.050042,
+     0.016141
+    ]
+   }
+  }
+ },
+ "written": {
+  "base": {
+   "expected": {
+    "value": [
+     0.477449,
+     0.416341,
+     0.531572
+    ],
+    "minus base": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "minus dictionary": [
+     -0.152733,
+     -0.18587,
+     -0.121983
+    ]
+   },
+   "heard": {
+    "value": [
+     0.32927,
+     0.291882,
+     0.365758
+    ],
+    "minus base": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "minus dictionary": [
+     0.12888,
+     0.100703,
+     0.163219
+    ]
+   }
+  },
+  "dictionary": {
+   "expected": {
+    "value": [
+     0.630182,
+     0.584603,
+     0.672961
+    ],
+    "minus base": [
+     0.152733,
+     0.121983,
+     0.18587
+    ],
+    "minus dictionary": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "heard": {
+    "value": [
+     0.20039,
+     0.170941,
+     0.228179
+    ],
+    "minus base": [
+     -0.12888,
+     -0.163219,
+     -0.100703
+    ],
+    "minus dictionary": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "dictionary s0": {
+   "expected": {
+    "value": [
+     0.630987,
+     0.585152,
+     0.673456
+    ],
+    "minus base": [
+     0.153538,
+     0.122665,
+     0.185497
+    ],
+    "minus dictionary": [
+     0.000805,
+     -0.001439,
+     0.003624
+    ]
+   },
+   "heard": {
+    "value": [
+     0.199509,
+     0.170251,
+     0.227102
+    ],
+    "minus base": [
+     -0.12976,
+     -0.16449,
+     -0.101223
+    ],
+    "minus dictionary": [
+     -0.000881,
+     -0.003661,
+     0.001427
+    ]
+   }
+  },
+  "entropy": {
+   "expected": {
+    "value": [
+     0.630308,
+     0.584059,
+     0.672381
+    ],
+    "minus base": [
+     0.152859,
+     0.120655,
+     0.187299
+    ],
+    "minus dictionary": [
+     0.000126,
+     -0.007566,
+     0.00731
+    ]
+   },
+   "heard": {
+    "value": [
+     0.179279,
+     0.152932,
+     0.20527
+    ],
+    "minus base": [
+     -0.149991,
+     -0.184817,
+     -0.121018
+    ],
+    "minus dictionary": [
+     -0.021111,
+     -0.029501,
+     -0.01323
+    ]
+   }
+  }
+ },
+ "training": {
+  "best validation PER": 0.06364,
+  "chosen epoch": {
+   "epoch": 4,
+   "val_loss": 0.3365,
+   "val_per": 0.06364,
+   "seconds": 56,
+   "frame_entropy": 0.2978,
+   "blank_share": 0.6156,
+   "fr_val_per": 0.08219
+  },
+  "epochs": [
+   {
+    "epoch": 0,
+    "val_loss": 0.6257,
+    "val_per": 0.12653,
+    "frame_entropy": 0.1621,
+    "blank_share": 0.7675,
+    "fr_val_per": 0.16034
+   },
+   {
+    "epoch": 1,
+    "val_loss": 0.378,
+    "val_per": 0.07254,
+    "seconds": 634,
+    "frame_entropy": 0.2675,
+    "blank_share": 0.6682,
+    "fr_val_per": 0.09309
+   },
+   {
+    "epoch": 2,
+    "val_loss": 0.3507,
+    "val_per": 0.06613,
+    "seconds": 742,
+    "frame_entropy": 0.2929,
+    "blank_share": 0.6192,
+    "fr_val_per": 0.08587
+   },
+   {
+    "epoch": 3,
+    "val_loss": 0.3365,
+    "val_per": 0.06438,
+    "seconds": 650,
+    "frame_entropy": 0.2976,
+    "blank_share": 0.6151,
+    "fr_val_per": 0.08188
+   },
+   {
+    "epoch": 4,
+    "val_loss": 0.3365,
+    "val_per": 0.06364,
+    "seconds": 56,
+    "frame_entropy": 0.2978,
+    "blank_share": 0.6156,
+    "fr_val_per": 0.08219
+   }
+  ]
+ },
+ "predictions (METHODOLOGY.md §4.69)": {
+  "1: validation frame entropy at the chosen epoch above k-neutral-cl11-s0's 0.0705": true,
+  "2: below the base on the new learners and on L2-ARCTIC (points)": true,
+  "3: entropy - dictionary below half of (base - dictionary) on the new learners (points)": true,
+  "4: writes the dictionary phone at the new learners' errors more often than the base (point)": true
+ }
+}

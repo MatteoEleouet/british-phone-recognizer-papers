@@ -1,0 +1,22 @@
+{
+ "archive": {
+  "french learners": 43,
+  "england natives": 14,
+  "units": 219,
+  "reliable units": 181,
+  "contrast units": 39,
+  "learner positions, reliable": 7783,
+  "learner errors, reliable": 847,
+  "learner errors, contrasts": 439,
+  "learner errors, taught phones": 557,
+  "learner errors, other phones": 290,
+  "native units heard otherwise, reliable": 126
+ },
+ "l2arctic": {
+  "positions": 58577,
+  "errors": 8876,
+  "speakers": 24,
+  "utterances": 3123,
+  "prompts": 181
+ }
+}

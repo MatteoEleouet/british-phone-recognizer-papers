@@ -1,0 +1,49 @@
+% Figure 1: how a recognizer is scored (a), which recognizers the paper compares (b) and how the fine-tuned network is probed (c).
+% Drawn with TikZ in the paper's own font; every number in it is one the text states.
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize, >={Stealth[length=4.5pt,width=3.5pt]}, line width=0.5pt,
+  box/.style={draw, rounded corners=1.5pt, align=center, inner sep=2.5pt},
+  stage/.style={box, text width=23.4mm, minimum height=14.5mm},
+  rec/.style={box, fill=black!7, text width=#1, minimum height=12mm},
+  rec/.default=31mm,
+  group/.style={draw, dashed, rounded corners=3pt, inner sep=2.6mm, line width=0.4pt},
+  title/.style={font=\footnotesize\itshape, inner sep=1pt, fill=white},
+  panel/.style={font=\footnotesize\bfseries, anchor=west, inner sep=0pt},
+  edge/.style={font=\footnotesize\itshape, inner sep=1.5pt}
+]
+\node[panel] (pa) at (0,0) {(a) Scoring a recognizer on learners};
+\node[stage, anchor=north west] (in) at (0,-0.35) {\textbf{Input}\\ learner's recording; dictionary reading of the text};
+\node[stage, fill=black!7, right=4mm of in] (rc) {\textbf{Recognizer} (CTC)\\ posterior $p_t$ of each symbol, frames of 20\,ms};
+\node[stage, right=4mm of rc] (al) {\textbf{Alignment}\\ CTC Viterbi path of the reading: frames $F_k$ of token $k$};
+\node[stage, right=4mm of al] (sc) {\textbf{Score} $s(k)$, Eq.~(\ref{eq:score});\\ for two recognizers, the mean, Eq.~(\ref{eq:fusion})};
+\node[stage, right=4mm of sc] (au) {\textbf{Phone-stratified AUC}, Eq.~(\ref{eq:auc}): errors against correct sounds of the same phone};
+\node[stage, right=4mm of au] (bs) {\textbf{Paired difference}:\\ 95\,\% bootstrap over speakers $\times$ words ($\times$ seeds)};
+\foreach \x/\y in {in/rc, rc/al, al/sc, sc/au, au/bs} \draw[->] (\x) -- (\y);
+
+\node[rec=36mm, minimum height=10.5mm, anchor=north west] (dict) at (0.27,-3.15) {\textbf{British speech, dictionary labels}\\ \val{hours}\,h, half spliced with the same phone};
+\node[rec=36mm, minimum height=10.5mm, below=3mm of dict] (contra) {\textbf{British speech, contradictions}\\ spliced with another phone; the label follows};
+\node[rec=36mm, minimum height=10.5mm, below=3mm of contra] (tft) {\textbf{TIMIT speech}\\ hand transcriptions or dictionary labels};
+\node[rec=29mm, anchor=north west] (timit) at (10.05,-3.15) {\textbf{TIMIT recognizer}\\ public XLS-R, hand labels};
+\node[rec=29mm, below=5mm of timit] (head) {\textbf{Head}, 4\,M parameters, on the frozen base encoder};
+\node[rec=29mm, right=5mm of timit] (gb) {\textbf{XLS-R trained}\\ dictionary labels, British or American speech};
+\node[rec=29mm, right=5mm of head] (us) {\textbf{XLS-R trained on TIMIT}\\ hand or dictionary labels};
+\node[group, fit=(dict) (tft)] (g1) {};
+\node[group, fit=(timit) (head) (gb) (us)] (g2) {};
+\node[rec=27mm] (base) at ($(g1.east)!0.5!(g2.west)$) {\textbf{Base}\\ wav2vec~2.0 \mbox{XLSR-53}, CTC on Common Voice, eSpeak labels};
+\node[title] at (g1.north) {fine-tuned, Sections~\ref{sec:adapt}--\ref{sec:where}};
+\node[title] at (g2.north) {second opinions, Section~\ref{sec:helps}};
+\draw[->] (base.west) -- node[edge, above] {fine-tune} (g1.east |- base.west);
+\draw[->] (base.east) -- node[edge, above] {kept} (g2.west |- base.east);
+\draw[->, dashed] (timit) -- node[edge, right] {imitated} (head);
+
+\node[panel] (pc) at (0,-8.35) {(c) Interventions on the fine-tuned network (Section~\ref{sec:where})};
+\node[stage, text width=37mm, anchor=north west] (sw) at (0,-8.7) {\textbf{Weight swaps}: blocks of layers put back to the base's weights};
+\node[stage, text width=37mm, right=4mm of sw] (pt) {\textbf{Activation patching}: the base's residual stream or attention outputs fed into the fine-tuned model};
+\node[stage, text width=37mm, right=4mm of pt] (ms) {\textbf{Attention masks}: a limited window in layers 9--16, local, random or shifted};
+\node[stage, text width=37mm, right=4mm of ms] (pr) {\textbf{Probes and readouts}: probes, output drift, value zeroing, silenced sounds, a retrained output layer};
+\end{tikzpicture}
+\caption{The study at a glance. (a)~Every expected phone of a learner's reading gets the score of Equation~(\ref{eq:score}); its ability to rank errors above correct productions of the same phone is the phone-stratified AUC, compared between recognizers through paired bootstrap intervals. (b)~The base is fine-tuned (left) to test predictions P1--P3, or kept and given a second opinion (right); grey boxes are recognizers, the dashed arrow is distillation on untranscribed speech. (c)~The interventions that test P4.}
+\label{fig:overview}
+\end{figure*}

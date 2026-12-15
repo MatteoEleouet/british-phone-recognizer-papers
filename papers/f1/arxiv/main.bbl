@@ -1,0 +1,201 @@
+\begin{thebibliography}{28}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bisani and Ney(2004)]{bisani2004}
+M.~Bisani and H.~Ney.
+\newblock {Bootstrap estimates for confidence intervals in ASR performance
+  evaluation}.
+\newblock In \emph{2004 IEEE International Conference on Acoustics, Speech, and
+  Signal Processing}, volume~1, pages I--409--12. IEEE, 2004.
+
+\bibitem[Bryant et~al.(2017)Bryant, Felice, and Briscoe]{bryant2017}
+Christopher Bryant, Mariano Felice, and Ted Briscoe.
+\newblock {Automatic Annotation and Evaluation of Error Types for Grammatical
+  Error Correction}.
+\newblock In \emph{Proceedings of the 55th Annual Meeting of the Association
+  for Computational Linguistics (Volume 1: Long Papers)}, pages 793--805.
+  Association for Computational Linguistics, 2017.
+
+\bibitem[Cameron et~al.(2008)Cameron, Gelbach, and Miller]{cameron2008}
+A.~Colin Cameron, Jonah~B. Gelbach, and Douglas~L. Miller.
+\newblock {Bootstrap-Based Improvements for Inference with Clustered Errors}.
+\newblock \emph{Review of Economics and Statistics}, 90\penalty0 (3):\penalty0
+  414--427, 2008.
+
+\bibitem[Campbell(1979)]{campbell1979}
+Donald~T. Campbell.
+\newblock {Assessing the impact of planned social change}.
+\newblock \emph{Evaluation and Program Planning}, 2\penalty0 (1):\penalty0
+  67--90, 1979.
+
+\bibitem[Dahlmeier and Ng(2012)]{dahlmeier2012}
+Daniel Dahlmeier and Hwee~Tou Ng.
+\newblock {Better Evaluation for Grammatical Error Correction}.
+\newblock In \emph{Proceedings of the 2012 Conference of the {N}orth {A}merican
+  Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human
+  Language Technologies}, pages 568--572. Association for Computational
+  Linguistics, 2012.
+
+\bibitem[Das and Gutierrez-Osuna(2024)]{das2024}
+Anurag Das and Ricardo Gutierrez-Osuna.
+\newblock {Improving Mispronunciation Detection Using Speech Reconstruction}.
+\newblock \emph{IEEE/ACM Transactions on Audio, Speech, and Language
+  Processing}, 32:\penalty0 4420--4433, 2024.
+
+\bibitem[Feng et~al.(2020)Feng, Fu, Chen, and Chen]{feng2020}
+Yiqing Feng, Guanyu Fu, Qingcai Chen, and Kai Chen.
+\newblock {SED-MDD: Towards Sentence Dependent End-To-End Mispronunciation
+  Detection and Diagnosis}.
+\newblock In \emph{ICASSP 2020 - 2020 IEEE International Conference on
+  Acoustics, Speech and Signal Processing (ICASSP)}, pages 3492--3496. IEEE,
+  2020.
+
+\bibitem[Ferrer(2023)]{ferrer2022}
+Luciana Ferrer.
+\newblock {Analysis and Comparison of Classification Metrics}.
+\newblock arXiv:2209.05355, 2023.
+
+\bibitem[Fu et~al.(2021)Fu, Lin, Ke, Xie, Zhang, and Lin]{fu2021}
+Kaiqi Fu, Jones Lin, Dengfeng Ke, Yanlu Xie, Jinsong Zhang, and Binghuai Lin.
+\newblock {A Full Text-Dependent End to End Mispronunciation Detection and
+  Diagnosis with Easy Data Augmentation Techniques}.
+\newblock arXiv:2104.08428, 2021.
+
+\bibitem[Garofolo et~al.(1993)Garofolo, Lamel, Fisher, Pallett, Dahlgren, Zue,
+  and Fiscus]{timit1993}
+John~S. Garofolo, Lori~F. Lamel, William~M. Fisher, David~S. Pallett, Nancy~L.
+  Dahlgren, Victor Zue, and Jonathan~G. Fiscus.
+\newblock {TIMIT Acoustic-Phonetic Continuous Speech Corpus}.
+\newblock Linguistic Data Consortium, 1993.
+
+\bibitem[Geng et~al.(2026{\natexlab{a}})Geng, Saito, and Minematsu]{gengif2026}
+Haopeng Geng, Daisuke Saito, and Nobuaki Minematsu.
+\newblock {IF-MDD: Indirect Fusion for Prompt-Free Mispronunciation Detection
+  and Diagnosis}.
+\newblock ICASSP 2026, as listed by the authors (no registry record found);
+  code: \url{https://github.com/Secondtonumb/IF-MDD}, 2026{\natexlab{a}}.
+
+\bibitem[Geng et~al.(2026{\natexlab{b}})Geng, Yang, Chen, Sun, Saito, and
+  Minematsu]{geng2026}
+Haopeng Geng, Longfei Yang, Xi~Chen, Haitong Sun, Daisuke Saito, and Nobuaki
+  Minematsu.
+\newblock {Beyond Acoustic Sparsity and Linguistic Bias: A Prompt-Free Paradigm
+  for Mispronunciation Detection and Diagnosis}.
+\newblock In \emph{Interspeech 2026}, pages 2282--2291. ISCA,
+  2026{\natexlab{b}}.
+
+\bibitem[Guo et~al.(2026)Guo, Lian, Liu, Huang, Narayanan, Wu, Ezzes, Vonk,
+  Miller, Cho, Gorno-Tempini, and Anumanchipalli]{guo2026}
+Chenxu Guo, Jiachen Lian, Yisi Liu, Baihe Huang, Shriyaa Narayanan, Bixing Wu,
+  Zoe Ezzes, Jet Vonk, Zachary Miller, Cheol~Jun Cho, Maria Gorno-Tempini, and
+  Gopala Anumanchipalli.
+\newblock {HuPER: A Human-Inspired Framework for Phonetic Perception}.
+\newblock arXiv:2602.01634, 2026.
+
+\bibitem[Hsu et~al.(2021)Hsu, Bolte, Tsai, Lakhotia, Salakhutdinov, and
+  Mohamed]{hsu2021}
+Wei-Ning Hsu, Benjamin Bolte, Yao-Hung~Hubert Tsai, Kushal Lakhotia, Ruslan
+  Salakhutdinov, and Abdelrahman Mohamed.
+\newblock {HuBERT: Self-Supervised Speech Representation Learning by Masked
+  Prediction of Hidden Units}.
+\newblock \emph{IEEE/ACM Transactions on Audio, Speech, and Language
+  Processing}, 29:\penalty0 3451--3460, 2021.
+
+\bibitem[Jacobs and Wallach(2021)]{jacobs2021}
+Abigail~Z. Jacobs and Hanna Wallach.
+\newblock {Measurement and Fairness}.
+\newblock arXiv:1912.05511, 2021.
+
+\bibitem[Leung et~al.(2019)Leung, Liu, and Meng]{leung2019}
+Wai-Kim Leung, Xunying Liu, and Helen Meng.
+\newblock {CNN-RNN-CTC Based End-to-end Mispronunciation Detection and
+  Diagnosis}.
+\newblock In \emph{ICASSP 2019 - 2019 IEEE International Conference on
+  Acoustics, Speech and Signal Processing (ICASSP)}, pages 8132--8136. IEEE,
+  2019.
+
+\bibitem[Li et~al.(2017)Li, Qian, and Meng]{li2017}
+Kun Li, Xiaojun Qian, and Helen Meng.
+\newblock {Mispronunciation Detection and Diagnosis in L2 English Speech Using
+  Multidistribution Deep Neural Networks}.
+\newblock \emph{IEEE/ACM Transactions on Audio, Speech, and Language
+  Processing}, 25\penalty0 (1):\penalty0 193--207, 2017.
+
+\bibitem[Manheim and Garrabrant(2019)]{manheim2018}
+David Manheim and Scott Garrabrant.
+\newblock {Categorizing Variants of Goodhart's Law}.
+\newblock arXiv:1803.04585, 2019.
+
+\bibitem[Owen(2007)]{owen2007}
+Art~B. Owen.
+\newblock {The pigeonhole bootstrap}.
+\newblock \emph{The Annals of Applied Statistics}, 1\penalty0 (2):\penalty0
+  386--411, 2007.
+
+\bibitem[Post(2018)]{post2018}
+Matt Post.
+\newblock {A Call for Clarity in Reporting BLEU Scores}.
+\newblock In \emph{Proceedings of the Third Conference on Machine Translation:
+  Research Papers}, pages 186--191. Association for Computational Linguistics,
+  2018.
+
+\bibitem[Qian et~al.(2010)Qian, Meng, and Soong]{qian2010}
+Xiaojun Qian, Helen Meng, and Frank Soong.
+\newblock {Capturing L2 segmental mispronunciations with joint-sequence models
+  in Computer-Aided Pronunciation Training (CAPT)}.
+\newblock In \emph{2010 7th International Symposium on Chinese Spoken Language
+  Processing}, pages 84--88. IEEE, 2010.
+
+\bibitem[Reiter(2018)]{reiter2018}
+Ehud Reiter.
+\newblock {A Structured Review of the Validity of BLEU}.
+\newblock \emph{Computational Linguistics}, 44\penalty0 (3):\penalty0 393--401,
+  2018.
+
+\bibitem[Shi et~al.(2026)Shi, Rackauckas, Yip, Halpern, Campos, Brace, Yang,
+  Feng, Shi, Narayanan, Satterfield, and Xu]{shi2026}
+Zhonghao Shi, Zackary Rackauckas, Jasmine Yip, Savannah Halpern, Simon Campos,
+  Lauren Brace, Emma Yang, Tiantian Feng, Xuan Shi, Shrikanth Narayanan, Teresa
+  Satterfield, and Ying Xu.
+\newblock {PEDBench: Can Speech Models Detect Phonetic Errors?}
+\newblock arXiv:2610.20830, 2026.
+
+\bibitem[Tu et~al.(2026)Tu, Khanh, Dat, Huan, Van~Luong, Cuong, and
+  Thu~Trang]{tu2025}
+Huu~Tuong Tu, Ha~Viet Khanh, Tran~Tien Dat, Vu~Huan, Thien Van~Luong,
+  Nguyen~Tien Cuong, and Nguyen~Thi Thu~Trang.
+\newblock {Mispronunciation Detection and Diagnosis Without Model Training: A
+  Retrieval-Based Approach}.
+\newblock In \emph{ICASSP 2026 - 2026 IEEE International Conference on
+  Acoustics, Speech and Signal Processing (ICASSP)}, pages 16312--16316. IEEE,
+  2026.
+
+\bibitem[Vidal et~al.(2023)Vidal, Riera, and Ferrer]{vidal2023}
+Jazmin Vidal, Pablo Riera, and Luciana Ferrer.
+\newblock {Mispronunciation detection using self-supervised speech
+  representations}.
+\newblock arXiv:2307.16324, 2023.
+
+\bibitem[Xu et~al.(2022)Xu, Baevski, and Auli]{xu2022}
+Qiantong Xu, Alexei Baevski, and Michael Auli.
+\newblock {Simple and Effective Zero-shot Cross-lingual Phoneme Recognition}.
+\newblock In \emph{Interspeech 2022}, pages 2113--2117. ISCA, 2022.
+
+\bibitem[Yan et~al.(2020)Yan, Wu, Hung, and Chen]{yan2020}
+Bi-Cheng Yan, Meng-Che Wu, Hsiao-Tsung Hung, and Berlin Chen.
+\newblock {An End-to-End Mispronunciation Detection System for L2 English
+  Speech Leveraging Novel Anti-Phone Modeling}.
+\newblock In \emph{Interspeech 2020}, pages 3032--3036. ISCA, 2020.
+
+\bibitem[Zhao et~al.(2018)Zhao, Sonsaat, Silpachai, Lucic,
+  Chukharev-Hudilainen, Levis, and Gutierrez-Osuna]{l2arctic2018}
+Guanlong Zhao, Sinem Sonsaat, Alif Silpachai, Ivana Lucic, Evgeny
+  Chukharev-Hudilainen, John Levis, and Ricardo Gutierrez-Osuna.
+\newblock {L2-ARCTIC: A Non-native English Speech Corpus}.
+\newblock In \emph{Interspeech 2018}, pages 2783--2787. ISCA, 2018.
+
+\end{thebibliography}

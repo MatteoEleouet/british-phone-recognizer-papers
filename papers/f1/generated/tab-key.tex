@@ -1,0 +1,29 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & MCC & \multicolumn{5}{c}{F1 (points) under the rule} \\
+\cmidrule(l){3-7}
+Paired difference & (primary) & Usual & Usual+diag. & Canonical & Strict & Str.+diag. \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{T1: padding}} \\[1pt]
+Base $+$ 1 random phone $-$ base & \val{k.rand1-base.mcc.vstar} & \val{k.rand1-base.usual.vstar} & \val{k.rand1-base.heard.vstar} & \val{k.rand1-base.places.vstar} & \val{k.rand1-base.strict.vstar} & \val{k.rand1-base.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.rand1-base.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand1-base.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand1-base.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand1-base.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand1-base.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand1-base.sd.ci}\phantom{$^{*}$}} \\[2pt]
+Base $+$ 4 random phones $-$ base & \val{k.rand4-base.mcc.vstar} & \val{k.rand4-base.usual.vstar} & \val{k.rand4-base.heard.vstar} & \val{k.rand4-base.places.vstar} & \val{k.rand4-base.strict.vstar} & \val{k.rand4-base.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.rand4-base.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand4-base.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand4-base.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand4-base.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand4-base.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rand4-base.sd.ci}\phantom{$^{*}$}} \\[2pt]
+Released $+$ 1 random phone $-$ released & \val{k.relpad-rel.mcc.vstar} & \val{k.relpad-rel.usual.vstar} & \val{k.relpad-rel.heard.vstar} & \val{k.relpad-rel.places.vstar} & \val{k.relpad-rel.strict.vstar} & \val{k.relpad-rel.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.relpad-rel.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.relpad-rel.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.relpad-rel.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.relpad-rel.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.relpad-rel.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.relpad-rel.sd.ci}\phantom{$^{*}$}} \\[2pt]
+\multicolumn{7}{@{}l}{\emph{T2: outputs without audio}} \\[1pt]
+Released $-$ other learners' errors & \val{k.rel-text.mcc.vstar} & \val{k.rel-text.usual.vstar} & \val{k.rel-text.heard.vstar} & \val{k.rel-text.places.vstar} & \val{k.rel-text.strict.vstar} & \val{k.rel-text.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.rel-text.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-text.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-text.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-text.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-text.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-text.sd.ci}\phantom{$^{*}$}} \\[2pt]
+Released $-$ phone prior & \val{k.rel-prior.mcc.vstar} & \val{k.rel-prior.usual.vstar} & \val{k.rel-prior.heard.vstar} & \val{k.rel-prior.places.vstar} & \val{k.rel-prior.strict.vstar} & \val{k.rel-prior.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.rel-prior.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-prior.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-prior.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-prior.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-prior.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-prior.sd.ci}\phantom{$^{*}$}} \\[2pt]
+Base $-$ other learners' errors & \val{k.base-text.mcc.vstar} & \val{k.base-text.usual.vstar} & \val{k.base-text.heard.vstar} & \val{k.base-text.places.vstar} & \val{k.base-text.strict.vstar} & \val{k.base-text.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.base-text.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-text.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-text.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-text.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-text.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-text.sd.ci}\phantom{$^{*}$}} \\[2pt]
+Base $-$ phone prior & \val{k.base-prior.mcc.vstar} & \val{k.base-prior.usual.vstar} & \val{k.base-prior.heard.vstar} & \val{k.base-prior.places.vstar} & \val{k.base-prior.strict.vstar} & \val{k.base-prior.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.base-prior.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-prior.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-prior.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-prior.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-prior.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.base-prior.sd.ci}\phantom{$^{*}$}} \\[2pt]
+\multicolumn{7}{@{}l}{\emph{Systems}} \\[1pt]
+Retrieval $-$ released & \val{k.retr-rel.mcc.vstar} & \val{k.retr-rel.usual.vstar} & \val{k.retr-rel.heard.vstar} & \val{k.retr-rel.places.vstar} & \val{k.retr-rel.strict.vstar} & \val{k.retr-rel.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.retr-rel.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.retr-rel.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.retr-rel.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.retr-rel.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.retr-rel.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.retr-rel.sd.ci}\phantom{$^{*}$}} \\[2pt]
+Released $-$ base & \val{k.rel-base.mcc.vstar} & \val{k.rel-base.usual.vstar} & \val{k.rel-base.heard.vstar} & \val{k.rel-base.places.vstar} & \val{k.rel-base.strict.vstar} & \val{k.rel-base.sd.vstar} \\
+\multicolumn{1}{l}{} & {\scriptsize \val{k.rel-base.mcc.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-base.usual.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-base.heard.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-base.places.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-base.strict.ci}\phantom{$^{*}$}} & {\scriptsize \val{k.rel-base.sd.ci}\phantom{$^{*}$}} \\[2pt]
+\bottomrule
+\end{tabular}

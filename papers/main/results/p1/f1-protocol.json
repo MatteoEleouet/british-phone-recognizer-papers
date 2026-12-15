@@ -1,0 +1,322 @@
+{
+ "limits": [
+  [
+   1,
+   0.2
+  ],
+  [
+   3,
+   0.3
+  ]
+ ],
+ "reference phones as they are": {
+  "usual F1, precision, recall": [
+   0.1137,
+   0.9667,
+   0.0604
+  ],
+  "strict": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "places only": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.0004,
+   0.8621
+  ],
+  "phone error rate": 0.1474
+ },
+ "text only": {
+  "usual F1, precision, recall": [
+   0.4297,
+   0.3261,
+   0.6297
+  ],
+  "strict": [
+   0.3981,
+   0.305,
+   0.573
+  ],
+  "places only": [
+   0.4069,
+   0.3061,
+   0.6065
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.2188,
+   0.3685
+  ],
+  "phone error rate": 0.2798
+ },
+ "text only, and the first language": {
+  "usual F1, precision, recall": [
+   0.4566,
+   0.3878,
+   0.5552
+  ],
+  "strict": [
+   0.4269,
+   0.3675,
+   0.5091
+  ],
+  "places only": [
+   0.4376,
+   0.3683,
+   0.5389
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.1474,
+   0.33
+  ],
+  "phone error rate": 0.2207
+ },
+ "all 39 phones for each reference phone": {
+  "usual F1, precision, recall": [
+   0.877,
+   0.9997,
+   0.7812
+  ],
+  "strict": [
+   0.0004,
+   0.0002,
+   0.0537
+  ],
+  "places only": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.0,
+   0.0326
+  ],
+  "phone error rate": 38.9453
+ },
+ "PER-MDD, as the paper": {
+  "usual F1, precision, recall": [
+   0.7149,
+   0.7728,
+   0.665
+  ],
+  "strict": [
+   0.0485,
+   0.0276,
+   0.2001
+  ],
+  "places only": [
+   0.2476,
+   0.4542,
+   0.1702
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.0329,
+   0.3478
+  ],
+  "phone error rate": 1.1318
+ },
+ "PER-MDD, other sentences only": {
+  "usual F1, precision, recall": [
+   0.702,
+   0.7226,
+   0.6826
+  ],
+  "strict": [
+   0.0498,
+   0.0282,
+   0.2167
+  ],
+  "places only": [
+   0.2561,
+   0.406,
+   0.1871
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.0441,
+   0.3531
+  ],
+  "phone error rate": 1.1938
+ },
+ "PER-MDD, whole training part": {
+  "usual F1, precision, recall": [
+   0.7135,
+   0.8087,
+   0.6384
+  ],
+  "strict": [
+   0.052,
+   0.0302,
+   0.1885
+  ],
+  "places only": [
+   0.2402,
+   0.4992,
+   0.1582
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.0254,
+   0.3486
+  ],
+  "phone error rate": 0.9862
+ },
+ "PER-MDD, whole training part, other sentences only": {
+  "usual F1, precision, recall": [
+   0.7093,
+   0.7586,
+   0.666
+  ],
+  "strict": [
+   0.0532,
+   0.0305,
+   0.208
+  ],
+  "places only": [
+   0.2555,
+   0.4463,
+   0.179
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.0356,
+   0.3567
+  ],
+  "phone error rate": 1.0671
+ },
+ "base recognizer": {
+  "usual F1, precision, recall": [
+   0.4427,
+   0.3949,
+   0.5038
+  ],
+  "strict": [
+   0.3874,
+   0.336,
+   0.4573
+  ],
+  "places only": [
+   0.4034,
+   0.3599,
+   0.4589
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.1299,
+   0.3811
+  ],
+  "phone error rate": 0.228
+ },
+ "base, second choice added": {
+  "usual F1, precision, recall": [
+   0.7459,
+   0.6596,
+   0.8582
+  ],
+  "strict": [
+   0.0816,
+   0.0464,
+   0.3403
+  ],
+  "places only": [
+   0.3534,
+   0.4004,
+   0.3164
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.0745,
+   0.3245
+  ],
+  "phone error rate": 1.0984
+ },
+ "base, 1 random phone added after each": {
+  "usual F1, precision, recall": [
+   0.6834,
+   0.551,
+   0.8996
+  ],
+  "strict": [
+   0.1017,
+   0.0574,
+   0.4425
+  ],
+  "places only": [
+   0.3875,
+   0.3556,
+   0.4258
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.1233,
+   0.6958
+  ],
+  "phone error rate": 1.1852
+ },
+ "base, 2 random phones added after each": {
+  "usual F1, precision, recall": [
+   0.6856,
+   0.5575,
+   0.8901
+  ],
+  "strict": [
+   0.0532,
+   0.0285,
+   0.408
+  ],
+  "places only": [
+   0.3619,
+   0.3405,
+   0.3861
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.1188,
+   0.6458
+  ],
+  "phone error rate": 2.1712
+ },
+ "base, 4 random phones added after each": {
+  "usual F1, precision, recall": [
+   0.6973,
+   0.5788,
+   0.8769
+  ],
+  "strict": [
+   0.0252,
+   0.0131,
+   0.3613
+  ],
+  "places only": [
+   0.3358,
+   0.3342,
+   0.3374
+  ],
+  "usual false rejections, diagnosis errors": [
+   0.1073,
+   0.5663
+  ],
+  "phone error rate": 4.1464
+ },
+ "usual F1, gap first, match 1": {
+  "text only": 0.4252,
+  "PER-MDD, as the paper": 0.7161,
+  "PER-MDD, other sentences only": 0.7025,
+  "base recognizer": 0.4499,
+  "base, second choice added": 0.7628,
+  "base, 1 random phone added after each": 0.6668
+ },
+ "usual F1, pair first, match 0": {
+  "text only": 0.4268,
+  "PER-MDD, as the paper": 0.7127,
+  "PER-MDD, other sentences only": 0.6998,
+  "base recognizer": 0.4394,
+  "base, second choice added": 0.7412,
+  "base, 1 random phone added after each": 0.6796
+ },
+ "usual F1, gap first, match 0": {
+  "text only": 0.4234,
+  "PER-MDD, as the paper": 0.716,
+  "PER-MDD, other sentences only": 0.702,
+  "base recognizer": 0.4497,
+  "base, second choice added": 0.7627,
+  "base, 1 random phone added after each": 0.6661
+ }
+}

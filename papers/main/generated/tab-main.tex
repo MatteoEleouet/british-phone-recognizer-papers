@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lcrcccrrrr@{}}
+\toprule
+ & & Native & \multicolumn{3}{c}{Phone-stratified AUC} & \multicolumn{3}{c}{Flagged, limits set on natives (\%)} & Errors at 5\,\% \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Recognizer & Seeds & PER (\%) & Archive & contrasts & L2-ARCTIC & errors & right units & natives & right units \\
+\midrule
+Base, unadapted & 1 & 19.6 & 0.784 & 0.850 & 0.787 & 47.0 & 7.6 & 5.7 & 41.2 \\
+\midrule
+Native speech, neutral splices & 3 & 6.3 & 0.758 & 0.813 & 0.748 & 48.0 & 12.0 & 6.8 & 32.3 \\
+Native speech, French-typical & 3 & 6.6 & 0.783 & 0.850 & 0.767 & 54.2 & 13.1 & 6.1 & 36.9 \\
+Native speech, any-sound & 3 & 6.6 & 0.772 & 0.821 & 0.765 & 51.1 & 12.5 & 6.2 & 34.8 \\
+\midrule
+ASR encoder, any-sound 25\,\% & 3 & 4.9 & 0.774 & 0.789 & 0.740 & 44.8 & 16.0 & 7.7 & 27.2 \\
+\midrule
+KoelLabs & 1 & -- & 0.807 & 0.836 & -- & 39.3 & 7.2 & 5.4 & 31.8 \\
+KoelLabs + base, mean score & 1 & -- & 0.815 & 0.860 & -- & 45.9 & 7.3 & 5.8 & 39.4 \\
+\bottomrule
+\end{tabular}

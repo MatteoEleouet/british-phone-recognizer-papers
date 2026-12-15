@@ -1,0 +1,17 @@
+{"audio_seconds_to_load": 13}
+{"split": "asr", "utterances": 9775, "hours": 10.87}
+{"split": "asr-val", "utterances": 291, "hours": 0.49}
+{"epoch": 0, "val_loss": 1.0353, "val_per": 0.19608, "frame_entropy": 0.2775, "blank_share": 0.7842}
+{"step": 100, "total": 816, "train_loss": 1.454, "val_loss": 0.908, "val_per": 0.17372, "grad_norm_mean": 0.491, "grad_norm_max": 0.784, "lr": 9.74e-05}
+{"step": 200, "total": 816, "train_loss": 1.2359, "val_loss": 0.7915, "val_per": 0.15791, "grad_norm_mean": 0.313, "grad_norm_max": 0.424, "lr": 8.38e-05}
+{"step": 300, "total": 816, "train_loss": 1.1171, "val_loss": 0.718, "val_per": 0.1543, "grad_norm_mean": 0.305, "grad_norm_max": 0.615, "lr": 7.02e-05}
+{"step": 400, "total": 816, "train_loss": 1.049, "val_loss": 0.674, "val_per": 0.1467, "grad_norm_mean": 0.296, "grad_norm_max": 0.427, "lr": 5.66e-05}
+{"epoch": 1, "val_loss": 0.6625, "val_per": 0.13836, "seconds": 49, "frame_entropy": 0.1757, "blank_share": 0.768}
+{"step": 500, "total": 816, "train_loss": 0.992, "val_loss": 0.6506, "val_per": 0.13406, "grad_norm_mean": 0.28, "grad_norm_max": 0.421, "lr": 4.3e-05}
+{"step": 600, "total": 816, "train_loss": 0.9982, "val_loss": 0.6356, "val_per": 0.12902, "grad_norm_mean": 0.272, "grad_norm_max": 0.42, "lr": 2.94e-05}
+{"step": 700, "total": 816, "train_loss": 0.951, "val_loss": 0.6286, "val_per": 0.12796, "grad_norm_mean": 0.259, "grad_norm_max": 0.417, "lr": 1.58e-05}
+{"step": 800, "total": 816, "train_loss": 0.9436, "val_loss": 0.6258, "val_per": 0.12659, "grad_norm_mean": 0.251, "grad_norm_max": 0.365, "lr": 2.18e-06}
+{"epoch": 2, "val_loss": 0.6257, "val_per": 0.12653, "seconds": 43, "frame_entropy": 0.1621, "blank_share": 0.7675}
+{"epoch": 3, "val_loss": 0.6257, "val_per": 0.12653, "seconds": 2, "frame_entropy": 0.1621, "blank_share": 0.7675}
+{"best_val_per": 0.12653, "base_val_per": 0.19608}
+{"exported": "model.onnx"}

@@ -1,0 +1,174 @@
+{
+ "AUC": {
+  "base": {
+   "L2-ARCTIC": [
+    0.7867,
+    0.7355,
+    0.827
+   ],
+   "new learners": [
+    0.7846,
+    0.7617,
+    0.8049
+   ]
+  },
+  "free control": {
+   "L2-ARCTIC": [
+    0.7448,
+    0.6955,
+    0.7844
+   ],
+   "new learners": [
+    0.7479,
+    0.7237,
+    0.7716
+   ]
+  },
+  "control, limited at inference": {
+   "L2-ARCTIC": [
+    0.7916,
+    0.7486,
+    0.826
+   ],
+   "new learners": [
+    0.7522,
+    0.7296,
+    0.7731
+   ]
+  },
+  "trained with the limit": {
+   "L2-ARCTIC": [
+    0.7864,
+    0.7427,
+    0.8209
+   ],
+   "new learners": [
+    0.7711,
+    0.7465,
+    0.7922
+   ]
+  },
+  "contradictions, free": {
+   "L2-ARCTIC": [
+    0.7677,
+    0.7223,
+    0.8067
+   ],
+   "new learners": [
+    0.7794,
+    0.7585,
+    0.7959
+   ]
+  },
+  "contradictions, trained with the limit": {
+   "L2-ARCTIC": [
+    0.7938,
+    0.75,
+    0.8285
+   ],
+   "new learners": [
+    0.7792,
+    0.756,
+    0.799
+   ]
+  }
+ },
+ "minus": {
+  "trained with the limit - free control": {
+   "L2-ARCTIC": [
+    0.0416,
+    0.0289,
+    0.0552
+   ],
+   "new learners": [
+    0.0233,
+    0.0066,
+    0.0396
+   ]
+  },
+  "trained with the limit - base": {
+   "L2-ARCTIC": [
+    -0.0003,
+    -0.0129,
+    0.0151
+   ],
+   "new learners": [
+    -0.0135,
+    -0.0248,
+    -0.0022
+   ]
+  },
+  "trained with the limit - control, limited at inference": {
+   "L2-ARCTIC": [
+    -0.0052,
+    -0.0152,
+    0.0045
+   ],
+   "new learners": [
+    0.0189,
+    0.0052,
+    0.0339
+   ]
+  },
+  "control, limited at inference - free control": {
+   "L2-ARCTIC": [
+    0.0468,
+    0.0327,
+    0.0617
+   ],
+   "new learners": [
+    0.0043,
+    -0.0161,
+    0.0231
+   ]
+  },
+  "free control - base": {
+   "L2-ARCTIC": [
+    -0.0419,
+    -0.0527,
+    -0.0298
+   ],
+   "new learners": [
+    -0.0367,
+    -0.0486,
+    -0.0241
+   ]
+  },
+  "contradictions, trained with the limit - base": {
+   "L2-ARCTIC": [
+    0.0071,
+    -0.0059,
+    0.0243
+   ],
+   "new learners": [
+    -0.0054,
+    -0.0176,
+    0.0062
+   ]
+  },
+  "contradictions, trained with the limit - trained with the limit": {
+   "L2-ARCTIC": [
+    0.0074,
+    0.0042,
+    0.011
+   ],
+   "new learners": [
+    0.0081,
+    0.0041,
+    0.0118
+   ]
+  },
+  "contradictions, trained with the limit - contradictions, free": {
+   "L2-ARCTIC": [
+    0.0261,
+    0.0157,
+    0.0377
+   ],
+   "new learners": [
+    -0.0001,
+    -0.0139,
+    0.014
+   ]
+  }
+ }
+}

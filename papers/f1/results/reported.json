@@ -1,0 +1,113 @@
+{
+ "_about": "Figures read in the papers cited, on the page given. Every other number of the paper is in the result files.",
+ "literature": {
+  "tu.f1": {
+   "value": "69.60",
+   "source": "Tu et al., arXiv:2511.20107v1, Table 1, row PER-MDD (Ours)"
+  },
+  "tu.precision": {
+   "value": "71.78",
+   "source": "Tu et al., arXiv:2511.20107v1, Table 1"
+  },
+  "tu.recall": {
+   "value": "67.56",
+   "source": "Tu et al., arXiv:2511.20107v1, Table 1"
+  },
+  "tu.frr": {
+   "value": "4.43",
+   "source": "Tu et al., arXiv:2511.20107v1, Table 1"
+  },
+  "tu.der": {
+   "value": "37.77",
+   "source": "Tu et al., arXiv:2511.20107v1, Table 1"
+  },
+  "tu.per": {
+   "value": "104.08",
+   "source": "Tu et al., arXiv:2511.20107v1, Table 1"
+  },
+  "geng.if.f1": {
+   "value": "71.77",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 3, row CROTTC-IF"
+  },
+  "geng.if.per": {
+   "value": "46.52",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 3, row CROTTC-IF"
+  },
+  "geng.crottc.f1": {
+   "value": "62.39",
+   "source": "Geng et al., arXiv:2604.22133v1, Tables 3 and 4(a), row CROTTC"
+  },
+  "geng.crottc.per": {
+   "value": "17.48",
+   "source": "Geng et al., arXiv:2604.22133v1, Tables 3 and 4(a), row CROTTC"
+  },
+  "geng.ottc.f1": {
+   "value": "63.18",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row OTTC"
+  },
+  "geng.ottc.per": {
+   "value": "18.35",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row OTTC"
+  },
+  "geng.ctc.f1": {
+   "value": "57.89",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row CTC"
+  },
+  "geng.ctc.per": {
+   "value": "14.45",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row CTC"
+  },
+  "geng.ctc.ins": {
+   "value": "2.21",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row CTC, column INS"
+  },
+  "geng.ottc.ins": {
+   "value": "8.31",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row OTTC, column INS"
+  },
+  "geng.ottc.per3": {
+   "value": "18.07",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 3, row OTTC (Table 4(a) gives 18.35 for the same model)"
+  },
+  "geng.crctc.f1": {
+   "value": "58.45",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row CRCTC"
+  },
+  "geng.crctc.per": {
+   "value": "14.01",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row CRCTC"
+  },
+  "geng.crctc.ins": {
+   "value": "2.05",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row CRCTC, column INS"
+  },
+  "geng.crottc.ins": {
+   "value": "7.76",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 4(a), row CROTTC, column INS"
+  },
+  "geng.if.der": {
+   "value": "27.47",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 3, row CROTTC-IF, column EDR (diagnosis error rate)"
+  },
+  "geng.ottc.der": {
+   "value": "22.12",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 3, row OTTC, column EDR (diagnosis error rate)"
+  },
+  "geng.crottc.der": {
+   "value": "22.06",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 3, row CROTTC, column EDR (diagnosis error rate)"
+  },
+  "geng.split.train": {
+   "value": "2\\,429",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 1, L2-ARCTIC, Train Utt."
+  },
+  "geng.split.val": {
+   "value": "268",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 1, L2-ARCTIC, Val Utt."
+  },
+  "geng.split.test": {
+   "value": "900",
+   "source": "Geng et al., arXiv:2604.22133v1, Table 1, L2-ARCTIC, Test Utt."
+  }
+ }
+}

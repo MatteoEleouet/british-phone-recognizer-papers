@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lrrrlll@{}}
+\toprule
+ & \multicolumn{2}{c}{PER (\%)} & Expected & \multicolumn{3}{c}{Phone-stratified AUC: base, then change from it} \\
+\cmidrule(lr){2-3}\cmidrule(l){5-7}
+Recognizer & natives & learners & phone (\%) & Archive & Archive contrasts & L2-ARCTIC \\
+\midrule
+Base & 20.1 & 22.6 & 47.8 & 0.784 & 0.850 & 0.787 \\
+\midrule
+KoelLabs & 21.3 & 22.2 & 49.2 & $+$0.023 [$-$0.018, $+$0.063] & $-$0.014 [$-$0.059, $+$0.035] & trained on it \\
+GBPhone & 16.8 & 26.7 & 58.8 & $-$0.066 [$-$0.120, $-$0.011] & $-$0.084 [$-$0.157, $-$0.016] & $-$0.043 [$-$0.058, $-$0.026] \\
+ZIPA-large & 20.0 & 22.9 & 66.1 & $-$0.087 [$-$0.129, $-$0.032] & $-$0.123 [$-$0.185, $-$0.050] & $-$0.081 [$-$0.104, $-$0.059] \\
+PhoneticXEUS & 22.5 & 25.1 & 76.8 & $-$0.071 [$-$0.136, $-$0.009] & $-$0.105 [$-$0.167, $-$0.027] & $-$0.097 [$-$0.120, $-$0.074] \\
+POWSM-CTC & 42.5 & 42.1 & 5.5 & $-$0.068 [$-$0.118, $-$0.012] & $-$0.073 [$-$0.144, $-$0.012] & $-$0.051 [$-$0.070, $-$0.032] \\
+\bottomrule
+\end{tabular}

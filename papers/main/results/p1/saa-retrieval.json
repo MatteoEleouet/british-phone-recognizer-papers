@@ -1,0 +1,615 @@
+{
+ "primary": "layer 15, centred | british+french | margin",
+ "pool_sizes": {
+  "british": 209807,
+  "french": 210563,
+  "l2a": 74154
+ },
+ "saa": {
+  "reliable": {
+   "base (log posterior ratio)": {
+    "pooled": 0.8115,
+    "per_speaker": 0.7811,
+    "phone_stratified": 0.7675
+   },
+   "layer 15, centred | british+french | margin": {
+    "pooled": 0.8107,
+    "per_speaker": 0.792,
+    "phone_stratified": 0.7564,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, centred | british+french | vote": {
+    "pooled": 0.7952,
+    "per_speaker": 0.7787,
+    "phone_stratified": 0.7346
+   },
+   "layer 15, centred | british | margin": {
+    "pooled": 0.7568,
+    "per_speaker": 0.7348,
+    "phone_stratified": 0.7382,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, centred | british | vote": {
+    "pooled": 0.7371,
+    "per_speaker": 0.7188,
+    "phone_stratified": 0.7229
+   },
+   "layer 15, centred | british+french+l2arctic (human) | margin": {
+    "pooled": 0.821,
+    "per_speaker": 0.8048,
+    "phone_stratified": 0.7561,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, centred | british+french+l2arctic (human) | vote": {
+    "pooled": 0.7991,
+    "per_speaker": 0.7835,
+    "phone_stratified": 0.7263
+   },
+   "layer 15, centred | l2arctic (human), as the paper | margin": {
+    "pooled": 0.8044,
+    "per_speaker": 0.7979,
+    "phone_stratified": NaN,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, centred | l2arctic (human), as the paper | vote": {
+    "pooled": 0.7764,
+    "per_speaker": 0.768,
+    "phone_stratified": NaN
+   },
+   "layer 15, raw | british+french | margin": {
+    "pooled": 0.8161,
+    "per_speaker": 0.7956,
+    "phone_stratified": 0.7617,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, raw | british+french | vote": {
+    "pooled": 0.8015,
+    "per_speaker": 0.7833,
+    "phone_stratified": 0.7434
+   },
+   "layer 15, raw | british | margin": {
+    "pooled": 0.7528,
+    "per_speaker": 0.7306,
+    "phone_stratified": 0.7414,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, raw | british | vote": {
+    "pooled": 0.7297,
+    "per_speaker": 0.7104,
+    "phone_stratified": 0.7257
+   },
+   "layer 15, raw | british+french+l2arctic (human) | margin": {
+    "pooled": 0.8261,
+    "per_speaker": 0.8091,
+    "phone_stratified": 0.7606,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, raw | british+french+l2arctic (human) | vote": {
+    "pooled": 0.8096,
+    "per_speaker": 0.7939,
+    "phone_stratified": 0.7364
+   },
+   "layer 15, raw | l2arctic (human), as the paper | margin": {
+    "pooled": 0.8086,
+    "per_speaker": 0.8009,
+    "phone_stratified": NaN,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, raw | l2arctic (human), as the paper | vote": {
+    "pooled": 0.7809,
+    "per_speaker": 0.7725,
+    "phone_stratified": NaN
+   },
+   "layer 10, centred | british+french | margin": {
+    "pooled": 0.7965,
+    "per_speaker": 0.7754,
+    "phone_stratified": 0.7421
+   },
+   "layer 10, centred | british+french | vote": {
+    "pooled": 0.7814,
+    "per_speaker": 0.7635,
+    "phone_stratified": 0.719
+   },
+   "layer 10, centred | british | margin": {
+    "pooled": 0.7519,
+    "per_speaker": 0.7289,
+    "phone_stratified": 0.7294
+   },
+   "layer 10, centred | british | vote": {
+    "pooled": 0.7371,
+    "per_speaker": 0.719,
+    "phone_stratified": 0.7092
+   },
+   "layer 10, centred | british+french+l2arctic (human) | margin": {
+    "pooled": 0.8083,
+    "per_speaker": 0.7898,
+    "phone_stratified": 0.7463
+   },
+   "layer 10, centred | british+french+l2arctic (human) | vote": {
+    "pooled": 0.7896,
+    "per_speaker": 0.7752,
+    "phone_stratified": 0.7183
+   },
+   "layer 10, centred | l2arctic (human), as the paper | margin": {
+    "pooled": 0.8031,
+    "per_speaker": 0.7961,
+    "phone_stratified": NaN
+   },
+   "layer 10, centred | l2arctic (human), as the paper | vote": {
+    "pooled": 0.7767,
+    "per_speaker": 0.7683,
+    "phone_stratified": NaN
+   },
+   "layer 20, centred | british+french | margin": {
+    "pooled": 0.8138,
+    "per_speaker": 0.7929,
+    "phone_stratified": 0.7608
+   },
+   "layer 20, centred | british+french | vote": {
+    "pooled": 0.7999,
+    "per_speaker": 0.7866,
+    "phone_stratified": 0.7398
+   },
+   "layer 20, centred | british | margin": {
+    "pooled": 0.7682,
+    "per_speaker": 0.7444,
+    "phone_stratified": 0.7404
+   },
+   "layer 20, centred | british | vote": {
+    "pooled": 0.7488,
+    "per_speaker": 0.7302,
+    "phone_stratified": 0.7222
+   },
+   "layer 20, centred | british+french+l2arctic (human) | margin": {
+    "pooled": 0.8246,
+    "per_speaker": 0.806,
+    "phone_stratified": 0.7595
+   },
+   "layer 20, centred | british+french+l2arctic (human) | vote": {
+    "pooled": 0.8077,
+    "per_speaker": 0.792,
+    "phone_stratified": 0.7339
+   },
+   "layer 20, centred | l2arctic (human), as the paper | margin": {
+    "pooled": 0.8084,
+    "per_speaker": 0.8,
+    "phone_stratified": NaN
+   },
+   "layer 20, centred | l2arctic (human), as the paper | vote": {
+    "pooled": 0.782,
+    "per_speaker": 0.7719,
+    "phone_stratified": NaN
+   },
+   "primary, two-way bootstrap vs": {
+    "base": [
+     -0.0677,
+     -0.0131,
+     0.0436
+    ],
+    "base-broad": [
+     -0.0799,
+     -0.032,
+     0.0176
+    ]
+   }
+  },
+  "contrast": {
+   "base (log posterior ratio)": {
+    "pooled": 0.8247,
+    "per_speaker": 0.7679,
+    "phone_stratified": 0.8586
+   },
+   "layer 15, centred | british+french | margin": {
+    "pooled": 0.8024,
+    "per_speaker": 0.77,
+    "phone_stratified": 0.7848,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, centred | british+french | vote": {
+    "pooled": 0.7788,
+    "per_speaker": 0.7522,
+    "phone_stratified": 0.7578
+   },
+   "layer 15, centred | british | margin": {
+    "pooled": 0.7892,
+    "per_speaker": 0.7495,
+    "phone_stratified": 0.785,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, centred | british | vote": {
+    "pooled": 0.7676,
+    "per_speaker": 0.7348,
+    "phone_stratified": 0.762
+   },
+   "layer 15, centred | british+french+l2arctic (human) | margin": {
+    "pooled": 0.8173,
+    "per_speaker": 0.7854,
+    "phone_stratified": 0.7857,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, centred | british+french+l2arctic (human) | vote": {
+    "pooled": 0.7896,
+    "per_speaker": 0.765,
+    "phone_stratified": 0.7554
+   },
+   "layer 15, centred | l2arctic (human), as the paper | margin": {
+    "pooled": 0.811,
+    "per_speaker": 0.7924,
+    "phone_stratified": 0.7325,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, centred | l2arctic (human), as the paper | vote": {
+    "pooled": 0.7834,
+    "per_speaker": 0.7598,
+    "phone_stratified": 0.7026
+   },
+   "layer 15, raw | british+french | margin": {
+    "pooled": 0.8023,
+    "per_speaker": 0.7695,
+    "phone_stratified": 0.7917,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, raw | british+french | vote": {
+    "pooled": 0.775,
+    "per_speaker": 0.7473,
+    "phone_stratified": 0.7647
+   },
+   "layer 15, raw | british | margin": {
+    "pooled": 0.7887,
+    "per_speaker": 0.7515,
+    "phone_stratified": 0.7877,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, raw | british | vote": {
+    "pooled": 0.7641,
+    "per_speaker": 0.7305,
+    "phone_stratified": 0.7624
+   },
+   "layer 15, raw | british+french+l2arctic (human) | margin": {
+    "pooled": 0.82,
+    "per_speaker": 0.7855,
+    "phone_stratified": 0.7933,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, raw | british+french+l2arctic (human) | vote": {
+    "pooled": 0.7925,
+    "per_speaker": 0.7634,
+    "phone_stratified": 0.7647
+   },
+   "layer 15, raw | l2arctic (human), as the paper | margin": {
+    "pooled": 0.816,
+    "per_speaker": 0.8003,
+    "phone_stratified": 0.7403,
+    "phone_stratified_diff_vs_base": [
+     NaN,
+     NaN,
+     NaN
+    ]
+   },
+   "layer 15, raw | l2arctic (human), as the paper | vote": {
+    "pooled": 0.7912,
+    "per_speaker": 0.7702,
+    "phone_stratified": 0.7105
+   },
+   "layer 10, centred | british+french | margin": {
+    "pooled": 0.8028,
+    "per_speaker": 0.7626,
+    "phone_stratified": 0.7908
+   },
+   "layer 10, centred | british+french | vote": {
+    "pooled": 0.7677,
+    "per_speaker": 0.728,
+    "phone_stratified": 0.752
+   },
+   "layer 10, centred | british | margin": {
+    "pooled": 0.7876,
+    "per_speaker": 0.7481,
+    "phone_stratified": 0.7845
+   },
+   "layer 10, centred | british | vote": {
+    "pooled": 0.7683,
+    "per_speaker": 0.7302,
+    "phone_stratified": 0.7607
+   },
+   "layer 10, centred | british+french+l2arctic (human) | margin": {
+    "pooled": 0.8167,
+    "per_speaker": 0.773,
+    "phone_stratified": 0.7951
+   },
+   "layer 10, centred | british+french+l2arctic (human) | vote": {
+    "pooled": 0.7816,
+    "per_speaker": 0.7433,
+    "phone_stratified": 0.7541
+   },
+   "layer 10, centred | l2arctic (human), as the paper | margin": {
+    "pooled": 0.8117,
+    "per_speaker": 0.795,
+    "phone_stratified": 0.7401
+   },
+   "layer 10, centred | l2arctic (human), as the paper | vote": {
+    "pooled": 0.7945,
+    "per_speaker": 0.7714,
+    "phone_stratified": 0.7185
+   },
+   "layer 20, centred | british+french | margin": {
+    "pooled": 0.8035,
+    "per_speaker": 0.7668,
+    "phone_stratified": 0.7912
+   },
+   "layer 20, centred | british+french | vote": {
+    "pooled": 0.7813,
+    "per_speaker": 0.7506,
+    "phone_stratified": 0.7674
+   },
+   "layer 20, centred | british | margin": {
+    "pooled": 0.794,
+    "per_speaker": 0.7577,
+    "phone_stratified": 0.783
+   },
+   "layer 20, centred | british | vote": {
+    "pooled": 0.7733,
+    "per_speaker": 0.738,
+    "phone_stratified": 0.7622
+   },
+   "layer 20, centred | british+french+l2arctic (human) | margin": {
+    "pooled": 0.8191,
+    "per_speaker": 0.7827,
+    "phone_stratified": 0.7968
+   },
+   "layer 20, centred | british+french+l2arctic (human) | vote": {
+    "pooled": 0.7929,
+    "per_speaker": 0.7625,
+    "phone_stratified": 0.7649
+   },
+   "layer 20, centred | l2arctic (human), as the paper | margin": {
+    "pooled": 0.8127,
+    "per_speaker": 0.7894,
+    "phone_stratified": 0.7354
+   },
+   "layer 20, centred | l2arctic (human), as the paper | vote": {
+    "pooled": 0.7892,
+    "per_speaker": 0.7653,
+    "phone_stratified": 0.7209
+   },
+   "primary, two-way bootstrap vs": {
+    "base": [
+     -0.1315,
+     -0.0731,
+     -0.0209
+    ],
+    "base-broad": [
+     -0.1316,
+     -0.0744,
+     -0.0211
+    ]
+   }
+  }
+ },
+ "l2a_held_out": {
+  "base (log posterior ratio)": {
+   "pooled": 0.8051,
+   "per_speaker": 0.7854,
+   "phone_stratified": 0.7902
+  },
+  "layer 15, centred | british+french | margin": {
+   "pooled": 0.7589,
+   "per_speaker": 0.7524,
+   "phone_stratified": 0.7351
+  },
+  "layer 15, centred | british+french | vote": {
+   "pooled": 0.7522,
+   "per_speaker": 0.7434,
+   "phone_stratified": 0.7264
+  },
+  "layer 15, centred | british | margin": {
+   "pooled": 0.7284,
+   "per_speaker": 0.7186,
+   "phone_stratified": 0.7268
+  },
+  "layer 15, centred | british | vote": {
+   "pooled": 0.7207,
+   "per_speaker": 0.7082,
+   "phone_stratified": 0.7144
+  },
+  "layer 15, centred | british+french+l2arctic (human) | margin": {
+   "pooled": 0.7909,
+   "per_speaker": 0.7862,
+   "phone_stratified": 0.7397
+  },
+  "layer 15, centred | british+french+l2arctic (human) | vote": {
+   "pooled": 0.777,
+   "per_speaker": 0.771,
+   "phone_stratified": 0.7278
+  },
+  "layer 15, centred | l2arctic (human), as the paper | margin": {
+   "pooled": 0.7841,
+   "per_speaker": 0.7768,
+   "phone_stratified": 0.7201
+  },
+  "layer 15, centred | l2arctic (human), as the paper | vote": {
+   "pooled": 0.7677,
+   "per_speaker": 0.7606,
+   "phone_stratified": 0.707
+  },
+  "layer 15, raw | british+french | margin": {
+   "pooled": 0.7612,
+   "per_speaker": 0.7536,
+   "phone_stratified": 0.7408
+  },
+  "layer 15, raw | british+french | vote": {
+   "pooled": 0.7554,
+   "per_speaker": 0.7461,
+   "phone_stratified": 0.734
+  },
+  "layer 15, raw | british | margin": {
+   "pooled": 0.7339,
+   "per_speaker": 0.7236,
+   "phone_stratified": 0.728
+  },
+  "layer 15, raw | british | vote": {
+   "pooled": 0.7257,
+   "per_speaker": 0.7125,
+   "phone_stratified": 0.7165
+  },
+  "layer 15, raw | british+french+l2arctic (human) | margin": {
+   "pooled": 0.7938,
+   "per_speaker": 0.7871,
+   "phone_stratified": 0.741
+  },
+  "layer 15, raw | british+french+l2arctic (human) | vote": {
+   "pooled": 0.7786,
+   "per_speaker": 0.7711,
+   "phone_stratified": 0.7283
+  },
+  "layer 15, raw | l2arctic (human), as the paper | margin": {
+   "pooled": 0.7868,
+   "per_speaker": 0.7795,
+   "phone_stratified": 0.7224
+  },
+  "layer 15, raw | l2arctic (human), as the paper | vote": {
+   "pooled": 0.7716,
+   "per_speaker": 0.7646,
+   "phone_stratified": 0.7103
+  },
+  "layer 10, centred | british+french | margin": {
+   "pooled": 0.7518,
+   "per_speaker": 0.7448,
+   "phone_stratified": 0.7295
+  },
+  "layer 10, centred | british+french | vote": {
+   "pooled": 0.7451,
+   "per_speaker": 0.738,
+   "phone_stratified": 0.7202
+  },
+  "layer 10, centred | british | margin": {
+   "pooled": 0.726,
+   "per_speaker": 0.7154,
+   "phone_stratified": 0.7215
+  },
+  "layer 10, centred | british | vote": {
+   "pooled": 0.7202,
+   "per_speaker": 0.7096,
+   "phone_stratified": 0.7092
+  },
+  "layer 10, centred | british+french+l2arctic (human) | margin": {
+   "pooled": 0.7807,
+   "per_speaker": 0.7756,
+   "phone_stratified": 0.7297
+  },
+  "layer 10, centred | british+french+l2arctic (human) | vote": {
+   "pooled": 0.7685,
+   "per_speaker": 0.7632,
+   "phone_stratified": 0.7212
+  },
+  "layer 10, centred | l2arctic (human), as the paper | margin": {
+   "pooled": 0.7784,
+   "per_speaker": 0.7705,
+   "phone_stratified": 0.7148
+  },
+  "layer 10, centred | l2arctic (human), as the paper | vote": {
+   "pooled": 0.7631,
+   "per_speaker": 0.757,
+   "phone_stratified": 0.7029
+  },
+  "layer 20, centred | british+french | margin": {
+   "pooled": 0.7572,
+   "per_speaker": 0.7505,
+   "phone_stratified": 0.7331
+  },
+  "layer 20, centred | british+french | vote": {
+   "pooled": 0.7539,
+   "per_speaker": 0.7452,
+   "phone_stratified": 0.7249
+  },
+  "layer 20, centred | british | margin": {
+   "pooled": 0.7332,
+   "per_speaker": 0.7243,
+   "phone_stratified": 0.7197
+  },
+  "layer 20, centred | british | vote": {
+   "pooled": 0.7301,
+   "per_speaker": 0.718,
+   "phone_stratified": 0.7077
+  },
+  "layer 20, centred | british+french+l2arctic (human) | margin": {
+   "pooled": 0.7975,
+   "per_speaker": 0.7924,
+   "phone_stratified": 0.7429
+  },
+  "layer 20, centred | british+french+l2arctic (human) | vote": {
+   "pooled": 0.7831,
+   "per_speaker": 0.7774,
+   "phone_stratified": 0.7264
+  },
+  "layer 20, centred | l2arctic (human), as the paper | margin": {
+   "pooled": 0.7906,
+   "per_speaker": 0.7835,
+   "phone_stratified": 0.7234
+  },
+  "layer 20, centred | l2arctic (human), as the paper | vote": {
+   "pooled": 0.7741,
+   "per_speaker": 0.7682,
+   "phone_stratified": 0.7069
+  }
+ }
+}

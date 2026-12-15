@@ -1,0 +1,31 @@
+\begin{tabular}{@{}lrr@{}}
+\toprule
+System & L2-ARCTIC & 972 learners \\
+\midrule
+Base & \val{mech.tra.base.l2a} & \val{mech.tra.base.new} \\
+Free run (contradictions) & \val{mech.tra.free.l2a} & \val{mech.tra.free.new} \\
+Limited run (contradictions and limit) & \val{mech.tra.lim.l2a} & \val{mech.tra.lim.new} \\
+Output layer trained alone & \val{mech.hca.head.l2a} & \val{mech.hca.head.new} \\
+Limited run, read without its limit & \val{mech.tra.readfree.l2a} & \val{mech.tra.readfree.new} \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Means of two scores}} \\
+Limited run + free run & \val{mech.tra.pair.l2a} & \val{mech.tra.pair.new} \\
+\quad the same, seed 1 & \val{mech.t1a.pair.l2a} & \val{mech.t1a.pair.new} \\
+Output layer alone + free run & \val{mech.hca.hpair.l2a} & \val{mech.hca.hpair.new} \\
+Base + free run & \val{mech.hca.bpair.l2a} & \val{mech.hca.bpair.new} \\
+Its two readings & \val{mech.tra.two.l2a} & \val{mech.tra.two.new} \\
+Two free runs (seeds 0, 1) & \val{mech.tra.seeds.l2a} & \val{mech.tra.seeds.new} \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Paired differences}} \\
+Limited + free $-$ base & \val{mech.tr.pair-base.l2a} & \val{mech.tr.pair-base.new} \\
+\quad the same, seed 1 & \val{mech.t1.pair-base.l2a} & \val{mech.t1.pair-base.new} \\
+Limited + free $-$ limited run & \val{mech.tr.pair-lim.l2a} & \val{mech.tr.pair-lim.new} \\
+Two readings $-$ base & \val{mech.tr.two-base.l2a} & \val{mech.tr.two-base.new} \\
+Two free runs $-$ one free run & \val{mech.tr.seeds-free.l2a} & \val{mech.tr.seeds-free.new} \\
+Limited + free $-$ two free runs & \val{mech.tr.pair-seeds.l2a} & \val{mech.tr.pair-seeds.new} \\
+Output layer alone + free $-$ base & \val{mech.hc.hpair-base.l2a} & \val{mech.hc.hpair-base.new} \\
+Base + free $-$ base & \val{mech.hc.bpair-base.l2a} & \val{mech.hc.bpair-base.new} \\
+Limited + free $-$ output layer alone + free & \val{mech.hc.pair-hpair.l2a} & \val{mech.hc.pair-hpair.new} \\
+Limited + free $-$ base + free & \val{mech.hc.pair-bpair.l2a} & \val{mech.hc.pair-bpair.new} \\
+\bottomrule
+\end{tabular}

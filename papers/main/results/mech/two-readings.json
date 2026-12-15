@@ -1,0 +1,210 @@
+{
+ "AUC": {
+  "base": {
+   "L2-ARCTIC": [
+    0.7867,
+    0.7355,
+    0.827
+   ],
+   "new learners": [
+    0.7846,
+    0.7617,
+    0.8049
+   ]
+  },
+  "free run": {
+   "L2-ARCTIC": [
+    0.7677,
+    0.7223,
+    0.8067
+   ],
+   "new learners": [
+    0.7794,
+    0.7585,
+    0.7959
+   ]
+  },
+  "limited run": {
+   "L2-ARCTIC": [
+    0.7938,
+    0.75,
+    0.8285
+   ],
+   "new learners": [
+    0.7792,
+    0.756,
+    0.799
+   ]
+  },
+  "limited run, read free": {
+   "L2-ARCTIC": [
+    0.7759,
+    0.7297,
+    0.8122
+   ],
+   "new learners": [
+    0.7704,
+    0.7477,
+    0.7878
+   ]
+  },
+  "free run, seed 1": {
+   "L2-ARCTIC": [
+    0.7673,
+    0.7218,
+    0.8063
+   ],
+   "new learners": [
+    0.7792,
+    0.759,
+    0.7958
+   ]
+  },
+  "its two readings": {
+   "L2-ARCTIC": [
+    0.7976,
+    0.7531,
+    0.8332
+   ],
+   "new learners": [
+    0.7873,
+    0.7642,
+    0.8056
+   ]
+  },
+  "limited run + free run": {
+   "L2-ARCTIC": [
+    0.8011,
+    0.7557,
+    0.8377
+   ],
+   "new learners": [
+    0.7968,
+    0.7755,
+    0.8149
+   ]
+  },
+  "two free seeds": {
+   "L2-ARCTIC": [
+    0.7683,
+    0.723,
+    0.8073
+   ],
+   "new learners": [
+    0.7808,
+    0.7603,
+    0.7971
+   ]
+  }
+ },
+ "minus": {
+  "limited run, read free - limited run": {
+   "L2-ARCTIC": [
+    -0.018,
+    -0.0272,
+    -0.009
+   ],
+   "new learners": [
+    -0.0089,
+    -0.0173,
+    -0.0024
+   ]
+  },
+  "its two readings - limited run": {
+   "L2-ARCTIC": [
+    0.0038,
+    -0.0002,
+    0.0079
+   ],
+   "new learners": [
+    0.0081,
+    0.0046,
+    0.0109
+   ]
+  },
+  "limited run + free run - limited run": {
+   "L2-ARCTIC": [
+    0.0073,
+    0.0028,
+    0.0115
+   ],
+   "new learners": [
+    0.0176,
+    0.012,
+    0.0228
+   ]
+  },
+  "limited run + free run - free run": {
+   "L2-ARCTIC": [
+    0.0334,
+    0.0259,
+    0.0419
+   ],
+   "new learners": [
+    0.0174,
+    0.0082,
+    0.0272
+   ]
+  },
+  "limited run + free run - base": {
+   "L2-ARCTIC": [
+    0.0144,
+    0.0023,
+    0.0297
+   ],
+   "new learners": [
+    0.0122,
+    0.0017,
+    0.0215
+   ]
+  },
+  "its two readings - base": {
+   "L2-ARCTIC": [
+    0.0109,
+    -0.0016,
+    0.0273
+   ],
+   "new learners": [
+    0.0027,
+    -0.0089,
+    0.0133
+   ]
+  },
+  "two free seeds - free run": {
+   "L2-ARCTIC": [
+    0.0006,
+    -0.0006,
+    0.0017
+   ],
+   "new learners": [
+    0.0015,
+    0.0002,
+    0.0026
+   ]
+  },
+  "limited run + free run - two free seeds": {
+   "L2-ARCTIC": [
+    0.0328,
+    0.0255,
+    0.0412
+   ],
+   "new learners": [
+    0.016,
+    0.0071,
+    0.0256
+   ]
+  },
+  "two free seeds - base": {
+   "L2-ARCTIC": [
+    -0.0184,
+    -0.0291,
+    -0.0052
+   ],
+   "new learners": [
+    -0.0038,
+    -0.0157,
+    0.0075
+   ]
+  }
+ }
+}

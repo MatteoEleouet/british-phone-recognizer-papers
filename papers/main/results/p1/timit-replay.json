@@ -1,0 +1,359 @@
+{
+ "runs": {
+  "base": "base",
+  "app": "k-synth-cl11-s0",
+  "timit replay": "k-synthtimit-cl11-s0"
+ },
+ "AUC, paper's score": {
+  "972 learners": {
+   "base": [
+    0.784614,
+    0.761306,
+    0.804774
+   ],
+   "app": [
+    0.779367,
+    0.759386,
+    0.79626
+   ],
+   "timit replay": [
+    0.784926,
+    0.762772,
+    0.802266
+   ]
+  },
+  "L2-ARCTIC (24)": {
+   "base": [
+    0.786689,
+    0.738902,
+    0.82829
+   ],
+   "app": [
+    0.76774,
+    0.724208,
+    0.805451
+   ],
+   "timit replay": [
+    0.783599,
+    0.740501,
+    0.819776
+   ]
+  }
+ },
+ "minus": {
+  "972 learners": {
+   "timit replay - app": [
+    0.005559,
+    -0.002652,
+    0.01218
+   ],
+   "timit replay - base": [
+    0.000312,
+    -0.011533,
+    0.011758
+   ],
+   "app - base": [
+    -0.005247,
+    -0.017022,
+    0.005734
+   ]
+  },
+  "L2-ARCTIC (24)": {
+   "timit replay - app": [
+    0.015859,
+    0.007009,
+    0.02492
+   ],
+   "timit replay - base": [
+    -0.003091,
+    -0.012611,
+    0.007542
+   ],
+   "app - base": [
+    -0.01895,
+    -0.029402,
+    -0.007136
+   ]
+  }
+ },
+ "written": {
+  "base": {
+   "expected": {
+    "value": [
+     0.477449,
+     0.416341,
+     0.531572
+    ],
+    "minus base": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "minus app": [
+     -0.08847,
+     -0.124401,
+     -0.055642
+    ]
+   },
+   "heard": {
+    "value": [
+     0.32927,
+     0.291882,
+     0.365758
+    ],
+    "minus base": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "minus app": [
+     0.075788,
+     0.043311,
+     0.114435
+    ]
+   }
+  },
+  "app": {
+   "expected": {
+    "value": [
+     0.565918,
+     0.523184,
+     0.607389
+    ],
+    "minus base": [
+     0.08847,
+     0.055642,
+     0.124401
+    ],
+    "minus app": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "heard": {
+    "value": [
+     0.253482,
+     0.220887,
+     0.283203
+    ],
+    "minus base": [
+     -0.075788,
+     -0.114435,
+     -0.043311
+    ],
+    "minus app": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "timit replay": {
+   "expected": {
+    "value": [
+     0.571164,
+     0.532968,
+     0.606101
+    ],
+    "minus base": [
+     0.093716,
+     0.043908,
+     0.152957
+    ],
+    "minus app": [
+     0.005246,
+     -0.022179,
+     0.03896
+    ]
+   },
+   "heard": {
+    "value": [
+     0.270919,
+     0.238186,
+     0.301548
+    ],
+    "minus base": [
+     -0.058351,
+     -0.101037,
+     -0.022328
+    ],
+    "minus app": [
+     0.017437,
+     -0.000184,
+     0.03372
+    ]
+   }
+  }
+ },
+ "British validation PER (best_val_per)": {
+  "app": 0.06513,
+  "timit replay": 0.07503
+ },
+ "SynthAnglish": {
+  "asked errors flagged": {
+   "base": [
+    0.1879,
+    0.1483,
+    0.2298,
+    660
+   ],
+   "app": [
+    0.4545,
+    0.3881,
+    0.5227,
+    660
+   ],
+   "timit replay": [
+    0.4894,
+    0.4193,
+    0.5628,
+    660
+   ]
+  },
+  "asked errors flagged, French-accented voices": {
+   "base": [
+    0.1833,
+    0.1235,
+    0.2452,
+    251
+   ],
+   "app": [
+    0.3267,
+    0.2418,
+    0.422,
+    251
+   ],
+   "timit replay": [
+    0.3586,
+    0.2599,
+    0.4669,
+    251
+   ]
+  },
+  "normal British variants flagged": {
+   "base": [
+    0.4348,
+    0.1905,
+    0.6844,
+    23
+   ],
+   "app": [
+    0.3913,
+    0.1739,
+    0.64,
+    23
+   ],
+   "timit replay": [
+    0.3913,
+    0.1739,
+    0.6317,
+    23
+   ]
+  },
+  "writes (all changes)": {
+   "base": {
+    "the error": 0.468,
+    "the expected phone": 0.341,
+    "another phone": 0.182,
+    "nothing": 0.009
+   },
+   "app": {
+    "the error": 0.521,
+    "the expected phone": 0.347,
+    "another phone": 0.121,
+    "nothing": 0.011
+   },
+   "timit replay": {
+    "the error": 0.491,
+    "the expected phone": 0.342,
+    "another phone": 0.158,
+    "nothing": 0.009
+   }
+  },
+  "paired": {
+   "base": [
+    0.8348,
+    0.7838,
+    0.8845,
+    660
+   ],
+   "app": [
+    0.8379,
+    0.7921,
+    0.8805,
+    660
+   ],
+   "timit replay": [
+    0.8273,
+    0.7792,
+    0.8726,
+    660
+   ]
+  },
+  "minus": {
+   "timit replay - app": [
+    0.034848,
+    0.0114,
+    0.059175,
+    660
+   ],
+   "timit replay - base": [
+    0.301515,
+    0.23691,
+    0.36809,
+    660
+   ],
+   "app - base": [
+    0.266667,
+    0.205477,
+    0.33221,
+    660
+   ]
+  }
+ },
+ "predictions": {
+  "1: timit replay - app >= +0.01 on the 972, interval above zero; point estimate positive on L2-ARCTIC": false,
+  "2: where the 972 err, it writes the dictionary phone less often than the app": false,
+  "3: British validation PER at most 1 point (absolute) worse than the app's": true,
+  "4: SynthAnglish, asked errors flagged at least the app's, within 0.02": true
+ },
+ "check against second_opinion.json": {
+  "AUC base, 972": [
+   [
+    0.784614,
+    0.761306,
+    0.804774
+   ],
+   [
+    0.784614,
+    0.761306,
+    0.804774
+   ]
+  ],
+  "AUC base, L2-ARCTIC": [
+   [
+    0.786689,
+    0.738902,
+    0.82829
+   ],
+   [
+    0.786689,
+    0.738902,
+    0.82829
+   ]
+  ],
+  "written expected, base": [
+   [
+    0.477449,
+    0.416341,
+    0.531572
+   ],
+   [
+    0.477449,
+    0.416341,
+    0.531572
+   ]
+  ]
+ }
+}

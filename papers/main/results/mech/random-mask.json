@@ -1,0 +1,474 @@
+{
+ "setting": "layers 9-16, k = 3; random draw d with seed d",
+ "seeds": {
+  "k-neutral-cl11-s0": {
+   "L2-ARCTIC": {
+    "base": [
+     0.7867,
+     0.7355,
+     0.827
+    ],
+    "base, local": [
+     0.7909,
+     0.7421,
+     0.8296
+    ],
+    "base, random": [
+     0.7759,
+     0.7318,
+     0.8137
+    ],
+    "fine-tuned": [
+     0.7479,
+     0.6972,
+     0.7894
+    ],
+    "fine-tuned, local": [
+     0.7911,
+     0.7473,
+     0.8269
+    ],
+    "fine-tuned, random": [
+     0.7649,
+     0.7219,
+     0.801
+    ],
+    "base: random - free": [
+     -0.0108,
+     -0.0248,
+     0.0049
+    ],
+    "base: local - free": [
+     0.0042,
+     -0.0092,
+     0.0182
+    ],
+    "fine-tuned: random - free": [
+     0.0169,
+     0.0039,
+     0.0324
+    ],
+    "fine-tuned: local - free": [
+     0.0431,
+     0.03,
+     0.0576
+    ],
+    "G random (beyond the base's)": [
+     0.0277,
+     0.0152,
+     0.0418
+    ],
+    "G local (beyond the base's)": [
+     0.0389,
+     0.0275,
+     0.052
+    ],
+    "G local - G random": [
+     0.0112,
+     0.002,
+     0.0206
+    ],
+    "fine-tuned: local - random": [
+     0.0262,
+     0.0151,
+     0.0376
+    ],
+    "fine-tuned random - base free": [
+     -0.0218,
+     -0.0367,
+     -0.0039
+    ]
+   },
+   "new learners": {
+    "base": [
+     0.7846,
+     0.7617,
+     0.8049
+    ],
+    "base, local": [
+     0.7536,
+     0.7296,
+     0.7757
+    ],
+    "base, random": [
+     0.7081,
+     0.6806,
+     0.7346
+    ],
+    "fine-tuned": [
+     0.7503,
+     0.7244,
+     0.7746
+    ],
+    "fine-tuned, local": [
+     0.7513,
+     0.7271,
+     0.7731
+    ],
+    "fine-tuned, random": [
+     0.6855,
+     0.6579,
+     0.7122
+    ],
+    "base: random - free": [
+     -0.0765,
+     -0.0972,
+     -0.055
+    ],
+    "base: local - free": [
+     -0.0311,
+     -0.0464,
+     -0.016
+    ],
+    "fine-tuned: random - free": [
+     -0.0648,
+     -0.088,
+     -0.0439
+    ],
+    "fine-tuned: local - free": [
+     0.001,
+     -0.0204,
+     0.0213
+    ],
+    "G random (beyond the base's)": [
+     0.0117,
+     -0.0066,
+     0.0297
+    ],
+    "G local (beyond the base's)": [
+     0.032,
+     0.017,
+     0.0461
+    ],
+    "G local - G random": [
+     0.0204,
+     0.0074,
+     0.0339
+    ],
+    "fine-tuned: local - random": [
+     0.0658,
+     0.0476,
+     0.0822
+    ],
+    "fine-tuned random - base free": [
+     -0.0991,
+     -0.1175,
+     -0.0789
+    ]
+   }
+  },
+  "k-neutral-cl11-s1": {
+   "L2-ARCTIC": {
+    "base": [
+     0.7867,
+     0.7355,
+     0.827
+    ],
+    "base, local": [
+     0.7909,
+     0.7421,
+     0.8296
+    ],
+    "base, random": [
+     0.7779,
+     0.7334,
+     0.8178
+    ],
+    "fine-tuned": [
+     0.7465,
+     0.6949,
+     0.7874
+    ],
+    "fine-tuned, local": [
+     0.7907,
+     0.747,
+     0.8267
+    ],
+    "fine-tuned, random": [
+     0.7628,
+     0.7184,
+     0.8002
+    ],
+    "base: random - free": [
+     -0.0088,
+     -0.0233,
+     0.0067
+    ],
+    "base: local - free": [
+     0.0042,
+     -0.0092,
+     0.0182
+    ],
+    "fine-tuned: random - free": [
+     0.0163,
+     0.0025,
+     0.0306
+    ],
+    "fine-tuned: local - free": [
+     0.0442,
+     0.0299,
+     0.0596
+    ],
+    "G random (beyond the base's)": [
+     0.025,
+     0.0113,
+     0.0379
+    ],
+    "G local (beyond the base's)": [
+     0.04,
+     0.0284,
+     0.053
+    ],
+    "G local - G random": [
+     0.015,
+     0.0057,
+     0.0249
+    ],
+    "fine-tuned: local - random": [
+     0.028,
+     0.0174,
+     0.039
+    ],
+    "fine-tuned random - base free": [
+     -0.0239,
+     -0.0383,
+     -0.0082
+    ]
+   },
+   "new learners": {
+    "base": [
+     0.7846,
+     0.7617,
+     0.8049
+    ],
+    "base, local": [
+     0.7536,
+     0.7296,
+     0.7757
+    ],
+    "base, random": [
+     0.7085,
+     0.6824,
+     0.7349
+    ],
+    "fine-tuned": [
+     0.7495,
+     0.723,
+     0.7744
+    ],
+    "fine-tuned, local": [
+     0.7511,
+     0.7266,
+     0.7724
+    ],
+    "fine-tuned, random": [
+     0.6913,
+     0.6642,
+     0.7181
+    ],
+    "base: random - free": [
+     -0.0761,
+     -0.097,
+     -0.0538
+    ],
+    "base: local - free": [
+     -0.0311,
+     -0.0464,
+     -0.016
+    ],
+    "fine-tuned: random - free": [
+     -0.0581,
+     -0.0807,
+     -0.0347
+    ],
+    "fine-tuned: local - free": [
+     0.0016,
+     -0.0202,
+     0.0227
+    ],
+    "G random (beyond the base's)": [
+     0.0179,
+     0.0001,
+     0.0358
+    ],
+    "G local (beyond the base's)": [
+     0.0326,
+     0.0169,
+     0.0483
+    ],
+    "G local - G random": [
+     0.0147,
+     0.0027,
+     0.0272
+    ],
+    "fine-tuned: local - random": [
+     0.0597,
+     0.0423,
+     0.0767
+    ],
+    "fine-tuned random - base free": [
+     -0.0933,
+     -0.1108,
+     -0.0732
+    ]
+   }
+  },
+  "k-neutral-cl11-s2": {
+   "L2-ARCTIC": {
+    "base": [
+     0.7867,
+     0.7355,
+     0.827
+    ],
+    "base, local": [
+     0.7909,
+     0.7421,
+     0.8296
+    ],
+    "base, random": [
+     0.7779,
+     0.7325,
+     0.8154
+    ],
+    "fine-tuned": [
+     0.7483,
+     0.6983,
+     0.7891
+    ],
+    "fine-tuned, local": [
+     0.7914,
+     0.747,
+     0.8277
+    ],
+    "fine-tuned, random": [
+     0.7631,
+     0.7186,
+     0.799
+    ],
+    "base: random - free": [
+     -0.0088,
+     -0.0231,
+     0.0061
+    ],
+    "base: local - free": [
+     0.0042,
+     -0.0092,
+     0.0182
+    ],
+    "fine-tuned: random - free": [
+     0.0148,
+     0.0033,
+     0.0274
+    ],
+    "fine-tuned: local - free": [
+     0.0431,
+     0.0305,
+     0.0578
+    ],
+    "G random (beyond the base's)": [
+     0.0236,
+     0.0113,
+     0.0364
+    ],
+    "G local (beyond the base's)": [
+     0.0389,
+     0.0276,
+     0.0508
+    ],
+    "G local - G random": [
+     0.0153,
+     0.0073,
+     0.0235
+    ],
+    "fine-tuned: local - random": [
+     0.0283,
+     0.0185,
+     0.0389
+    ],
+    "fine-tuned random - base free": [
+     -0.0236,
+     -0.0375,
+     -0.0083
+    ]
+   },
+   "new learners": {
+    "base": [
+     0.7846,
+     0.7617,
+     0.8049
+    ],
+    "base, local": [
+     0.7536,
+     0.7296,
+     0.7757
+    ],
+    "base, random": [
+     0.7066,
+     0.6791,
+     0.7353
+    ],
+    "fine-tuned": [
+     0.7503,
+     0.724,
+     0.7757
+    ],
+    "fine-tuned, local": [
+     0.7517,
+     0.7272,
+     0.7731
+    ],
+    "fine-tuned, random": [
+     0.6903,
+     0.6628,
+     0.7171
+    ],
+    "base: random - free": [
+     -0.0781,
+     -0.0983,
+     -0.0551
+    ],
+    "base: local - free": [
+     -0.0311,
+     -0.0464,
+     -0.016
+    ],
+    "fine-tuned: random - free": [
+     -0.06,
+     -0.084,
+     -0.038
+    ],
+    "fine-tuned: local - free": [
+     0.0014,
+     -0.0199,
+     0.0211
+    ],
+    "G random (beyond the base's)": [
+     0.0181,
+     0.0007,
+     0.037
+    ],
+    "G local (beyond the base's)": [
+     0.0324,
+     0.0174,
+     0.0469
+    ],
+    "G local - G random": [
+     0.0144,
+     0.0021,
+     0.0265
+    ],
+    "fine-tuned: local - random": [
+     0.0614,
+     0.0449,
+     0.0778
+    ],
+    "fine-tuned random - base free": [
+     -0.0943,
+     -0.1124,
+     -0.0755
+    ]
+   }
+  }
+ },
+ "checks": "local readings (limited - free, gain beyond the base's) found again in windows.json within 1e-4"
+}

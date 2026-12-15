@@ -1,0 +1,685 @@
+\begin{center}\Large\bfseries Appendix\end{center}
+
+\section{Data and notation}
+\label{app:data}
+\label{app:notation}
+
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Corpus & Use & Licence \\
+\midrule
+Common Voice \citep{ardila2020} & training data of the base \citep{xu2022}; not used by us & CC0 \\
+OpenSLR 83 \citep{demirsahin2020} & native training and validation & CC BY-SA 4.0 \\
+VCTK 0.92 \citep{vctk2019} & native training & CC BY 4.0 \\
+LibriSpeech \citep{panayotov2015} & American control: train-clean-100, validation on dev-clean & CC BY 4.0 \\
+TIMIT \citep{timit1993} & label-only control; head trained with CTC (Table~\ref{tab:sets}) & -- \\
+Multilingual LibriSpeech \citep{mls2020} & replay of French, or of seven languages, in earlier recipes (Appendix~\ref{app:others}) & CC BY 4.0 \\
+speechocean762 \citep{speechocean2021} & development corpus (test half) & CC BY 4.0 \\
+Speech Accent Archive \citep{weinberger2011} & test & CC BY-NC-SA 2.0 \\
+L2-ARCTIC \citep{l2arctic2018} & partner selection, test; untranscribed speech of 12 learners for the head & CC BY-NC 4.0 \\
+\bottomrule
+\end{tabular}
+\caption{Corpora.}
+\label{tab:data}
+\end{table}
+
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Native set & Hours & Utterances & Speakers & Use \\
+\midrule
+Main & 10.9 & 9775 & 53 & main experiment \\
+Sizes & 1.5, 2.8, 5.5 & 1516, 2803, 5432 & 7, 14, 26 & amount of speech; 2.8\,h also for the British control \\
+ & 19.6 & 18\,041 & 93 & amount of speech; speech for the head \\
+Validation & 0.5 & 291 & 6 & native PER, checkpoint selection \\
+\midrule
+American & 3.1 & 1432 & 251 & American control (LibriSpeech train-clean-100) \\
+TIMIT & \val{tl.hours} & \val{tl.utterances} & \val{tl.speakers} & label-only control (TIMIT training set without the dialect sentences) \\
+TIMIT validation & \val{tl.val.hours} & \val{tl.val.utterances} & \val{tl.val.speakers} & label-only control (TIMIT test set outside the core test set) \\
+\bottomrule
+\end{tabular}
+\caption{Native speech sets, after the test-text filter of Section~\ref{sec:data}. Above the line, British speech; its training sets are nested. The American control is validated on 0.5\,h of LibriSpeech dev-clean (40 other speakers). Training and validation share no speaker; British and American validation sentences are read by no training speaker.}
+\label{tab:sets}
+\end{table}
+
+\paragraph{Labels.} Each word's British reading comes from a lexicon built with eSpeak~NG; weak forms and variants are chosen by forced alignment against the base's outputs, and utterances with an out-of-lexicon word are dropped. The American control's labels are eSpeak~NG's American (en-us) reading of each sentence, without alignment.
+
+\paragraph{Label-only control.} Both runs share every utterance and differ only in their labels, including their notation. The dictionary-label run learns eSpeak~NG's American reading of each prompt, as the American control does; its vocabulary keeps eSpeak's r-coloured vowels as single symbols (\textipa{A:{}\*r}, \textipa{O:{}\*r}, \textipa{E\*r}, \textipa{I\*r}, \textipa{U\*r}, \textipa{aI\textrhookschwa}, \textipa{aI@}, \textipa{i@}), which the readout does not count as the British vowel. The hand-label run learns TIMIT's 61-symbol transcriptions, mapped to the base's symbols by a table fixed before the runs: a closure is merged with its release, pauses and silences are dropped, and the flap, the glottal stop and the reduced vowels are kept; r-coloured vowels become a vowel and \textipa{\*r}. Both runs follow the controls' recipe (Table~\ref{tab:recipe}) and are scored like the public TIMIT recognizers.
+
+\paragraph{Archive learners.} All transcribed speakers of the Archive whose first language is neither English nor French, excluding creoles of these two languages and readings shorter than 12 or longer than 60 seconds: \val{so.new.speakers} speakers.
+
+\paragraph{Merged symbols.} Transcriptions, dictionary readings and recognizer symbols are compared after the same simplification. Combining diacritics, secondary marks, length and stress are dropped, and these spellings are treated as one: \textipa{r}\,=\,\textipa{\*r}, \textipa{\ae}\,=\,a, \textipa{\textrhookschwa}\,=\,\textipa{@}, \textipa{\textrhookrevepsilon}\,=\,\textipa{3}, \textipa{\textltilde}\,=\,l, and the two spellings of \textipa{g}, \textipa{tS}, \textipa{dZ} and ts. The posterior of a merged symbol is the sum of its members'. This matters: the base writes the TRAP vowel \textipa{\ae} and the British dictionary writes a; without the merge the ranking of two recognizers reverses. A unit a recognizer cannot write is scored as its nearest symbol, or as a sequence whose scores are averaged. The TIMIT recognizers have an American inventory, flap included; the British \textipa{6} is scored as their \textipa{A}, and \textipa{2} as their \textipa{@}.
+
+\section{Training details}
+\label{app:training}
+
+\paragraph{Substitutions.} Contradictions follow errors reported for French learners: \ph{T}$\to$[s,\,t,\,f], \ph{D}$\to$[z,\,d,\,v], \ph{\*r}$\to$[w], \ph{w}$\to$[v], \ph{N}$\to$[n], \ph{z}$\to$[s], \ph{v}$\to$[f], \ph{I}$\leftrightarrow$\ph{i:}, and \ph{h} deleted (then $x'_m$ and $z_m$ are empty). Each such position is replaced with probability 0.35 (0.035 for \ph{I}, 0.0525 for \ph{i:}). A further 10\,\% of positions receive a neutral splice, including the sounds used as replacements, so that neither a join nor the inserted sound announces an error. The copy with dictionary labels uses the same probabilities and reinserts the same phone everywhere.
+
+\paragraph{Cutting.} A sound runs from 15\,ms after the CTC peak of the previous phone to 15\,ms after its own, and is used if it lasts 40 to 200\,ms. The replacement is another instance by the same speaker, drawn at random, at its natural length, with joins faded over 10\,ms and loudness matched. Peaks come from an earlier fine-tuned recognizer, applied identically to both copies. Table~\ref{tab:recipe} gives the training settings; the label-only control's two runs use the American control's column with TIMIT's audio and labels.
+
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Setting & Base, first stage & Base, second stage & British control & American control \\
+\midrule
+Trained & output layer, last normalisation & all but the convolutional front end & \multicolumn{2}{l}{as second stage, on XLS-R 300M} \\
+Steps & 816 & 2720 & \multicolumn{2}{l}{10\,000} \\
+Peak learning rate & $10^{-4}$ & $5\cdot10^{-6}$ & \multicolumn{2}{l}{$3\cdot10^{-5}$} \\
+Speech & native set & half native set, half spliced copy & 2.8\,h, 14 speakers & 3.1\,h, 251 speakers \\
+Labels & \multicolumn{3}{l}{British dictionary, variants aligned against the base's outputs} & eSpeak NG en-us, not aligned \\
+Validation & \multicolumn{3}{l}{British validation set (Table~\ref{tab:sets})} & LibriSpeech dev-clean \\
+Masking & none & none & \multicolumn{2}{l}{time masking (0.05), layer drop (0.05)} \\
+\midrule
+All & \multicolumn{4}{l}{AdamW, weight decay 0.01, gradient norm clipped at 1; linear warm-up over 10\,\% of the steps, then linear decay;} \\
+ & \multicolumn{4}{l}{batches of 100 seconds; CTC loss divided by the number of labels; 32-bit; checkpoint with the lowest validation PER} \\
+\bottomrule
+\end{tabular}
+\caption{Training settings, on one 24\,GB GPU.}
+\label{tab:recipe}
+\end{table}
+
+\paragraph{Heads.} The base encoder is frozen. Each head outputs the TIMIT recognizer's symbols and is trained with the frame-wise Kullback--Leibler divergence to its posteriors, blank included; both encoders share the same frame grid. The heads of Table~\ref{tab:heads} were first compared after 3 passes over 10.9\,h of natives and 1.2\,h of 12 L2-ARCTIC learners (none of the six held out); the final head had 8 passes over 19.6\,h of natives and the same learners. It projects the learned mixture of the 25 hidden states to 384 dimensions, then applies two transformer layers with 6 attention heads. AdamW, learning rate $10^{-3}$ ($10^{-2}$ for the mixture weights). A head distilled on native speech only does nearly as well on the held-out L2-ARCTIC learners (\val{so.heldnew.b+headn-base}). The head trained with CTC on TIMIT's hand labels (Section~\ref{sec:helps}) used the label-only control's \val{tl.hours}\,h and the distilled head's 9608 steps; as a partner it brings \val{hc.new.b+hc-base} on the Archive learners, and with ranks averaged \val{hc.new.b+hc-base.rank}, where its gap to the distilled head is not established (\val{hc.new.b+hc-b+head.rank}).
+\label{app:heads}
+
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabular}{@{}llr@{}}
+\toprule
+Head on the frozen base & Reads & Gain kept \\
+\midrule
+Linear & last layer & \val{share.linear}\,\% \\
+Linear & mixture of layers$^a$ & \val{share.mix}\,\% \\
+Two transformer layers & mixture of layers & \val{share.tf}\,\% \\
+\quad longer, more speech & mixture of layers & \val{share.last}\,\% \\
+\bottomrule
+\end{tabular}
+\caption{Heads distilled from the TIMIT recognizer keep most of its gain once they read the middle layers: share of its fusion gain each keeps, on the six selection learners of L2-ARCTIC outside the head's training speech, on sentences unseen in training. One run each. $^a$\val{weight.mix}\,\% of the learned weight falls on layer 17 of 24.}
+\label{tab:heads}
+\end{table}
+
+\paragraph{Training.} Every fine-tuned recognizer starts from the same output layer, trained alone on the British speech; then all layers are trained for 2\,720 steps of 100\,s of audio at a learning rate of $5\times10^{-6}$, without time masking. The checkpoint with the lowest PER on the validation set (\val{mech.val.utts} utterances, \val{mech.val.hours}\,h, unseen speakers, dictionary labels) is kept, and that PER is reported. With the limit, layers 9--16 use the mask of Eq.~\eqref{eq:mask} in training and in every reading. In the code, $-\infty$ is the most negative number of the floating-point type, so that a fully masked padding row stays finite. The positional convolution before the first layer and the feature encoder are untouched; with a window wider than the utterance the outputs equal the unmasked ones.
+
+\paragraph{Layer swaps.} Blocks 1 to 24 are the transformer layers; the output layer includes the final normalisation. With every block taken from the base, the outputs equal the base's byte for byte. Of twelve planned settings, the five of Table~\ref{tab:swaps} were run.
+
+\section{Evaluation details and the four scores}
+\label{app:three}
+
+Tied pairs are ordered by unit index rather than counted one half as in Equation~(\ref{eq:auc}); over the fine-tuned recognizers and the partners, alone, fused with the base and fused by rank, this moves no AUC by more than \val{tie.max}. Table~\ref{app:tab-three} repeats the main comparisons under the score of Equation~(\ref{eq:score}), its two variants, and MaxLogit \citep{parikh2025}: minus the largest pre-softmax logit of the canonical phone over its aligned frames (a merged symbol's logit is the log-sum-exp of its members'). The base ranks errors about as well under MaxLogit as under Equation~(\ref{eq:score}) (\val{ml.new.base-eq1} on the Archive learners). Every comparison keeps its sign, with smaller effects. Raw logits of two models do not share a scale; with ranks averaged, MaxLogit pairs gain \val{ml.new.b+timit-base.rank} (TIMIT partner) and \val{ml.new.b+timithands0-b+timitdictionarys0.rank} (hand against dictionary pair, seed 0) on the Archive learners.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\resizebox{\textwidth}{!}{\input{generated/app-three}}
+\caption{Change in phone-stratified AUC under four scores. Blank a competitor: Equation~(\ref{eq:score}). Blank left out: the same without the blank among the competitors. Segmentation-free: \citet{cao2026}. MaxLogit: \citet{parikh2025}, pairs averaged as in Equation~(\ref{eq:fusion}). Bold: interval above zero. $^a$The six held-out learners, on the 60 sentences that no learner in the head's training data read; elsewhere all 24 learners. The label-only control (one run per seed) was not scored with the segmentation-free score; with ranks averaged, its difference is \val{so.new.b+timithand-b+timitdict.rank} (seed 0) and \val{so1.new.b+timithand-b+timitdict.rank} (seed 1) on the Archive learners, \val{so.l2.b+timithand-b+timitdict.rank} and \val{so1.l2.b+timithand-b+timitdict.rank} on L2-ARCTIC. With ranks averaged, the British and American controls bring \val{so.new.b+xlsr-base.rank} and \val{so.new.b+xlsrus-base.rank} on the Archive learners, and the TIMIT partner beats them by \val{so.new.b+timit-b+xlsr.rank} and \val{so.new.b+timit-b+xlsrus.rank} (L2-ARCTIC: \val{so.l2.b+timit-b+xlsr.rank} and \val{so.l2.b+timit-b+xlsrus.rank}).}
+\label{app:tab-three}
+\end{table}
+
+\section{Robustness of the fine-tuning loss}
+\label{app:robust}
+
+The loss of Section~\ref{sec:adapt} holds on the Archive learners' consonant units alone (\val{ref.sub.cons.neutral-base}) and without the one reliable unit whose American reading differs (\val{ref.sub.ga.neutral-base}; Table~\ref{tab:subsets}); under a maximum-logit score (\val{ml.new.dictionary-base}; Table~\ref{app:tab-three}); without any splice in training (\val{one.plain-base.l2a}, L2-ARCTIC); for each of L2-ARCTIC's six first languages (Figure~\ref{fig:languages}); for every amount of British speech from 1.5 to 19.6\,h (\val{size.loss.low} to \val{size.loss.high}, one run per size); and on all \val{archive.units} units of the paragraph (\val{units.new.all.neutral-base}). Training the output layer alone costs little (\val{one.head-base.l2a}); most of the loss comes with training the encoder (\val{one.neutral-head.l2a}). Native PER falls from \val{base.per}\,\% to \val{neutral.per}\,\% against dictionary labels, partly a matter of notation. On speechocean762 \citep{speechocean2021}, which marks only clear consonant errors, the loss is not established (\val{dev.neutral-base}, one run). With a maximum-entropy CTC regulariser \citep{liu2018} as used by \citet{phan2025} ($\beta=0.2$, one run), the validation frame entropy rises from \val{en.neutral.entropy} to \val{en.entropy}, the dictionary phone is written as often (\val{en.new.expected-neutral} points from dictionary labels), and detection falls further (\val{en.new.ent-neutral}). As an external reference point, the base's transcription reaches an F1 of \val{f1.base.f1} on L2-ARCTIC's standard test speakers under the usual scoring rule; F1 judges one operating point of a transcription, and an average of scores yields none, so we do not compare systems by it.
+
+\section{Thresholds set on natives, and single errors}
+\label{app:natives}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/natives}
+\caption{With a threshold set on native speakers, the fine-tuned recognizers flag more of everything learners say, errors and correct productions alike; the second opinions change neither much. One threshold per recognizer flags a given share of the \val{an.nat.natives} England natives' correct productions (\val{an.nat.prods}); the curves give the shares of the Archive learners' errors (left) and of their correct productions (right) above it. Bands: 95\,\% intervals over natives and learners. Exploratory.}
+\label{fig:natives}
+\end{figure}
+
+A deployed detector needs a threshold, and natives are the speech one can always calibrate on. With one threshold per recognizer flagging 5\,\% of the natives' correct productions (Figure~\ref{fig:natives}), the base flags \val{an.nat5.e.base}\,\% of the Archive learners' errors and \val{an.nat5.c.base}\,\% of their correct productions. The British fine-tuned recognizer flags more errors (\val{an.nat5.e.dict-base} points) but also more correct productions (\val{an.nat5.c.dict-base} points), and contradictions more of both (\val{an.nat5.e.contra-base} and \val{an.nat5.c.contra-base}): fitted to British natives, these recognizers score natives as more typical and every learner as less typical, so a native threshold rewards accent distance. Second opinions hardly move either curve at 5\,\% (base + TIMIT recognizer: \val{an.nat5.e.b+timit-base} and \val{an.nat5.c.b+timit-base} points).
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-examples}
+\caption{At most single errors all recognizers agree; the bias is a shift in the share of cases. What is written at eight errors drawn at random among the \val{an.examples.pool} single-phone substitutions of the Archive learners. Dict.\ labels and contradictions: the British fine-tunings, first run. ``--'': nothing written.}
+\label{tab:examples}
+\end{table}
+
+\section{Errors caught at a fixed false-alarm rate}
+\label{app:caught}
+
+As an operating point we give the share of errors caught when 5\,\% of correct phones are flagged, with per-phone thresholds set on the test learners themselves: these oracle thresholds make every number optimistic, and the comparison is exploratory. On the Archive learners, the base catches \val{so.new.caught.base}\,\% of the errors, the fine-tuned recognizer \val{so.new.caught.neutral}\,\%, the base with the TIMIT partner \val{so.new.caught.b+timit}\,\% (\val{so.new.caught.b+timit-base} points over the base) and the base with the head \val{so.new.caught.b+head}\,\% (\val{so.new.caught.b+head-base} points). Figure~\ref{fig:caught} gives the whole curve, and Figure~\ref{fig:natives} curves with thresholds set on natives. Thresholds set on L2-ARCTIC cannot be carried to the Archive, whose units include vowels and whose phones L2-ARCTIC does not all score.
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth]{figures/caught}
+\caption{With oracle per-phone thresholds, the second opinions catch more errors than the base at every false-alarm rate and the fine-tuned recognizer fewer. Archive learners: share of errors caught against share of correct productions flagged, thresholds set on the same learners (optimistic; exploratory; no intervals).}
+\label{fig:caught}
+\end{figure}
+
+\section{Inside the score, and how partners differ}
+\label{app:breakdown}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth]{figures/languages}
+\caption{The fine-tuning loss holds for each of L2-ARCTIC's six first languages, and contradictions recover part of it in each. Change in AUC by first language, error counts in brackets; three seeds; 95\,\% intervals; filled: interval excludes zero. Exploratory.}
+\label{fig:languages}
+\end{figure}
+
+\paragraph{Inside the score.} Figure~\ref{fig:posteriors} shows the four substitutions heard most often among the Archive learners. At the frame aligned with the dictionary phone, the fine-tuned recognizer gives that phone more posterior than the base both where the learner said another sound and where the learner said it; this alone cannot separate a bias towards the dictionary from higher confidence overall. Figure~\ref{fig:points} separates them.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.47\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/posteriors}
+\caption{Posteriors around the frame each recognizer's CTC alignment gives to the dictionary phone /X/, averaged over the Archive learners' units of the four substitutions /X/$\to$[Y] heard most often on reliable units (\val{fig.n.z-s}, \val{fig.n.dh-d}, \val{fig.n.ih-iy} and \val{fig.n.th-t} errors). Top: /X/ heard as [Y]; bottom: correct /X/. Each pair of rows gives the posterior of /X/ and of [Y]; the blank and other phones take the rest. Exploratory; fine-tuned recognizer: seed 0; no intervals.}
+\label{fig:posteriors}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/percentiles}
+\caption{Where each error of the Archive learners falls among the correct productions of its phone: $F_\varphi$ under the base ($x$) and under a partner ($y$). Shading: weighted share of errors per cell, weighted as in Equation~(\ref{eq:auc}), so the mean of $x$ is the base's AUC. Dashed: the top fifth, $F_\varphi\geq0.8$; numbers: weighted shares of errors in the partner's top fifth and not the base's (top left), and the reverse (right). $\rho$: rank correlation over errors. Exploratory; one run each, no intervals.}
+\label{fig:percentiles}
+\end{minipage}
+\end{figure}
+
+\paragraph{How partners differ.} In Figure~\ref{fig:percentiles}, only \val{fig.only.neutral}\,\% of the errors (weighted) are in the fine-tuned recognizer's top fifth and not the base's. For the American control, more errors are in the base's top fifth and not its own (\val{fig.baseonly.us}\,\%) than the reverse (\val{fig.only.us}\,\%); for the TIMIT recognizer the two are close (\val{fig.only.timit}\,\% against \val{fig.baseonly.timit}\,\%).
+
+\paragraph{The same errors as points.}
+\label{app:points}
+Figure~\ref{fig:points} shows the units of Figure~\ref{fig:posteriors} one by one, 250 of each kind drawn at random. A unit $i$ is the vector $\boldsymbol{\ell}_i$ of its log posteriors, floored at $-15$ and averaged over its aligned frames as in Equation~(\ref{eq:score}), on the English phones and the blank. Each recognizer gets its own two principal axes. An error $i$ of the substitution /X/$\to$[Y] lies at
+\begin{equation}
+t_i=\frac{(\boldsymbol{\ell}_i-\boldsymbol{\mu}_Y)\cdot(\boldsymbol{\mu}_X-\boldsymbol{\mu}_Y)}{\lVert\boldsymbol{\mu}_X-\boldsymbol{\mu}_Y\rVert^2}
+\end{equation}
+on the line from $\boldsymbol{\mu}_Y$, the mean of correct [Y] ($t=0$), to $\boldsymbol{\mu}_X$, that of correct /X/ ($t=1$), computed on all units in the full space; each panel gives the mean of $t_i$ over errors, with a 95\,\% interval over 1000 draws of speakers. These intervals are not paired between recognizers, and each recognizer has its own axes, so the comparisons between recognizers that follow are descriptive: they say where the point estimates lie, not that a difference is established. Fine-tuning moves the errors towards the dictionary phone clearly for \ph{I} and \ph{T}, a little for \ph{D} (point estimate), and not for \ph{z}, which the base already places near \ph{z}. The TIMIT recognizer places the errors of \ph{z} and \ph{D} nearer the phone heard than the base does.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/points}
+\caption{The Archive learners' units of the four substitutions /X/$\to$[Y] of Figure~\ref{fig:posteriors}, as mean log posteriors over their aligned frames, on each recognizer's first two principal axes (rows do not share axes; the first axis is signed so that correct /X/ lies right of correct [Y]). Open circles: /X/ heard as [X]; filled circles: /X/ heard as [Y]; triangles: /Y/ heard as [Y]. Large marks: means of each kind (circle, /X/ correct; triangle, /Y/ correct; diamond, errors). Position: mean $t_i$ of the errors, with an interval over speakers. Exploratory; one run each, the fine-tuned recognizer's seed 0.}
+\label{fig:points}
+\end{figure}
+
+\section{Where the loss arises: details of the measures}
+\label{app:probes}
+\label{app:details}
+
+\paragraph{Wrong against right.} Frames at the centre of each sound, placed by the base's alignment for every encoder; the speaker's mean frame removed; each layer reduced to 128 principal components. Sounds are the reliable units with at least 20 learners heard wrong and 20 heard right. With learners split into five folds, the score of production $i$ at layer $\ell$ is
+\begin{equation*}
+d_i^{\ell}=\big(h_i^{\ell}-\bar h_{R}^{(-i)}\big)^{\!\top}\,\tilde\Sigma_{(-i)}^{-1}\,\big(h_i^{\ell}-\bar h_{R}^{(-i)}\big),\qquad
+\tilde\Sigma=0.9\,\Sigma+0.1\,\frac{\operatorname{tr}\Sigma}{128}\,I,\qquad
+\mathrm{AUC}_{\ell}=\frac{\sum_{u}\sum_{i\in W_u}\sum_{j\in R_u}\mathbf{1}[d_i^{\ell}>d_j^{\ell}]}{\sum_{u}|W_u|\,|R_u|},
+\end{equation*}
+with $h_i^{\ell}$ the 128 components, $W_u$ and $R_u$ the productions of sound $u$ heard wrong and right, $\bar h_R$ the centroid of the right ones and $\Sigma$ the covariance of wrong and right pooled within groups, both estimated without the fold of $i$. ``Natives'' uses the centroid of the SAA natives instead, with no learner label. 500 resamplings of learners and sounds, shared by all encoders.
+
+\paragraph{Groups of speakers.} A cross-validated Mahalanobis (crossnobis) distance \citep{walther2016}: at one sound and layer, the squared distance between two group centroids after whitening by the pooled within-group covariance, with whitening and centroids estimated on disjoint halves of each group, so that sampling noise does not inflate it. Between the 972 learners and the 120 United States natives, fine-tuning on dictionary labels changes it at layer 24 by \val{mech.la.d0-base.err} where learners err and by \val{mech.la.d0-base.right.v} where they are right, a general loss of accent rather than errors merging with native sounds; contradictions minus dictionary labels: \val{mech.la.c0-d0.err}. Across sounds, the base's distance follows the share of learners heard to err with Spearman \val{mech.la.units.rho}. On XLS-R 300M, the recognizers taught by a dictionary keep \val{mech.la.share.us} (American) and \val{mech.la.share.uk} (British) of their largest distance at the top, those taught TIMIT's hand labels \val{mech.la.share.timit} and \val{mech.la.share.timit2}. Two halves of the 972 learners give \val{mech.la.halves.other} across layers; two halves of the 43 French give \val{mech.la.halves.french}, so the measure leans low for groups of about twenty and comparisons rest on the 972 learners and the 120 United States natives.
+
+\paragraph{Output drift and Fisher.} KL from the base's frame posteriors to the recognizer's, over the frames of 400 L2-ARCTIC utterances. The \val{mech.kl.n} recognizers: \val{mech.kl.n.earlier} runs of earlier recipes (\val{mech.kl.n.earlier.head} training the output layer alone); seeds 1 and 2 of dictionary labels, contradictions and contradictions of any sound; the no-splice control; the output-layer-only runs of these recipes; \val{mech.kl.n.wise} weight interpolations; \val{mech.kl.n.asr} runs from the English encoder. The KL on natives' speech ranks the loss as well (\val{mech.kl.rho.natives}). Fisher: base weights, one symbol per frame drawn from the posteriors, two draws, 500 utterances each of learners and of British natives; two halves of one kind of speech overlap by at least \val{mech.fi.halves.min}.
+
+\paragraph{Attention reach.} \val{mech.att.utts} L2-ARCTIC utterances with at least one error (seed 0), \val{mech.att.pos} scored consonants, centre frames placed by the base's alignment; 2\,000 draws of the 24 speakers. Raw: the head-averaged weight row. Norm-based: $\lVert c_{ts}\rVert$ with $c_{ts}=\sum_h A^h_{ts}(x_sW^h_V+b^h_V)W^h_O$, $x$ the output of the layer norm that the attention reads; $\sum_s c_{ts}$ plus the output bias rebuilds the attention output (largest relative difference \val{mech.atn.check}). The share beyond $\pm$3 frames is averaged over layers 9--16 for each position, then over positions.
+
+\paragraph{Silence probe.} \val{mech.si.n.uk} natives of the United Kingdom and \val{mech.si.n.usa} of the United States read the SAA paragraph. One sound in six is replaced by digital silence, from the middle of the gap before it to the middle of the gap after it, at places fixed by the base's alignment of the untouched recording. Intervals: 2\,000 draws of speakers, paired.
+
+\paragraph{Every unit of the paragraph.} On all \val{mech.au.n.all} units of the SAA paragraph, fine-tuning on dictionary labels changes the AUC by \val{mech.au.all}; on the \val{mech.au.n.excl} units excluded from the main analysis (where natives do not follow the dictionary) by \val{mech.au.excl}.
+
+\paragraph{The other start.} We also ran the limited recipe from the encoder of a public recognizer trained partly on accented speech (Koel Labs; \citealp{metzger2026}). A new output layer over the base's symbols was trained alone for 816 steps at $10^{-4}$ on that encoder, then the recipe with the limit was run unchanged. That recognizer was trained on L2-ARCTIC, so it is read on SAA only. We had predicted that the public recognizer itself would be above the base on SAA; it is not established (\val{mech.ks.kb.new}, Table~\ref{tab:predictions}). The limited run from it is above the same recipe from the base (\val{mech.ks.kk.new}) and not distinguishable from the base (\val{mech.ks.kbase.new}). Its developers distribute a dataset derived from SAA, so this SAA result is an upper bound.
+
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-swaps}
+\caption{No block of the fine-tuned model put back to the base's weights recovers the whole loss: share of the loss recovered, $R(S)$ of Eq.~(\ref{eq:swap}), with 95\,\% intervals. Dictionary labels, seed 0.}
+\label{tab:swaps}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/kl}
+\caption{The further a fine-tuned recognizer's outputs move from the base's, the more detection it loses; contradictions move as far as dictionary labels and lose about half as much. One point per recognizer (\val{mech.kl.n}); Spearman \val{mech.kl.rho.all}.}
+\label{fig:kl}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\centering
+\includegraphics[width=\linewidth]{figures/layers}
+\caption{The centroid probe does not see the fine-tuning loss: at the top layers fine-tuning on dictionary labels raises it slightly. AUC of a production's distance to the centroid of the right ones (oracle), layer by layer, \val{mech.le.sounds} sounds of the Archive; seed 0.}
+\label{fig:layers}
+\end{minipage}
+\end{figure}
+
+\begin{table}[H]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{\input{generated/tab-windows}}
+\caption{Every attention window at inference costs the fine-tuned model less than the base. Base and FT: limited $-$ unlimited AUC for the base and the dictionary-label model (seed 0 unless stated). Beyond the base's: $G$ of Eq.~(\ref{eq:dd}), with 95\,\% interval. FT $-$ untouched base: the limited fine-tuned model against the base read without the limit (interval for layers 9--16, $k=3$).}
+\label{tab:windows}
+\end{table}
+
+\paragraph{Silence probe, every recognizer.}
+\label{app:silence}
+Table~\ref{tab:silence} and Figure~\ref{fig:silence} give the silence probe for every recognizer. Trained with the attention limit, the recognizer writes far fewer silenced sounds (\val{mech.si.lim-base} against the base). Training the recognizer not to write deleted sounds (every second spliced sound removed instead, its label deleted) makes it write fewer silenced sounds at the same native PER, but it detects worse than the contradictions (\val{mech.mu.mc.l2a} on L2-ARCTIC, \val{mech.mu.mc.new} on the 972 learners): writing less is not sufficient.
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-silence}
+\caption{Recognizers trained on dictionary labels go on writing more silenced sounds than the base. Share of the silenced sounds written when the recording is untouched and when they are silenced, and the share of the former still written under silence (kept), with 95\,\% intervals over speakers. Limited recognizers are read with their limit. $^\ast$Trained on a close condition.}
+\label{tab:silence}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth]{figures/silence}
+\caption{Dictionary labels raise the share of silenced sounds still written; hand labels and the attention limit lower it. Share of the sounds each recognizer writes when heard that it still writes when replaced by silence; 95\,\% intervals over \val{mech.si.speakers} speakers. Dashed: base. $^\ast$Trained on a close condition (removed sounds).}
+\label{fig:silence}
+\end{figure}
+
+\paragraph{Other negative results.}
+
+
+\emph{Accent geometry}: speaker-group distances in the encoder shrink with fine-tuning where learners err and where they are right alike, and contradictions barely change them, so accent geometry does not track detection (``Groups of speakers'', Appendix~\ref{app:details}). \emph{Fisher-based protection}: the diagonal Fisher of the base on learners' and on natives' speech overlaps (Bhattacharyya coefficient of the normalised diagonals) by \val{mech.fi.ov.min}--\val{mech.fi.ov.max} in every layer \citep{kirkpatrick2017}, and its quadratic approximation misses the measured KL by a factor above \val{mech.fi.factor}, so we did not train with EWC. \emph{Contrastive score}: moving the base's score away from the dictionary-label model's \citep{liu2021,li2023} loses \val{mech.ct.away.new} on SAA; an expert/anti-expert form gains \val{mech.ct.cd.new}.
+
+\section{Training with the limit, and averaging a limited and a free run}
+\label{app:numbers}
+
+Tables~\ref{tab:attend} and~\ref{tab:fusion} give every comparison of the attention limit in training; Figure~\ref{fig:forest} plots them. The limited and free contradiction runs disagreed on diagnostic sets, so we averaged their scores, a comparison not planned (exploratory). The pair is above the base on both corpora with two seeds (seed 0: \val{mech.tr.pair-base.l2a} and \val{mech.tr.pair-base.new}), with lower ends near zero; two free seeds averaged gain almost nothing over one (\val{mech.tr.seeds-free.l2a}). But averaging the \emph{base} with the free run is also above the base on the 972 learners (\val{mech.hc.bpair-base.new}), and the limited pair exceeds the base's pair only on L2-ARCTIC (\val{mech.hc.pair-bpair.l2a}, one seed). On the 972 learners the limit is therefore not needed; on L2-ARCTIC its advantage rests on one seed; on the English encoder the pair does not pass the base (\val{mech.oe.pair-base.l2a}).
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-attend}
+\caption{The attention limit in training raises the no-splice recipe on both corpora but does not lift it above the base. Fine-tuning with layers 9--16 limited to $\pm$3 frames, one run each. ``No-splice control'': the same recipe without the limit. ``Limited at inference'': the no-splice control read with the limit.}
+\label{tab:attend}
+\end{table}
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-fusion}
+\caption{Averaging a limited and a free run is above the base, but so is averaging the base with the free run on the 972 learners. AUC of the contradictions recipe with and without the limit, alone and averaged (mean of the two scores of each unit), seed 0 unless stated, and the control pairs. Paired differences with 95\,\% intervals.}
+\label{tab:fusion}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.62\textwidth]{figures/forest}
+\caption{No single fine-tuned recognizer is above the base; some means of two scores are. Every paired difference of AUC from the base in Tables~\ref{tab:attend} and~\ref{tab:fusion}, with 95\,\% intervals; filled: interval excludes zero.}
+\label{fig:forest}
+\end{figure}
+
+\section{Second opinions in full}
+\label{app:opinions}
+
+\begin{table}[H]
+\centering\scriptsize\setlength{\tabcolsep}{3.4pt}
+\resizebox{\textwidth}{!}{\input{generated/tab-opinions}}
+\caption{Partners trained on hand labels raise detection when averaged with the base; partners trained on dictionary labels do not. Change in phone-stratified AUC from the base, for each recognizer alone and fused with the base (Eq.~\ref{eq:fusion}). Top: partners trained on dictionary labels (three seeds for the fine-tuned ones; c.: contradictions); the two controls use the TIMIT recognizer's encoder and recipe with British or American speech (one run each). Middle: public recognizers trained on hand-labelled speech. Bottom: the label-only control (seed 0). L2-ARCTIC: the six held-out learners, all their sentences. Bold: interval above zero.}
+\label{tab:opinions}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth]{figures/weights}
+\caption{With the partner's weight chosen in hindsight, the dictionary-label controls gain a little and the TIMIT recognizer stays ahead. Change in AUC from the base when its score is fused with a partner's under weight $\lambda$ (dotted: equal weights). Bands: 95\,\% paired intervals against $\lambda=0$. An upper bound: weights chosen on the same learners. Controls: one run each; L2-ARCTIC: all 24 learners.}
+\label{fig:weights}
+\end{figure}
+
+\paragraph{Weights chosen on L2-ARCTIC.} With $\lambda$ in $(1-\lambda)\,s_{\mathrm{base}}+\lambda\, s_{\mathrm{partner}}$ chosen on the 24 L2-ARCTIC learners (steps of 0.05; for a labelling with two seeds, the best mean of the two) and applied unchanged to the Archive learners (exploratory; the bootstrap does not redo the choice), the controls gain a little (\val{ref.lam.new.gb-base} British at $\lambda=\val{ref.lam.gb}$, \val{ref.lam.new.us-base} American at $\lambda=\val{ref.lam.us}$) and the TIMIT recognizer ($\lambda=\val{ref.lam.timit}$) stays ahead of each. On TIMIT's audio the dictionary-label runs take $\lambda=\val{ref.lam.td}$ and the hand-label runs $\lambda=\val{ref.lam.th}$; the hand-label pair is ahead by \val{ref.lam.new.th-td.s0} with seed 0 and \val{ref.lam.new.th-td.s1} with seed 1. Weights chosen in hindsight on the Archive learners themselves (Figure~\ref{fig:weights}) put the hand-label run ahead by \val{wt.new.timithand.timitdict} (seed 0), a gap the choice made on L2-ARCTIC does not confirm. With a second seed the hand-label partner's own gain on the Archive learners is not established (\val{so1.new.b+timithand-base}), and without the blank competitor the seed-1 difference reaches below zero (\val{so1.new.b+timithand-b+timitdict.noblank}). The two labellings also differ in notation: the dictionary labels keep eSpeak's r-coloured vowels as single symbols; without the one reliable unit this touches (in \val{rc.words}) the seed-0 difference is unchanged (\val{rc.new.b+timithand-b+timitdict}). Four further public phone recognizers did not help as partners (Table~\ref{app:tab-partners}).
+
+\section{Re-analyses after review}
+\label{app:review}
+
+These analyses were added after every result in the paper was known; they reuse the scores and the 2000 draws of the main readout, so their intervals are paired with the main ones, and they choose nothing on the Archive learners. They are descriptive, except for the adjustment of the primary contrasts.
+
+\paragraph{Primary contrasts.} Table~\ref{tab:primary} gives six contrasts designated primary after every result was known (Section~\ref{sec:score}); each corresponds to a prediction of Table~\ref{tab:preds} written before its run, but the choice of these six as the primary set was made afterwards, so Holm's adjustment controls error only within that post-hoc set. A two-sided bootstrap $p$-value is twice the smaller share of draws on either side of zero; with 2000 draws its resolution is 0.001. Holm's adjustment keeps \val{ref.holm.n} of the \val{ref.holm.of} below 0.05.
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/app-primary}
+\caption{Six contrasts designated primary after the fact, with two-sided bootstrap $p$-values and Holm's adjustment over the six.}
+\label{tab:primary}
+\end{table}
+
+\paragraph{Per speaker.} Table~\ref{tab:speakers} gives each held-out L2-ARCTIC learner's own gain (the phone-stratified AUC computed on that learner's units alone). On the Archive learners, the TIMIT partner's gain is positive for \val{ref.new.sign.b+timit} learners whose own AUC is defined (median \val{ref.new.median.b+timit}; sign test $p$~\val{ref.new.sign.b+timit.p}) and the head's for \val{ref.new.sign.b+head} (median \val{ref.new.median.b+head}).
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/app-speakers}
+\caption{Change in phone-stratified AUC for each of the six held-out L2-ARCTIC learners, and an exact two-sided sign test over them.}
+\label{tab:speakers}
+\end{table}
+
+\paragraph{Unit subsets.} Table~\ref{tab:subsets} repeats the main comparisons on the Archive learners on the consonant units alone, and without the reliable unit whose American dictionary reading (eSpeak~NG en-us, aligned word by word with the British reading) has another symbol. The 70\,\% filter on the natives of England had already removed the other units where the two readings differ, such as the vowels of \emph{snow} and \emph{Bob}, because their transcriptions did not match the British dictionary either.
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/app-subsets}
+\caption{Archive learners: changes in AUC on subsets of the reliable units. Bold: interval excludes zero.}
+\label{tab:subsets}
+\end{table}
+
+\paragraph{Partner weight chosen on L2-ARCTIC, and pooled seeds.} With $\lambda$ chosen on L2-ARCTIC, the partners' gains on the Archive learners are \val{ref.lam.new.timit-base} (TIMIT recognizer), \val{ref.lam.new.td-base} (TIMIT audio, dictionary labels, two seeds) and \val{ref.lam.new.th-base} (hand labels, two seeds). With equal weights and the two seeds pooled, on the six held-out L2-ARCTIC learners the hand-label pair is better by \val{ref.pool.held.b+th-b+td}; alone, the hand-label runs beat the dictionary-label runs by \val{ref.pool.new.th-td} on the Archive learners.
+
+
+\section{Other attempts and public models}
+\label{app:others}
+
+None of the following beat the base on L2-ARCTIC, or on the corpus named. Unless stated, each was trained once.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Gentler fine-tuning}, on L2-ARCTIC: layer-wise learning-rate decay (\val{recipe.f1-lpft-llrd}), the same with 20\,\% replay of native French speech or of seven languages (\val{recipe.f1-lpft-llrd-fr20}, \val{recipe.f1-lpft-llrd-ml20}), and a quarter of the fine-tuned weights interpolated into the base's \citep{wortsman2022} (\val{recipe.wise-f1-lpft-0.25}).
+\item \emph{Less context}: trained and scored on independent blocks of half a second of speech, through every layer, in the earlier recipe series, against the base scored the same way (\val{one.block-window.l2a}).
+\item \emph{Any-sound contradictions}, three seeds: any consonant replaced by any other, any vowel by any other, \val{dose.wide}\,\% of the copy's labels. A gain over dictionary labels on L2-ARCTIC (\val{wide-neutral.l2a}), none over the base (\val{wide-base.l2a}).
+\item \emph{An English encoder trained for speech recognition}, three seeds: a new output layer, then all layers at $3\cdot10^{-5}$, with any-sound contradictions on \val{dose.wide25}\,\% of the copy's labels. The lowest native PER (\val{asr.per}\,\%) and a lower AUC than the base (\val{asr-base.l2a}).
+\item \emph{Human labels of learners alone}, 2.6\,h of L2-ARCTIC: no gain on French learners (\val{human.few.rel}). This earlier recipe tests learner annotations, not hand-labelled native speech, and says nothing on whether hand labels would avoid the loss.
+\item \emph{The base scored at an earlier layer} through its own output layer, on the 18 development learners of L2-ARCTIC: \val{exit.22} at layer 22, \val{exit.20} at layer 20.
+\item \emph{Other detectors}, in reduced versions: Gaussian mixtures on frozen features after \citet{choi2025}, retrieval after \citet{tu2026} with an unannotated pool, and a frozen flow-matching TTS model as judge after \citet{liu2026}.
+\end{itemize}
+
+\paragraph{Development corpus.} Recipes were first compared on the test half of speechocean762 \citep{speechocean2021}: 125 Mandarin speakers, 709 consonant errors, marked only when clear. With one seed each, neither the loss of fine-tuning (\val{dev.neutral-base}) nor the repair (\val{dev.synth-base}, contradictions against the base) is established there, and larger shares of contradictions did not raise the AUC (\val{dev.half-wide} and \val{dev.most-wide}). This corpus did not rank recipes as the two test corpora do.
+
+\begin{table}[H]
+\centering\footnotesize
+\resizebox{\textwidth}{!}{\input{generated/app-partners}}
+\caption{Other public phone recognizers tried as second opinions: change in AUC from the base.}
+\label{app:tab-partners}
+\end{table}
+
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabular}{@{}lll@{}}
+\toprule
+Model & Hugging Face identifier & Revision \\
+\midrule
+Base & facebook/wav2vec2-xlsr-53-espeak-cv-ft & 2c733782 \\
+XLS-R 300M, TIMIT & vitouphy/wav2vec2-xls-r-300m-timit-phoneme & efb7ae9b \\
+XLS-R 300M, TIMIT, second model & jimregan/wav2vec2-xls-r-300m-phoneme-timit & a72be45f \\
+HuPER & huper29/huper\_recognizer & 05884d75 \\
+Encoder of the controls & facebook/wav2vec2-xls-r-300m & 1a640f32 \\
+English encoder, ASR-trained & facebook/wav2vec2-large-robust-ft-libri-960h & 5d28473c \\
+\bottomrule
+\end{tabular}
+\caption{Public models used.}
+\label{tab:models}
+\end{table}
+
+\section{Synthetic speech, a diagnostic}
+\label{app:synth}
+
+SynthAnglish (\synthurl; for evaluation only) has \val{sy.voices} synthetic British and French-accented voices reading each sentence with and without a requested change of one sound (\val{sy.changes} changes). The errors were requested of the voices, not checked by listeners, so the set is diagnostic only; each recognizer's threshold flags 5\,\% of the phones of the error-free British takes. The output-level effect replicates: where an error was requested, the base writes the dictionary phone in \val{sy.w.base}\,\% of cases and the fine-tuned recognizer in \val{sy.w.dict}\,\% (\val{sy.w.dict-base} points), and on TIMIT's audio the dictionary-label run writes it \val{sy.w.td-th.s0} and \val{sy.w.td-th.s1} points more often than the hand-label run (two seeds). The specificity of the fusion gain does not: the base flags \val{sy.f.base}\,\% of requested errors and every partner raises this by a similar amount (\val{sy.f.b+timit-base} points with the TIMIT recognizer, \val{sy.f.b+dict-base} with the fine-tuned one; difference \val{sy.f.b+timit-b+dict}), and the fine-tuned recognizer alone already adds \val{sy.f.dict-base} points, an output fitted to British voices; the two predictions that the fusion gain would depend on the partner's labels failed. The recognizers trained with the attention limit flag the most requested errors (\val{mech.sy.lim} and \val{mech.sy.cl}, against \val{mech.sy.base} for the base and \val{mech.sy.head} for the output layer trained alone), an advantage over the free run that persists under telephone band, reverberation and babble (\val{mech.sd.phone.v}, \val{mech.sd.room.v}, \val{mech.sd.babble.v}). The set's name refers to the ANGLISH corpus \citep{tortel2008}, from which it does not derive; PEDBench also places controlled substitutions in synthetic speech \citep{shi2026}, whereas this set pairs each requested error with an error-free take of the same voice and sentence.
+\section{Heard phones outside the English inventory}
+\label{app:assim}
+
+A second reading, written after the account and before its numbers, asked whether fine-tuning normalises most where the learner produced a sound outside the English inventory, by analogy with assimilation in the Perceptual Assimilation Model \citep{best2007}. With this measure it does not test that model. The model concerns how a listener perceives a foreign sound, through the native category it most resembles phonetically, whereas the measure here is whether the recognizer writes the lexically expected phone; models of nonnative perception also expect sounds unlike any native category to be assimilated less, not more. We report the reading for completeness. Classed by the transcribed phone, the added dictionary-phone share was larger for non-English heard phones by \val{as.dict.diff} points (\val{as.n.non} errors against \val{as.n.eng}), as the protocol predicted. That class, however, was mostly notation and English allophones: \val{as.n.o} of its errors are [o], the transcribers' spelling of the GOAT vowel the lexicon writes \ph{@U}, then [\textipa{R}] (\val{as.n.flap}) and [\textipa{P}] (\val{as.n.glottal}). Restricted, after we had seen this composition, to the other \val{as.ph.n} errors (sounds such as [x], [\textipa{B}], [\textipa{\:t}]), the ordering reverses (\val{as.ph.dict.diff} points). The base already writes the dictionary phone at \val{as.ph.base.non}\,\% of these errors (\val{as.ph.base.eng}\,\% for English substitutes), so less may be left to add; this is a possibility, not a finding.
+
+\section{Choices made after earlier results}
+\label{app:posthoc}
+
+\emph{Fine-tuning and second opinions.} Partners were selected on 18 L2-ARCTIC learners among about ten candidates; the six held-out learners and the 972 Archive learners test the choice but do not remove it. The six primary contrasts were designated after every result was known (Table~\ref{tab:primary}); each corresponds to a prediction written before its run, but the designation did not. The third run of each labelling of XLS-R trained on TIMIT was trained because, with two runs and weights chosen on L2-ARCTIC, the hand-label partner's lead had an interval reaching zero. The output drift of the base fine-tuned on TIMIT, and the dictionary-phone shares under activation patching, were read after the results they qualify. The partner weights chosen on L2-ARCTIC, rank averaging, the unit subsets, the per-speaker sign tests and the check without the r-coloured vowel unit were added after every result was known. The analyses of Figures~\ref{fig:written}, \ref{fig:classes} and~\ref{fig:natives} and Table~\ref{tab:examples} were added after every result they describe.
+
+There is no held-out split: every choice below was made on L2-ARCTIC and SAA, the corpora that also test it. \emph{Window setting}: layers 9--16 with $k=3$ was selected among the 8 settings (16 comparisons on the two corpora) of Table~\ref{tab:windows} on seed 0 of dictionary labels, read on both test corpora. Its confirmation on seeds 1 and 2 was predicted, but those seeds share the corpora and the selection, so they test seed noise, not the choice of setting. The confirmation also named the three contradiction seeds; seeds 1 and 2 were not run after seed 0 failed on SAA. \emph{Contradictions with the limit} was decided after the first limited run was read. \emph{Score averaging} of the limited and free runs was tried after the two runs disagreed on diagnostic sets; that the pair would exceed the base was not predicted; its seed-1 confirmation was. \emph{Controls}: two free seeds were added after the first pair was read; the output-layer-only pair was run under a decision rule fixed beforehand, but the base paired with the free run was not part of that rule. The paired comparisons of the limited runs with the output layer trained alone (Table~\ref{tab:helps}) were computed after every other number of the paper, without prediction. \emph{Out of selection}: only the English encoder's limited run (one run, setting and predictions fixed beforehand) tests the setting outside the choice, and on the same corpora. \emph{Exploratory}: the attention reach (raw weights) have no prediction; the norm-based reach has (Table~\ref{tab:predictions}).
+
+\section{Predictions and outcomes}
+\label{app:preds}
+
+Predictions were written in a dated protocol before the run or reading they concern; the tables list every prediction bearing on this paper's claims, with the measured value and the outcome, computed from the result files by the script that writes every number. Table~\ref{tab:claims} maps each claim of the text (its tag) to its status. Table~\ref{tab:preds} covers the fine-tuning and second-opinion experiments, Table~\ref{tab:predsold} the earlier rounds of recipes, Table~\ref{tab:predictions} the mechanism experiments, and Table~\ref{tab:latepreds} the protocols written last.
+
+\begin{table}[H]
+\centering\scriptsize
+\begin{tabular}{@{}lp{0.5\textwidth}p{0.36\textwidth}@{}}
+\toprule
+Tag & Claim (section) & Status \\
+\midrule
+C1 & Fine-tuning on British speech with dictionary labels lowers the AUC (\ref{sec:adapt}) & L2-ARCTIC: predicted, held; Archive learners: expectation stated after another result (Table~\ref{tab:preds}) \\
+C2 & It writes the dictionary phone at more learners' errors (\ref{sec:adapt}) & exploratory for the British run; predicted and held for the TIMIT-trained runs and the synthetic set (Tables~\ref{tab:preds}, \ref{tab:latepreds}) \\
+C3 & The loss is spread over phone classes, largest on \ph{h} (\ref{sec:adapt}) & exploratory \\
+C4 & Dictionary labels raise the share of silenced sounds written (\ref{sec:adapt}) & predicted: \val{mech.p50a} (Table~\ref{tab:predictions}) \\
+C5 & On TIMIT's speech, dictionary labels cost detection and hand labels do not (\ref{sec:labels}) & predicted, four of four: \val{tn.tf.p1}, \val{tn.tf.p2}, \val{tn.tf.p3}, \val{tn.tf.p4} (Table~\ref{tab:latepreds}) \\
+C6 & The hand-label fine-tunings moved further from the base (\ref{sec:labels}) & exploratory, added after the results \\
+C7 & Contradictions recover part of the loss; on L2-ARCTIC mostly on the replaced phones (\ref{sec:contra}) & recovery: predicted, held; any-sound contradictions on French learners: \textbf{not held}; split by phones: exploratory \\
+C8 & Hand-labelled speech mixed in does not remove the bias (\ref{sec:contra}) & two predictions on the learners \textbf{not held} (Table~\ref{tab:preds}) \\
+C9 & Probes do not see the loss; no third of the encoder carries it (\ref{sec:where}) & predicted that fine-tuning lowers the probes: centroid \val{mech.p44b}, linear \val{mech.p66c}; swaps: \val{mech.p46a}, \val{mech.p46b}, \val{mech.p46c} (Table~\ref{tab:predictions}) \\
+C10 & The loss builds up between layers 8 and 16; attention outputs of 9--16 restore two thirds (\ref{sec:where}) & predicted diffuse: \val{pa.p1} and \val{pa.p2}; layer 24: \val{pa.p3} (Table~\ref{tab:latepreds}) \\
+C11 & The same patches reduce the dictionary-phone share (\ref{sec:where}) & exploratory, added after the results \\
+C12 & A retrained output layer restores nothing (\ref{sec:where}) & predicted, \val{tn.rh.p1} and \val{tn.rh.p2} \\
+C13 & $G>0$ in every setting; held-out choice; locality not specific (\ref{sec:where}) & setting chosen on the test corpora; held-out choice: \val{tn.wh.p1}, \val{tn.wh.p2}, \val{tn.wh.p3}; random masks: Table~\ref{tab:predictions}; nearness: \val{tn.rm2.p2} \\
+C14 & The TIMIT recognizer helps as a second opinion (\ref{sec:helps}) & predicted, partly held (point estimate above the threshold, lower end below it) \\
+C15 & Hand labels make the better partner on TIMIT's audio (\ref{sec:helps}) & equal weights: predicted, held (two runs); weights chosen on L2-ARCTIC: after the fact, then a third run predicted: \val{tn.ts.p1} \\
+C16 & A distilled head keeps most of the gain (\ref{sec:helps}) & predicted, partly held \\
+C17 & No fine-tuned variant beats the base; the limit beats stopping early on L2-ARCTIC only (\ref{sec:helps}) & limit: Table~\ref{tab:predictions}; matched PER: after the fact; stopped run: \val{tn.st.p1} (L2-ARCTIC), \val{tn.st.p2} \\
+C18 & Errors that leave a non-word are normalised more (\ref{sec:analogy}) & predicted after the account was formulated: Archive learners \val{lx.p1}; synthetic traps (counts) \val{lx.p2}; within phone pairs and the other recognizers: post hoc, descriptive \\
+C19 & Heard phones outside the English inventory (Appendix~\ref{app:assim}); not a test of assimilation with this measure & predicted ordering on all non-English heard phones: \val{as.p1}, but that class was mostly notation and English allophones; the restriction to other sounds, which reverses it, was decided after seeing the class composition \\
+\bottomrule
+\end{tabular}
+\caption{Each tagged claim of the text and its status: predicted before the run or reading (and whether the prediction held), or exploratory.}
+\label{tab:claims}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\input{generated/tab-predictions}
+\caption{Predictions of the earlier rounds of recipes, written before their runs, with their outcomes. ``Held'' means that the 95\,\% interval excludes zero in the predicted direction, unless the line says otherwise; for ``do not raise'', that the interval is not above zero; for voice onset time, that the AUC reaches the 0.75 set in advance. Archive: the Archive's 43 French learners. First block: \val{spliced.seeds} runs, then one run per size. Second block: one run on both sides. Third: one run each, then \val{asr.seeds.word} for the chosen recipe. Last: one run each; the human-label rows fine-tune on L2-ARCTIC's own learner annotations. $^\dagger$Compared with the base before spellings were merged, because the retrieval scores were not kept; the retrieval pool contained the Archive's paragraph, which should favour retrieval.}
+\label{tab:predsold}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\begin{tabular}{@{}p{0.6\textwidth}p{0.22\textwidth}l@{}}
+\toprule
+Prediction (written before the measurement) & Measured & Outcome \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Activation patching, base into fine-tuned (dictionary labels, seed 0)}} \\
+Diffuse: $R<0.5$ for every residual patch up to layer 16, L2-ARCTIC & layer 12: \val{pa.res12.l2a.v}; 16: \val{pa.res16.l2a.v} & \val{pa.p1} \\
+The attention outputs of layers 9--16 together: $R<0.5$, L2-ARCTIC & \val{pa.att.l2a} & \val{pa.p2} \\
+Residual patch after layer 24: $R>0.5$, L2-ARCTIC & \val{pa.res24.l2a} & \val{pa.p3} \\
+\multicolumn{3}{@{}l}{\emph{The window chosen on 18 L2-ARCTIC speakers, tested on the six held out}} \\
+The setting chosen is a window over layers 9--16 & \val{tn.wh.chosen} & \val{tn.wh.p1} \\
+Its $G$ on the six $>0$ for all three seeds, and for at least 5 of the 6 speakers (seed 0) & \val{tn.wh.six.s0}; \val{tn.wh.spk} & \val{tn.wh.p2} \\
+Its $G$ on the 972 learners $>0$, interval above zero (seed 0) & \val{tn.wh.new.s0} & \val{tn.wh.p3} \\
+\multicolumn{3}{@{}l}{\emph{Two more masks in layers 9--16: the frame itself plus random keys (a); a shifted band, $4\le|t-s|\le7$ (b)}} \\
+Keeping the frame itself costs the base less than the random mask, both corpora, every draw & L2-ARCTIC \val{tn.rm2.selfsave.l2a} & \val{tn.rm2.p1} \\
+$G_{\mathrm{local}}-G_a>0$, interval above zero, L2-ARCTIC, at least two of three seeds & \val{tn.rm2.glr-a.l2a} & \val{tn.rm2.p2} \\
+$G_b<G_{\mathrm{local}}$, L2-ARCTIC, all three seeds & $G_b$: \val{tn.rm2.gb.l2a} & \val{tn.rm2.p3} \\
+\multicolumn{3}{@{}l}{\emph{The output layer retrained on the frozen fine-tuned encoder (one run)}} \\
+Reheaded $-$ fine-tuned within $\pm$0.010, both corpora & \val{tn.rh-ft.l2a}; \val{tn.rh-ft.new} & \val{tn.rh.p1} \\
+Reheaded $-$ output layer trained alone on the base, interval below zero, L2-ARCTIC & \val{tn.rh-head.l2a} & \val{tn.rh.p2} \\
+\multicolumn{3}{@{}l}{\emph{A free run stopped at the limited run's native PER (one run)}} \\
+Stopped $-$ limited within $\pm$0.010, both corpora & \val{tn.st-lim.l2a}; \val{tn.st-lim.new} & \val{tn.st.p1} \\
+The stopped run is not above the base on L2-ARCTIC & \val{tn.st-base.l2a} & \val{tn.st.p2} \\
+\multicolumn{3}{@{}l}{\emph{The base fine-tuned on TIMIT's audio, hand against dictionary labels (two seeds each)}} \\
+Dictionary labels $-$ base below zero, interval below zero, both corpora & \val{tn.tf.new.dict-base}; \val{tn.tf.l2a.dict-base} & \val{tn.tf.p1} \\
+Hand $-$ dictionary labels above zero, interval above zero, both corpora & \val{tn.tf.new.hand-dict}; \val{tn.tf.l2a.hand-dict} & \val{tn.tf.p2} \\
+Hand labels $-$ base $\geq-0.010$, both corpora & \val{tn.tf.new.hand-base}; \val{tn.tf.l2a.hand-base} & \val{tn.tf.p3} \\
+Hand-label runs write the dictionary phone less often at errors (points) & \val{tn.tf.w.hand-dict} & \val{tn.tf.p4} \\
+\multicolumn{3}{@{}l}{\emph{The label-only control with a third seed, weights chosen on L2-ARCTIC}} \\
+Hand-label pair $-$ dictionary-label pair $>0$, interval above zero, Archive learners & \val{tn.ts.new} & \val{tn.ts.p1} \\
+\multicolumn{3}{@{}l}{\emph{A lexical effect: errors that leave a non-word against errors that make another word (points of dictionary-phone share added)}} \\
+British dictionary labels: larger at non-word errors, interval above zero, Archive learners & \val{lx.dict.diff} & \val{lx.p1} \\
+Synthetic traps: context above neutral by more than the base's gap (counts) & \val{lx.sy.dict.context} vs \val{lx.sy.dict.neutral} & \val{lx.p2} \\
+\multicolumn{3}{@{}l}{\emph{Assimilation: heard phones outside the English inventory against English ones (points of dictionary-phone share added)}} \\
+British dictionary labels: larger for non-English heard phones, interval above zero, Archive learners & \val{as.dict.diff} & \val{as.p1}$^\ast$ \\
+Base fine-tuned on TIMIT: hand labels add less than dictionary labels in both classes & & \val{as.p3} \\
+\quad post hoc, without [o], [\textipa{R}], [\textipa{P}]: non-English $-$ English & \val{as.ph.dict.diff} & reverses \\
+\bottomrule
+\end{tabular}
+\caption{Predictions of the protocols written last (activation patching, the held-out window, two more masks, the reheaded and stopped runs, fine-tuning on TIMIT's labels, a third label-only seed), with their outcomes. ``holds''/``fails'' are printed from the result files. The third seed was trained because the two-seed interval, with weights chosen on L2-ARCTIC, reached zero. $^\ast$The non-English class was mostly the transcribers' [o] for the GOAT vowel and the English allophones [\textipa{R}] and [\textipa{P}]; the restricted reading below it was decided after seeing that composition, and it reverses the ordering.}
+\label{tab:latepreds}
+\end{table}
+
+Table~\ref{tab:preds} lists every prediction bearing on this paper's claims, fixed before the run or readout it concerns, with its outcome; an outcome whose interval holds zero, where the prediction asked for a sign only, is marked inconclusive. The last block lists expectations stated after the TIMIT partner's result on the Archive learners was known; they are reported but are not predictions. Exploratory analyses, not covered by any prediction, are: Figures~\ref{fig:posteriors}, \ref{fig:percentiles} and \ref{fig:points} with their choice of substitutions and the top-fifth cut; the weights of Figure~\ref{fig:weights} and those chosen on L2-ARCTIC; the per-phone thresholds of Figure~\ref{fig:caught}; rank averaging; the check without the r-coloured vowel unit; and the analyses of Appendix~\ref{app:review} other than Holm's adjustment.
+
+\begin{table}[tbp]
+\centering\scriptsize
+\begin{tabular}{@{}p{9.6cm}lll@{}}
+\toprule
+Prediction & Learners & Result & Outcome \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Before the Archive learners were scored}} \\
+TIMIT partner gains at least $+$0.02, interval above zero & Archive learners & \val{so.new.b+timit-base} & partly held$^a$ \\
+Head partner gains at least $+$0.015, interval above zero & Archive learners & \val{so.new.b+head-base} & partly held$^a$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Dictionary-label controls, before their results}} \\
+British control partner: less than half the TIMIT partner's gain & Archive learners & \val{so.new.b+xlsr-base} & held \\
+\quad TIMIT partner better, interval above zero & Archive learners & \val{so.new.b+timit-b+xlsr} & held \\
+American control partner: less than half the TIMIT partner's gain & Archive learners & \val{so.new.b+xlsrus-base} & held \\
+\quad TIMIT partner better, interval above zero & Archive learners & \val{so.new.b+timit-b+xlsrus} & held \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Label-only control, seed 0, before its runs}} \\
+Hand-label partner: at least half the public TIMIT partner's gain, interval above zero & Archive learners & \val{so.new.b+timithand-base} & partly held$^a$ \\
+Dictionary-label partner: less than half the hand-label partner's gain & Archive learners & \val{so.new.b+timitdict-base} & held \\
+Hand-label pair better than dictionary-label pair, interval above zero & Archive learners & \val{so.new.b+timithand-b+timitdict} & held \\
+Dictionary-label run writes the dictionary phone more often at errors (\%) & Archive learners & \val{so.new.expected.timitdict} vs \val{so.new.expected.timithand} & held \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Label-only control, seed 1, before its runs}} \\
+Hand-label pair better, interval above zero & Archive learners & \val{so1.new.b+timithand-b+timitdict} & held \\
+\quad and positive & L2-ARCTIC & \val{so1.l2.b+timithand-b+timitdict} & held \\
+Dictionary-label run writes the dictionary phone more often at errors (\%) & Archive learners & \val{so1.new.expected.timitdict} vs \val{so1.new.expected.timithand} & held \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Mechanism of the fine-tuning loss}} \\
+Any-sound contradictions beat dictionary labels & French & \val{wide-neutral.rel} & \textbf{not held} \\
+Detection correlates with an index of reliance on lexical context ($\rho\approx-0.7$) & L2-ARCTIC & $\rho$ = \val{index.rho} & \textbf{not held} \\
+Detection with contradictions rises with hours (slope per doubling) & L2-ARCTIC & \val{slope.synth.l2a} & \textbf{not held} \\
+Detection rises with the share of contradictions: 25\,\% in half of the audio & development & \val{dev.half-wide} & \textbf{not held} \\
+\quad 25\,\% in nine tenths of the audio & development & \val{dev.most-wide} & \textbf{not held} \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Outside review: MaxLogit, before its numbers}} \\
+Dictionary labels lower detection; interval below zero on one test set & Archive learners & \val{ml.new.dictionary-base} & held \\
+TIMIT partner gains, interval above zero & Archive learners & \val{ml.new.b+timit-base} & held \\
+Hand-label pair above dictionary-label pair, both seeds (points) & Archive learners & \val{ml.new.b+timithands0-b+timitdictionarys0} & held \\
+ & & \val{ml.new.b+timithands1-b+timitdictionarys1} & \\
+The base ranks errors less well than under Equation~(\ref{eq:score}) & Archive learners & \val{ml.new.base-eq1} & inconclusive$^b$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Outside review: the head trained with CTC on TIMIT's hand labels, before its run}} \\
+With the base, it gains over the base (point) & Archive learners & \val{hc.new.b+hc-base} & inconclusive$^b$ \\
+It is a weaker partner than the distilled head (points) & Archive learners & \val{hc.new.b+hc-b+head} & held \\
+\quad & L2-ARCTIC$^c$ & \val{hc.heldnew.b+hc-b+head} & inconclusive$^b$ \\
+Alone, it writes the dictionary phone at errors less often than the base (points) & Archive learners & \val{hc.new.expected-base} & held \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Outside review: dictionary labels with maximum-entropy CTC, before its run}} \\
+The regulariser raises the validation frame entropy & natives & \val{en.entropy} vs \val{en.neutral.entropy} & held \\
+It stays below the base (points) & Archive learners & \val{en.new.ent-base} & held \\
+\quad & L2-ARCTIC & \val{en.l2.ent-base} & held \\
+It recovers at most half of the loss (point) & Archive learners & \val{en.new.ent-neutral} & held \\
+It writes the dictionary phone at errors more often than the base (points) & Archive learners & \val{en.new.expected-base} & held \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{TIMIT's hand-labelled speech added to fine-tuning with contradictions (seed 0), before its run; against the same recipe without it}} \\
+At least $+$0.01 AUC, interval above zero & Archive learners & \val{tr.new.replay-app} & \textbf{not held} \\
+\quad and a positive point estimate & L2-ARCTIC & \val{tr.l2.replay-app} & held \\
+Writes the dictionary phone at fewer errors (points) & Archive learners & \val{tr.w.replay-app} & \textbf{not held} \\
+British validation PER at most 1 point worse (\%) & natives & \val{tr.per.replay} vs \val{tr.per.app} & held \\
+Flags at least as many requested errors, within 0.02 (points) & synthetic set & \val{tr.sy.replay-app} & held \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{The synthetic set (Appendix~\ref{app:synth}), before its readout (requested errors; flagged at 5\,\% of the error-free British takes' phones)}} \\
+Dictionary labels write the dictionary phone more often than the base, by at least 7.6 points & synthetic & \val{sy.w.dict-base} & held \\
+On TIMIT's audio, dictionary labels write it more often than hand labels, by at least 9.5 points, each seed & synthetic & \val{sy.w.td-th.s0} & held \\
+ & & \val{sy.w.td-th.s1} & \\
+Base + TIMIT flags more requested errors than the base, by at least 1.8 points & synthetic & \val{sy.f.b+timit-base} & held \\
+Base + hand-label run flags more than base + dictionary-label run, interval above zero, each seed & synthetic & \val{sy.f.b+th-b+td.s0} & \textbf{not held} \\
+ & & \val{sy.f.b+th-b+td.s1} & \\
+Base + TIMIT flags more than base + fine-tuned recognizer, interval above zero & synthetic & \val{sy.f.b+timit-b+dict} & \textbf{not held} \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Expectations stated after the TIMIT partner's result on the Archive learners}} \\
+Fine-tuning on dictionary labels lowers detection & Archive learners & \val{so.new.neutral-base} & as expected \\
+Contradictions beat dictionary labels & Archive learners & \val{so.new.synth-neutral} & as expected \\
+Fine-tuned recognizer as partner gains less than $+$0.010 & Archive learners & \val{so.new.b+neutral-base} & as expected \\
+TIMIT partner better than the fine-tuned partner & Archive learners & \val{so.new.b+timit-b+neutral} & as expected \\
+\bottomrule
+\end{tabular}
+\caption{Predictions of the fine-tuning and second-opinion experiments, and outcomes. Archive learners: the \val{so.new.speakers} held-out learners of the Archive. $^a$Partly held: the point estimate passes the threshold and the interval is above zero, but its lower end is below the threshold. $^b$The point estimate has the predicted sign, but the interval holds zero. $^c$The six held-out learners, on their 60 new sentences.}
+\label{tab:preds}
+\end{table}
+
+\begin{table}[p]
+\centering\scriptsize\renewcommand{\arraystretch}{0.8}
+\begin{tabular}{@{}p{0.55\textwidth}p{0.33\textwidth}l@{}}
+\toprule
+Prediction (recorded before the measurement) & Measured & Outcome \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Output drift and Fisher information}} \\
+KL from the base ranks the AUC lost (Spearman $\geq +0.5$) & \val{mech.kl.rho} & \val{mech.p42a} \\
+Learners' and natives' Fisher overlap above 0.9 in every layer & \val{mech.fi.ov.min} to \val{mech.fi.ov.max} & \val{mech.p42b} \\
+Check: the quadratic form within a factor 3 of the measured KL & factor above \val{mech.fi.factor} & \val{mech.p42check} \\
+More than half of the learners' Fisher-weighted displacement in layers 17--24 & not read, the check having failed & \val{mech.p42c} \\
+\multicolumn{3}{@{}l}{\emph{Attention limited at inference}} \\
+Layers 17--24, $k=12$, cost the base under 0.01 on both corpora & \val{mech.w.12-17-24.base.l2a}, \val{mech.w.12-17-24.base.new} & \val{mech.p43a} \\
+The same limit gives back more than it costs the base, on SAA & \val{mech.w.12-17-24.beyond.new} & \val{mech.p43b} \\
+Confirmation, layers 9--16, $k=3$, dictionary labels seeds 1 and 2: $G>0$ on both corpora; within 0.01 of the untouched base on L2-ARCTIC & \val{mech.m.d1.beyond.l2a.v}, \val{mech.m.d1.beyond.new.v}; \val{mech.m.d2.beyond.l2a.v}, \val{mech.m.d2.beyond.new.v} & \val{mech.p43cd} \\
+The same for the three seeds of the contradictions (seeds 1 and 2 not run after seed 0 failed) & seed 0: \val{mech.m.c0.beyond.l2a.v}, \val{mech.m.c0.beyond.new} & \val{mech.p43cc} \\
+\multicolumn{3}{@{}l}{\emph{Wrong against right, layer by layer}} \\
+Base above one half everywhere, largest in layers 13--24 & largest at layer \val{mech.le.base.bestlayer} & \val{mech.p44a} \\
+Dictionary labels below the base at the last layer & \val{mech.le.d0-base} & \val{mech.p44b} \\
+Contradictions above dictionary labels at the last layer & \val{mech.le.c0-d0} & \val{mech.p44c} \\
+The last layer ranks base, dictionary labels, contradictions as the output does & \val{mech.le.base.last}, \val{mech.le.d0.last}, \val{mech.le.c0.last} & \val{mech.p44d} \\
+\multicolumn{3}{@{}l}{\emph{Contrastive score}} \\
+Both forms gain $\geq$0.005 on development and are above zero held out and on SAA & \val{mech.ct.away.dev.v}, \val{mech.ct.cd.dev.v} on development & \val{mech.p45} \\
+\multicolumn{3}{@{}l}{\emph{Layers put back}} \\
+Output layer alone recovers under a third of the loss & \val{mech.sw.25-25h.l2a.v}, \val{mech.sw.25-25h.new.v} & \val{mech.p46a} \\
+Layers 17--24 with the output layer recover over half; layers 1--8 under a fifth & \val{mech.sw.17-24h.l2a.v}, \val{mech.sw.17-24h.new.v}; \val{mech.sw.1-8.l2a.v}, \val{mech.sw.1-8.new.v} & \val{mech.p46b} \\
+No setting beats the base & & \val{mech.p46c} \\
+\multicolumn{3}{@{}l}{\emph{Training with the limit}} \\
+Native PER under 9\,\% & \val{mech.per.lim}\,\% & \val{mech.p49a} \\
+SAA: at least $+$0.015 over the no-splice control, interval above zero & \val{mech.at.lim-free.new} & \val{mech.p49b} \\
+L2-ARCTIC: within 0.01 of the base & \val{mech.at.lim-base.l2a.v} & \val{mech.p49c} \\
+Does not beat the base on SAA & \val{mech.at.lim-base.new} & \val{mech.p49d} \\
+With contradictions: difference from the base holds zero or is above, both corpora & \val{mech.at.cl-base.l2a}; \val{mech.at.cl-base.new} & \val{mech.p49e} \\
+With contradictions: native PER under 13\,\% & \val{mech.per.cl}\,\% & \val{mech.p49f} \\
+\multicolumn{3}{@{}l}{\emph{Silence probe}} \\
+Dictionary labels keep more silenced sounds than the base & \val{mech.si.dict-base} & \val{mech.p50a} \\
+Contradictions keep fewer than dictionary labels & \val{mech.si.synth-dict} & \val{mech.p50b} \\
+The TIMIT recognizer keeps fewer than each control with its encoder & \val{mech.si.timit-us.v}, \val{mech.si.timit-uk.v} & \val{mech.p50c} \\
+\multicolumn{3}{@{}l}{\emph{The other start (SAA only)}} \\
+The public recognizer is above the base on SAA & \val{mech.ks.kb.new} & \val{mech.p51a} \\
+The run is above the same recipe from the base & \val{mech.ks.kk.new} & \val{mech.p51b} \\
+The run stays within 0.02 of its start & \val{mech.ks.ko.new.v} & \val{mech.p51c} \\
+Native PER within 1.5 points of the run from the base & \val{mech.per.koel}\,\% & \val{mech.p51d} \\
+The public recognizer keeps fewer silenced sounds than the base & \val{mech.si.koel-base} & \val{mech.p51e} \\
+\multicolumn{3}{@{}l}{\emph{Removals among the contradictions}} \\
+Native PER under 8\,\% & \val{mech.per.mute}\,\% & \val{mech.p52a} \\
+Above the contradictions on L2-ARCTIC & \val{mech.mu.mc.l2a} & \val{mech.p52b} \\
+Not below the contradictions on SAA & \val{mech.mu.mc.new} & \val{mech.p52c} \\
+More requested errors flagged on the synthetic set than the contradictions, intervals apart & \val{mech.sy.mute} against \val{mech.sy.synth} & \val{mech.p52d} \\
+\multicolumn{3}{@{}l}{\emph{Two readings and score averaging}} \\
+Read without its limit, the limited run is below its limited reading on L2-ARCTIC & \val{mech.tr.readfree-lim.l2a} & \val{mech.p53a} \\
+Limited + free not below the limited run on either corpus & \val{mech.tr.pair-lim.l2a.v}, \val{mech.tr.pair-lim.new.v} & \val{mech.p53b} \\
+Limited + free flags more requested errors on the synthetic set than the free run, intervals apart (the rest of this prediction concerns a set not reported here) & \val{mech.sy.pair} against \val{mech.sy.synth} & \val{mech.p53c} \\
+Control (after the first pair was read): two free seeds gain less over one free run than the pair, and stay below it on both corpora & \val{mech.tr.pair-seeds.l2a.v}, \val{mech.tr.pair-seeds.new.v} & \val{mech.p53ctl} \\
+Confirmation (after both controls were read): the pair of seed 1 is above the base on both corpora in its point estimate, and above its two halves with intervals excluding zero & \val{mech.t1.pair-base.l2a.v}, \val{mech.t1.pair-base.new.v}; halves \val{mech.t1.pair-lim.l2a.v}, \val{mech.t1.pair-lim.new.v}, \val{mech.t1.pair-free.l2a.v}, \val{mech.t1.pair-free.new.v} & \val{mech.p53s1} \\
+Second control (decision rule): the limit is kept as what matters if the limited run is above the output-layer-only run on the synthetic set, or its pair above that run's pair on a public corpus, intervals excluding zero & \val{mech.sy.cl} against \val{mech.sy.head}; pairs \val{mech.hc.pair-hpair.l2a.v}, \val{mech.hc.pair-hpair.new.v} & \val{mech.p53head} \\
+\multicolumn{3}{@{}l}{\emph{The same limit from a second encoder (one run)}} \\
+The limited run is above the free run on L2-ARCTIC, interval excluding zero & \val{mech.oe.lim-free.l2a} & \val{mech.p54a} \\
+It is not below the free run on SAA & \val{mech.oe.lim-free.new} & \val{mech.p54b} \\
+The pair is above each of its halves on both corpora, intervals excluding zero & \val{mech.p54c.part} & \val{mech.p54c} \\
+Its native PER is higher than the free run's & \val{mech.per.oelim}\,\% against \val{mech.per.oefree}\,\% & \val{mech.p54d} \\
+\multicolumn{3}{@{}l}{\emph{A random mask of the same size (layers 9--16, one draw per dictionary-label seed)}} \\
+It costs the base more than 0.02 AUC, interval below zero, both corpora, every draw & L2-ARCTIC \val{mech.rm.bcost.range.l2a}; SAA \val{mech.rm.bcost.range.new} & \val{mech.p63a} \\
+$G_{\mathrm{local}}-G_{\mathrm{random}}$ above zero on L2-ARCTIC, interval above zero, every seed & \val{mech.rm.d0.glr.l2a}; \val{mech.rm.d1.glr.l2a}; \val{mech.rm.d2.glr.l2a} & \val{mech.p63b} \\
+Locally limited above randomly limited fine-tuned model, intervals above zero, both corpora, every seed & L2-ARCTIC \val{mech.rm.d0.lr.l2a.v}, \val{mech.rm.d1.lr.l2a.v}, \val{mech.rm.d2.lr.l2a.v}; SAA \val{mech.rm.d0.lr.new.v}, \val{mech.rm.d1.lr.new.v}, \val{mech.rm.d2.lr.new.v} & \val{mech.p63c} \\
+$G_{\mathrm{random}}>0$ on L2-ARCTIC for at least two of three seeds & \val{mech.rm.grand.range.l2a} & \val{mech.p63d} \\
+\multicolumn{3}{@{}l}{\emph{Value zeroing, the whole layer (layers 9--16, mean)}} \\
+Dictionary labels $-$ base, value-zeroing share beyond $\pm$3 frames: at least $+$0.01, interval above zero & \val{mech.vz.d0-base4} & \val{mech.p65a} \\
+The group score beyond $\pm$3 frames moves the same way, interval above zero & \val{mech.vz.group.d0-base} & \val{mech.p65b} \\
+Wrong $-$ right share within $\pm$0.01, both recognizers & larger $|\cdot|$: \val{mech.vz.gap} & \val{mech.p65c} \\
+\multicolumn{3}{@{}l}{\emph{A trained linear probe of each layer}} \\
+Base: probe AUC at least the centroid oracle's at every layer 8--24 & \val{mech.lp.ge.n} of 17 layers & \val{mech.p66a} \\
+Shuffled labels within 0.47--0.53 & \val{mech.lp.shuf.min}--\val{mech.lp.shuf.max} & \val{mech.p66b} \\
+Dictionary labels $-$ base below zero at layer 24 (interval), not below zero at layers 1--8 & \val{mech.lp.d0-base} & \val{mech.p66c} \\
+The first layer from which the difference stays below zero is in 9--24 & \val{mech.lp.d0.belowfrom} & \val{mech.p66d} \\
+\multicolumn{3}{@{}l}{\emph{Norm-based attention reach (layers 9--16, mean)}} \\
+Base: norm share beyond $\pm$3 frames below the raw share, interval below zero & \val{mech.atn.base.norm-raw} & \val{mech.p62a} \\
+Dictionary labels $-$ base, norm share beyond $\pm$3 frames: at least $+$0.01, interval above zero & \val{mech.atn.d0-base} & \val{mech.p62b} \\
+Wrong $-$ right norm share within $\pm$0.01 at each layer 9--16, both recognizers & largest $|\cdot|$: \val{mech.atn.gap} & \val{mech.p62c} \\
+\multicolumn{3}{@{}l}{\emph{Groups of speakers (United States natives against the 972 learners)}} \\
+Base: England $-$ French above zero at some layer, largest in layers 8--20; two of Spanish, Portuguese, Italian among the four groups nearest to French & largest at layer \val{mech.p40a.top}; nearest: \val{mech.p40a.near} & \val{mech.p40a} \\
+Across sounds, distance follows the share of learners heard to err (Spearman $\geq +0.3$) & \val{mech.la.units.rho} & \val{mech.p40b} \\
+Dictionary labels bring learners closer to natives at the top where they err & \val{mech.la.d0-base.err} (\val{mech.p40c.also}) & \val{mech.p40c} \\
+Contradictions keep them further apart than dictionary labels & \val{mech.la.c0-d0.err} & \val{mech.p40d} \\
+Same encoder: hand labels keep more of the distance at the top than dictionary labels & \val{mech.la.share.timit-us} & \val{mech.p40e} \\
+\multicolumn{3}{@{}l}{\emph{Every unit of the paragraph (SAA)}} \\
+On all 219 units, dictionary labels below the base & \val{mech.au.all} & \val{mech.p47a} \\
+On the 38 excluded units alone, dictionary labels above the base & \val{mech.au.excl} & \val{mech.p47b} \\
+On all 219 units, the base averaged with the TIMIT recognizer above the base & \val{mech.au.timit.all} & \val{mech.p47c} \\
+\multicolumn{3}{@{}l}{\emph{The synthetic set under degradation (limited run with contradictions against the free run)}} \\
+Clean audio: limited $-$ free about $+$0.21 & \val{mech.sd.clean} & \val{mech.p56a} \\
+The advantage shrinks to $+$0.10 or less under at least two of telephone band, room, babble & \val{mech.sd.phone.v}, \val{mech.sd.room.v}, \val{mech.sd.babble.v} & \val{mech.p56b} \\
+The base below both runs in every condition & \val{mech.sd.base.range} against at least \val{mech.sd.runs.min} & \val{mech.p56c} \\
+\bottomrule
+\end{tabular}
+\caption{Predictions and outcomes; \val{mech.pred.failed} of \val{mech.pred.n} failed and \val{mech.pred.notread} was not read, by a rule fixed beforehand. Outcomes are computed from the result files by the script that writes every number of the paper. Not listed: one prediction on the distance between the two native groups, left untested.}
+\label{tab:predictions}
+\end{table}
+

@@ -1,0 +1,179 @@
+{
+ "units": {
+  "reliable": 181,
+  "all": 219,
+  "excluded": 38
+ },
+ "new learners": {
+  "reliable": {
+   "errors": 25062,
+   "base": [
+    0.7846,
+    0.7608,
+    0.8053
+   ],
+   "dictionary - base": [
+    -0.0325,
+    -0.0445,
+    -0.0188
+   ],
+   "contradictions - dictionary": [
+    0.0294,
+    0.0164,
+    0.0432
+   ],
+   "contradictions - base": [
+    -0.0031,
+    -0.0156,
+    0.0076
+   ],
+   "base + timit - base": [
+    0.0258,
+    0.0136,
+    0.034
+   ]
+  },
+  "all": {
+   "errors": 48050,
+   "base": [
+    0.7862,
+    0.756,
+    0.8107
+   ],
+   "dictionary - base": [
+    -0.0204,
+    -0.0343,
+    -0.009
+   ],
+   "contradictions - dictionary": [
+    0.0201,
+    0.0105,
+    0.0319
+   ],
+   "contradictions - base": [
+    -0.0003,
+    -0.0118,
+    0.0094
+   ],
+   "base + timit - base": [
+    0.0235,
+    0.0028,
+    0.0397
+   ]
+  },
+  "excluded": {
+   "errors": 22988,
+   "base": [
+    0.7247,
+    0.6455,
+    0.825
+   ],
+   "dictionary - base": [
+    -0.0154,
+    -0.0359,
+    0.0048
+   ],
+   "contradictions - dictionary": [
+    0.0052,
+    -0.0008,
+    0.0125
+   ],
+   "contradictions - base": [
+    -0.0102,
+    -0.0329,
+    0.0109
+   ],
+   "base + timit - base": [
+    0.0296,
+    -0.0074,
+    0.0677
+   ]
+  }
+ },
+ "French learners": {
+  "reliable": {
+   "errors": 847,
+   "base": [
+    0.7842,
+    0.7226,
+    0.8304
+   ],
+   "dictionary - base": [
+    -0.0234,
+    -0.0586,
+    0.0083
+   ],
+   "contradictions - dictionary": [
+    0.0241,
+    0.0055,
+    0.0454
+   ],
+   "contradictions - base": [
+    0.0007,
+    -0.0285,
+    0.0288
+   ],
+   "base + timit - base": [
+    0.0269,
+    -0.0009,
+    0.0549
+   ]
+  },
+  "all": {
+   "errors": 1865,
+   "base": [
+    0.7994,
+    0.7459,
+    0.839
+   ],
+   "dictionary - base": [
+    -0.0164,
+    -0.0457,
+    0.0074
+   ],
+   "contradictions - dictionary": [
+    0.0158,
+    0.0033,
+    0.0326
+   ],
+   "contradictions - base": [
+    -0.0006,
+    -0.025,
+    0.021
+   ],
+   "base + timit - base": [
+    0.0252,
+    -0.0044,
+    0.0496
+   ]
+  },
+  "excluded": {
+   "errors": 1018,
+   "base": [
+    0.7418,
+    0.6299,
+    0.8488
+   ],
+   "dictionary - base": [
+    -0.0255,
+    -0.0924,
+    0.0429
+   ],
+   "contradictions - dictionary": [
+    0.0081,
+    -0.0152,
+    0.0287
+   ],
+   "contradictions - base": [
+    -0.0174,
+    -0.0861,
+    0.0487
+   ],
+   "base + timit - base": [
+    0.0372,
+    -0.0308,
+    0.096
+   ]
+  }
+ }
+}

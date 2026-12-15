@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lrrlll@{}}
+\toprule
+ & Native & Dict.\ phone & \multicolumn{3}{c}{Phone-stratified AUC: the base's, then change from the base} \\
+\cmidrule(l){4-6}
+ & PER (\%) & at errors (\%) & L2-ARCTIC & Archive learners & French learners \\
+\midrule
+Base, not adapted & \val{base.per} & \val{so.new.expected.base} & \val{so.l2.base} & \val{so.new.base} & \val{so.fr.base} \\
+\midrule
+Fine-tuned, dictionary labels & \val{neutral.per} & \val{so.new.expected.neutral} & $-$0.039 [$-$0.050, $-$0.029] & $-$0.035 [$-$0.047, $-$0.021] & $-$0.026 [$-$0.060, $+$0.010] \\
+Fine-tuned, with contradictions & \val{synth.per} & \val{so.new.expected.synth} & $-$0.019 [$-$0.030, $-$0.007] & $-$0.005 [$-$0.017, $+$0.006] & $-$0.002 [$-$0.033, $+$0.030] \\
+\midrule
+Contradictions $-$ dictionary labels & & & \textbf{$+$0.020 [$+$0.013, $+$0.028]} & \textbf{$+$0.029 [$+$0.017, $+$0.043]} & \textbf{$+$0.024 [$+$0.004, $+$0.047]} \\
+\bottomrule
+\end{tabular}

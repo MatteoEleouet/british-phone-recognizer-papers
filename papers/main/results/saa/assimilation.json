@@ -1,0 +1,576 @@
+{
+ "protocol": "METHODOLOGY.md §4.80, one reading",
+ "arms": {
+  "base": [
+   "base"
+  ],
+  "dictionary labels": [
+   "k-neutral-cl11-s0",
+   "k-neutral-cl11-s1",
+   "k-neutral-cl11-s2"
+  ],
+  "contradictions": [
+   "k-synth-cl11-s0",
+   "k-synth-cl11-s1",
+   "k-synth-cl11-s2"
+  ],
+  "TIMIT, dictionary labels": [
+   "k-timitdict-s0",
+   "k-timitdict-s1"
+  ],
+  "TIMIT, hand labels": [
+   "k-timithand-s0",
+   "k-timithand-s1"
+  ]
+ },
+ "inventory (broad segments of the British lexicon's units)": [
+  "a",
+  "b",
+  "d",
+  "e",
+  "f",
+  "h",
+  "i",
+  "j",
+  "k",
+  "l",
+  "m",
+  "n",
+  "p",
+  "s",
+  "t",
+  "u",
+  "v",
+  "w",
+  "z",
+  "ð",
+  "ŋ",
+  "ɐ",
+  "ɑ",
+  "ɒ",
+  "ɔ",
+  "ə",
+  "ɛ",
+  "ɜ",
+  "ɡ",
+  "ɪ",
+  "ɹ",
+  "ʃ",
+  "ʊ",
+  "ʌ",
+  "ʒ",
+  "θ"
+ ],
+ "972 learners": {
+  "learners": 972,
+  "errors": {
+   "English": 21031,
+   "non-English": 2538
+  },
+  "share where it writes the dictionary phone": {
+   "base": {
+    "English": [
+     0.483524,
+     0.470279,
+     0.497647
+    ],
+    "non-English": [
+     0.412136,
+     0.387313,
+     0.436739
+    ]
+   },
+   "dictionary labels": {
+    "English": [
+     0.637963,
+     0.625488,
+     0.650302
+    ],
+    "non-English": [
+     0.620042,
+     0.596239,
+     0.64401
+    ]
+   },
+   "contradictions": {
+    "English": [
+     0.563089,
+     0.55044,
+     0.576104
+    ],
+    "non-English": [
+     0.589441,
+     0.566758,
+     0.613482
+    ]
+   },
+   "TIMIT, dictionary labels": {
+    "English": [
+     0.651919,
+     0.639112,
+     0.665813
+    ],
+    "non-English": [
+     0.744287,
+     0.723761,
+     0.764303
+    ]
+   },
+   "TIMIT, hand labels": {
+    "English": [
+     0.487709,
+     0.475179,
+     0.501505
+    ],
+    "non-English": [
+     0.655437,
+     0.63331,
+     0.677187
+    ]
+   }
+  },
+  "delta (recognizer - base)": {
+   "dictionary labels": {
+    "English": [
+     0.154439,
+     0.146941,
+     0.16175
+    ],
+    "non-English": [
+     0.207906,
+     0.186692,
+     0.230107
+    ],
+    "non-English - English": [
+     0.053468,
+     0.031326,
+     0.077791
+    ]
+   },
+   "contradictions": {
+    "English": [
+     0.079565,
+     0.073198,
+     0.08608
+    ],
+    "non-English": [
+     0.177305,
+     0.156661,
+     0.200783
+    ],
+    "non-English - English": [
+     0.09774,
+     0.075448,
+     0.122099
+    ]
+   },
+   "TIMIT, dictionary labels": {
+    "English": [
+     0.168394,
+     0.16129,
+     0.1751
+    ],
+    "non-English": [
+     0.332151,
+     0.308929,
+     0.355363
+    ],
+    "non-English - English": [
+     0.163757,
+     0.13962,
+     0.188563
+    ]
+   },
+   "TIMIT, hand labels": {
+    "English": [
+     0.004184,
+     -0.003165,
+     0.011172
+    ],
+    "non-English": [
+     0.243302,
+     0.218151,
+     0.268783
+    ],
+    "non-English - English": [
+     0.239118,
+     0.213306,
+     0.266322
+    ]
+   }
+  }
+ },
+ "L2-ARCTIC (24)": {
+  "learners": 24,
+  "errors": {
+   "English": 5062,
+   "non-English": 10
+  },
+  "share where it writes the dictionary phone": {
+   "base": {
+    "English": [
+     0.615172,
+     0.537897,
+     0.704657
+    ],
+    "non-English": [
+     0.1,
+     0.0,
+     0.375
+    ]
+   },
+   "dictionary labels": {
+    "English": [
+     0.689253,
+     0.618272,
+     0.768555
+    ],
+    "non-English": [
+     0.2,
+     0.0,
+     0.571429
+    ]
+   },
+   "TIMIT, dictionary labels": {
+    "English": [
+     0.703773,
+     0.636855,
+     0.777268
+    ],
+    "non-English": [
+     0.2,
+     0.0,
+     0.571429
+    ]
+   },
+   "TIMIT, hand labels": {
+    "English": [
+     0.571711,
+     0.49571,
+     0.655737
+    ],
+    "non-English": [
+     0.3,
+     0.0,
+     0.714286
+    ]
+   }
+  },
+  "delta (recognizer - base)": {
+   "dictionary labels": {
+    "English": [
+     0.074081,
+     0.05502,
+     0.090237
+    ],
+    "non-English": [
+     0.1,
+     -0.0,
+     0.375
+    ],
+    "non-English - English": [
+     0.025919,
+     -0.088498,
+     0.312972
+    ]
+   },
+   "TIMIT, dictionary labels": {
+    "English": [
+     0.088601,
+     0.065929,
+     0.108319
+    ],
+    "non-English": [
+     0.1,
+     0.0,
+     0.375
+    ],
+    "non-English - English": [
+     0.011399,
+     -0.105582,
+     0.302447
+    ]
+   },
+   "TIMIT, hand labels": {
+    "English": [
+     -0.043461,
+     -0.062627,
+     -0.02661
+    ],
+    "non-English": [
+     0.2,
+     0.0,
+     0.571429
+    ],
+    "non-English - English": [
+     0.243461,
+     0.038312,
+     0.606947
+    ]
+   }
+  }
+ },
+ "heard phones, non-English (counts)": {
+  "972 learners": {
+   "o": 1117,
+   "ɾ": 318,
+   "x": 183,
+   "β": 138,
+   "ʔ": 126,
+   "ʈ": 112,
+   "ʁ": 68,
+   "ʉ": 67,
+   "ɭ": 66,
+   "ɸ": 45,
+   "ʋ": 34,
+   "ɖ": 32,
+   "ɣ": 29,
+   "ɓ": 26,
+   "ʀ": 25,
+   "ɽ": 25,
+   "c": 15,
+   "ɤ": 15,
+   "ɯ": 9,
+   "ɨ": 8,
+   "ɳ": 7,
+   "ʂ": 6,
+   "ɗ": 6,
+   "ɲ": 5,
+   "ɻ": 5,
+   "œ": 5,
+   "ø": 4,
+   "ʏ": 4,
+   "y": 4,
+   "ɬ": 4,
+   "ǀ": 3,
+   "ʍ": 3,
+   "ɘ": 3,
+   "ɞ": 3,
+   "ɱ": 2,
+   "ʝ": 2,
+   "ɵ": 2,
+   "ʎ": 1,
+   "ʑ": 1,
+   "ʕ": 1,
+   "ʐ": 1,
+   "ɕ": 1,
+   "χ": 1,
+   "ɰ": 1,
+   "ʟ": 1,
+   "ɮ": 1,
+   "ǂ": 1,
+   "ɦ": 1,
+   "ɺ": 1
+  },
+  "L2-ARCTIC (24)": {
+   "oʊ": 10
+  }
+ },
+ "L2-ARCTIC substitutions left out (the same broad segments as the British unit)": 0,
+ "not done": {
+  "L2-ARCTIC, contradictions": "no outputs of k-synth-cl11-s1, k-synth-cl11-s2 on L2-ARCTIC; the arm pools three seeds and is not read with fewer"
+ },
+ "post hoc: non-English without o, oʊ, ɾ, ʔ": {
+  "note": "post hoc, decided after the class composition of the 972 learners' non-English errors was seen; not a prediction",
+  "972 learners": {
+   "learners": 972,
+   "errors": {
+    "English": 21031,
+    "non-English without o, oʊ, ɾ, ʔ": 977
+   },
+   "share where it writes the dictionary phone": {
+    "base": {
+     "English": [
+      0.483524,
+      0.470279,
+      0.497647
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      0.623337,
+      0.583724,
+      0.662743
+     ]
+    },
+    "dictionary labels": {
+     "English": [
+      0.637963,
+      0.625488,
+      0.650302
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      0.704879,
+      0.66812,
+      0.741499
+     ]
+    },
+    "contradictions": {
+     "English": [
+      0.563089,
+      0.55044,
+      0.576104
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      0.665984,
+      0.631212,
+      0.702301
+     ]
+    },
+    "TIMIT, dictionary labels": {
+     "English": [
+      0.651919,
+      0.639112,
+      0.665813
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      0.724156,
+      0.687375,
+      0.760163
+     ]
+    },
+    "TIMIT, hand labels": {
+     "English": [
+      0.487709,
+      0.475179,
+      0.501505
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      0.600819,
+      0.557731,
+      0.643335
+     ]
+    }
+   },
+   "delta (recognizer - base)": {
+    "dictionary labels": {
+     "English": [
+      0.154439,
+      0.146941,
+      0.16175
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      0.081542,
+      0.052745,
+      0.111935
+     ],
+     "non-English without o, oʊ, ɾ, ʔ - English": [
+      -0.072897,
+      -0.102431,
+      -0.041083
+     ]
+    },
+    "contradictions": {
+     "English": [
+      0.079565,
+      0.073198,
+      0.08608
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      0.042648,
+      0.014644,
+      0.072926
+     ],
+     "non-English without o, oʊ, ɾ, ʔ - English": [
+      -0.036918,
+      -0.065259,
+      -0.005677
+     ]
+    },
+    "TIMIT, dictionary labels": {
+     "English": [
+      0.168394,
+      0.16129,
+      0.1751
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      0.100819,
+      0.073081,
+      0.127671
+     ],
+     "non-English without o, oʊ, ɾ, ʔ - English": [
+      -0.067575,
+      -0.095311,
+      -0.038754
+     ]
+    },
+    "TIMIT, hand labels": {
+     "English": [
+      0.004184,
+      -0.003165,
+      0.011172
+     ],
+     "non-English without o, oʊ, ɾ, ʔ": [
+      -0.022518,
+      -0.055556,
+      0.009426
+     ],
+     "non-English without o, oʊ, ɾ, ʔ - English": [
+      -0.026702,
+      -0.060081,
+      0.005622
+     ]
+    }
+   }
+  },
+  "top 10 heard phones": {
+   "x": 183,
+   "β": 138,
+   "ʈ": 112,
+   "ʁ": 68,
+   "ʉ": 67,
+   "ɭ": 66,
+   "ɸ": 45,
+   "ʋ": 34,
+   "ɖ": 32,
+   "ɣ": 29
+  }
+ },
+ "predictions": {
+  "1": {
+   "as written": "On the 972 learners, Δ(dictionary labels) is larger for non-English heard phones than for English ones: the difference of the two Δ above zero with its interval above zero.",
+   "difference [point, low, high]": [
+    0.053468,
+    0.031326,
+    0.077791
+   ],
+   "verdict": "holds"
+  },
+  "2": {
+   "as written": "The same ordering holds on L2-ARCTIC at the point estimate.",
+   "non-English errors": 10,
+   "difference [point, low, high]": [
+    0.025919,
+    -0.088498,
+    0.312972
+   ],
+   "verdict": "counts only (under 100 non-English errors)"
+  },
+  "3": {
+   "as written": "Δ(TIMIT, hand labels) is smaller than Δ(TIMIT, dictionary labels) in both classes on the 972 learners (point estimates).",
+   "hand": {
+    "English": [
+     0.004184,
+     -0.003165,
+     0.011172
+    ],
+    "non-English": [
+     0.243302,
+     0.218151,
+     0.268783
+    ]
+   },
+   "dictionary": {
+    "English": [
+     0.168394,
+     0.16129,
+     0.1751
+    ],
+    "non-English": [
+     0.332151,
+     0.308929,
+     0.355363
+    ]
+   },
+   "verdict": "holds"
+  }
+ }
+}

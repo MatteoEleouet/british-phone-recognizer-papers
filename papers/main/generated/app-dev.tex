@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+Recognizer (one run each) & AUC & Change from base & Native PER (\%) \\
+\midrule
+Base & 0.898 &  &  \\
+Neutral splices & 0.888 & $-$0.011 [$-$0.033, $+$0.011] & 6.3 \\
+French-typical & 0.885 & $-$0.013 [$-$0.035, $+$0.007] & 6.5 \\
+Any-sound 7\,\%, half of the audio & 0.889 & $-$0.010 [$-$0.027, $+$0.008] & 6.6 \\
+Any-sound 25\,\%, half of the audio & 0.890 & $-$0.008 [$-$0.026, $+$0.011] & 7.0 \\
+Any-sound 25\,\%, nine tenths of the audio & 0.889 & $-$0.010 [$-$0.028, $+$0.009] & 7.0 \\
+Self-supervised encoder, any-sound 25\,\% & 0.878 & $-$0.020 [$-$0.044, $+$0.001] & 6.1 \\
+ASR encoder, any-sound 25\,\%, seed 0 & 0.905 & $+$0.006 [$-$0.014, $+$0.027] & 5.0 \\
+\quad seed 1 & 0.909 & $+$0.010 [$-$0.010, $+$0.032] & 4.9 \\
+\quad seed 2 & 0.909 & $+$0.010 [$-$0.007, $+$0.030] & 4.9 \\
+\bottomrule
+\end{tabular}

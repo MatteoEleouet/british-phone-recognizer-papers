@@ -1,0 +1,533 @@
+\begin{thebibliography}{73}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Ardila et~al.(2020)Ardila, Branson, Davis, Kohler, Meyer, Henretty,
+  Morais, Saunders, Tyers, and Weber]{ardila2020}
+Rosana Ardila, Megan Branson, Kelly Davis, Michael Kohler, Josh Meyer, Michael
+  Henretty, Reuben Morais, Lindsay Saunders, Francis Tyers, and Gregor Weber.
+\newblock {Common Voice: A Massively-Multilingual Speech Corpus}.
+\newblock In \emph{Proceedings of the Twelfth Language Resources and Evaluation
+  Conference}, pages 4218--4222, 2020.
+
+\bibitem[Babu et~al.(2022)Babu, Wang, Tjandra, Lakhotia, Xu, Goyal, Singh, von
+  Platen, Saraf, Pino, Baevski, Conneau, and Auli]{babu2022}
+Arun Babu, Changhan Wang, Andros Tjandra, Kushal Lakhotia, Qiantong Xu, Naman
+  Goyal, Kritika Singh, Patrick von Platen, Yatharth Saraf, Juan Pino, Alexei
+  Baevski, Alexis Conneau, and Michael Auli.
+\newblock {XLS-R: Self-supervised Cross-lingual Speech Representation Learning
+  at Scale}.
+\newblock In \emph{Interspeech 2022}, pages 2278--2282, 2022.
+
+\bibitem[Baevski et~al.(2020)Baevski, Zhou, Mohamed, and Auli]{baevski2020}
+Alexei Baevski, Yuhao Zhou, Abdelrahman Mohamed, and Michael Auli.
+\newblock {wav2vec 2.0: A Framework for Self-Supervised Learning of Speech
+  Representations}.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~33, pages 12449--12460, 2020.
+
+\bibitem[Best and Tyler(2007)]{best2007}
+Catherine~T. Best and Michael~D. Tyler.
+\newblock {Nonnative and second-language speech perception: Commonalities and
+  complementarities}.
+\newblock In \emph{Language Experience in Second Language Speech Learning},
+  pages 13--34. John Benjamins Publishing Company, 2007.
+
+\bibitem[Bharadwaj et~al.(2026{\natexlab{a}})Bharadwaj, Li, Choi, Yeo, Chen,
+  Watanabe, and Mortensen]{xeus2026}
+Shikhar Bharadwaj, Chin-Jou Li, Kwanghee Choi, Eunjung Yeo, William Chen,
+  Shinji Watanabe, and David~R. Mortensen.
+\newblock {An Empirical Recipe for Universal Phone Recognition}.
+\newblock In \emph{Interspeech 2026}, pages 3382--3387, 2026{\natexlab{a}}.
+
+\bibitem[Bharadwaj et~al.(2026{\natexlab{b}})Bharadwaj, Li, Kim, Choi, Yeo,
+  Shim, Zhou, Boldt, Jacome, Chang, Agrawal, Xu, Yang, Zhu, Watanabe, and
+  Mortensen]{bharadwaj2026prism}
+Shikhar Bharadwaj, Chin-Jou Li, Yoonjae Kim, Kwanghee Choi, Eunjung Yeo, Ryan
+  Soh-Eun Shim, Hanyu Zhou, Brendon Boldt, Karen~Rosero Jacome, Kalvin Chang,
+  Darsh Agrawal, Keer Xu, Chao-Han~Huck Yang, Jian Zhu, Shinji Watanabe, and
+  David~R. Mortensen.
+\newblock {PRiSM: Benchmarking Phone Realization in Speech Models}.
+\newblock arXiv:2601.14046, 2026{\natexlab{b}}.
+
+\bibitem[Cao et~al.(2026)Cao, Fan, Svendsen, and Salvi]{cao2026}
+Xinwei Cao, Zijian Fan, Torbjørn Svendsen, and Giampiero Salvi.
+\newblock {Segmentation-Free Goodness of Pronunciation}.
+\newblock \emph{IEEE Transactions on Audio, Speech and Language Processing},
+  34:\penalty0 796--807, 2026.
+
+\bibitem[Chebotar and Waters(2016)]{chebotar2016}
+Yevgen Chebotar and Austin Waters.
+\newblock {Distilling Knowledge from Ensembles of Neural Networks for Speech
+  Recognition}.
+\newblock In \emph{Interspeech 2016}, pages 3439--3443, 2016.
+
+\bibitem[Choi et~al.(2025)Choi, Yeo, Chang, Watanabe, and Mortensen]{choi2025}
+Kwanghee Choi, Eunjung Yeo, Kalvin Chang, Shinji Watanabe, and David~R
+  Mortensen.
+\newblock {Leveraging Allophony in Self-Supervised Speech Models for Atypical
+  Pronunciation Assessment}.
+\newblock In \emph{Proceedings of the 2025 Conference of the Nations of the
+  {A}mericas Chapter of the {A}ssociation for {C}omputational {L}inguistics:
+  Human Language Technologies (Volume 1: Long Papers)}, pages 2613--2628, 2025.
+
+\bibitem[Conneau et~al.(2021)Conneau, Baevski, Collobert, Mohamed, and
+  Auli]{conneau2021}
+Alexis Conneau, Alexei Baevski, Ronan Collobert, Abdelrahman Mohamed, and
+  Michael Auli.
+\newblock {Unsupervised Cross-Lingual Representation Learning for Speech
+  Recognition}.
+\newblock In \emph{Interspeech 2021}, pages 2426--2430, 2021.
+
+\bibitem[Das et~al.(2023)Das, Sunkara, Bodapati, Cai, Kulshreshtha, Farris, and
+  Kirchhoff]{das2023}
+Nilaksh Das, Monica Sunkara, Sravan Bodapati, Jinglun Cai, Devang Kulshreshtha,
+  Jeff Farris, and Katrin Kirchhoff.
+\newblock {Mask the Bias: Improving Domain-Adaptive Generalization of CTC-Based
+  ASR with Internal Language Model Estimation}.
+\newblock In \emph{IEEE ICASSP 2023}, pages 1--5, 2023.
+
+\bibitem[Demirsahin et~al.(2020)Demirsahin, Kjartansson, Gutkin, and
+  Rivera]{demirsahin2020}
+Isin Demirsahin, Oddur Kjartansson, Alexander Gutkin, and Clara Rivera.
+\newblock {Open-source Multi-speaker Corpora of the {E}nglish Accents in the
+  {B}ritish Isles}.
+\newblock In \emph{Proceedings of the Twelfth Language Resources and Evaluation
+  Conference}, pages 6532--6541, 2020.
+
+\bibitem[Elazar et~al.(2021)Elazar, Ravfogel, Jacovi, and Goldberg]{elazar2021}
+Yanai Elazar, Shauli Ravfogel, Alon Jacovi, and Yoav Goldberg.
+\newblock {Amnesic Probing: Behavioral Explanation with Amnesic
+  Counterfactuals}.
+\newblock \emph{Transactions of the Association for Computational Linguistics},
+  9:\penalty0 160--175, 2021.
+
+\bibitem[Fiscus(1997)]{fiscus1997}
+Jonathan~G. Fiscus.
+\newblock {A post-processing system to yield reduced word error rates:
+  Recognizer Output Voting Error Reduction (ROVER)}.
+\newblock In \emph{1997 IEEE Workshop on Automatic Speech Recognition and
+  Understanding Proceedings}, pages 347--354, 1997.
+
+\bibitem[Franco et~al.(2000)Franco, Neumeyer, Digalakis, and Ronen]{franco2000}
+Horacio Franco, Leonardo Neumeyer, Vassilios Digalakis, and Orith Ronen.
+\newblock {Combination of machine scores for automatic grading of pronunciation
+  quality}.
+\newblock \emph{Speech Communication}, 30\penalty0 (2-3):\penalty0 121--130,
+  2000.
+
+\bibitem[Ganong(1980)]{ganong1980}
+William~F. Ganong.
+\newblock {Phonetic categorization in auditory word perception.}
+\newblock \emph{Journal of Experimental Psychology: Human Perception and
+  Performance}, 6\penalty0 (1):\penalty0 110--125, 1980.
+
+\bibitem[Garofolo et~al.(1993)Garofolo, Lamel, Fisher, Fiscus, Pallett, and
+  Dahlgren]{timit1993}
+John~S Garofolo, Lori~F Lamel, William~M Fisher, Jonathan~G Fiscus, David~S
+  Pallett, and Nancy~L Dahlgren.
+\newblock \emph{{DARPA TIMIT: acoustic-phonetic continuous speech corpus
+  CD-ROM, NIST speech disc 1-1.1}}.
+\newblock 1993.
+\newblock Linguistic Data Consortium, LDC93S1.
+
+\bibitem[Geiger et~al.(2021)Geiger, Lu, Icard, and Potts]{geiger2021}
+Atticus Geiger, Hanson Lu, Thomas Icard, and Christopher Potts.
+\newblock {Causal Abstractions of Neural Networks}.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~34, pages 9574--9586, 2021.
+
+\bibitem[Geirhos et~al.(2020)Geirhos, Jacobsen, Michaelis, Zemel, Brendel,
+  Bethge, and Wichmann]{geirhos2020}
+Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel,
+  Wieland Brendel, Matthias Bethge, and Felix~A. Wichmann.
+\newblock {Shortcut learning in deep neural networks}.
+\newblock \emph{Nature Machine Intelligence}, 2\penalty0 (11):\penalty0
+  665--673, 2020.
+
+\bibitem[Geng et~al.(2026)Geng, Yang, Chen, Sun, Saito, and
+  Minematsu]{geng2026}
+Haopeng Geng, Longfei Yang, Xi~Chen, Haitong Sun, Daisuke Saito, and Nobuaki
+  Minematsu.
+\newblock {Beyond Acoustic Sparsity and Linguistic Bias: A Prompt-Free Paradigm
+  for Mispronunciation Detection and Diagnosis}.
+\newblock In \emph{Interspeech 2026}, pages 2282--2291, 2026.
+
+\bibitem[Gontijo-Lopes et~al.(2022)Gontijo-Lopes, Dauphin, and
+  Cubuk]{gontijolopes2022}
+Raphael Gontijo-Lopes, Yann Dauphin, and Ekin~Dogus Cubuk.
+\newblock {No One Representation to Rule Them All: Overlapping Features of
+  Training Methods}.
+\newblock In \emph{International Conference on Learning Representations}, 2022.
+
+\bibitem[Grafé and {Van hamme}(2025)]{grafe2025}
+Henry Grafé and Hugo {Van hamme}.
+\newblock {Graph Connectionist Temporal Classification for Phoneme
+  Recognition}.
+\newblock In \emph{2025 IEEE Automatic Speech Recognition and Understanding
+  Workshop (ASRU)}, pages 1--6, 2025.
+
+\bibitem[Graves et~al.(2006)Graves, Fernández, Gomez, and
+  Schmidhuber]{graves2006}
+Alex Graves, Santiago Fernández, Faustino Gomez, and Jürgen Schmidhuber.
+\newblock {Connectionist temporal classification: labelling unsegmented
+  sequence data with recurrent neural networks}.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, pages
+  369--376, 2006.
+
+\bibitem[Hewitt and Liang(2019)]{hewitt2019}
+John Hewitt and Percy Liang.
+\newblock {Designing and Interpreting Probes with Control Tasks}.
+\newblock In \emph{Proceedings of the 2019 Conference on Empirical Methods in
+  Natural Language Processing and the 9th International Joint Conference on
+  Natural Language Processing ({EMNLP}-{IJCNLP})}, pages 2733--2743, 2019.
+
+\bibitem[Hinton et~al.(2015)Hinton, Vinyals, and Dean]{hinton2015}
+Geoffrey Hinton, Oriol Vinyals, and Jeff Dean.
+\newblock {Distilling the Knowledge in a Neural Network}.
+\newblock arXiv:1503.02531, 2015.
+
+\bibitem[Hu et~al.(2015)Hu, Qian, Soong, and Wang]{hu2015}
+Wenping Hu, Yao Qian, Frank~K. Soong, and Yong Wang.
+\newblock {Improved mispronunciation detection with deep neural network trained
+  acoustic models and transfer learning based logistic regression classifiers}.
+\newblock \emph{Speech Communication}, 67:\penalty0 154--166, 2015.
+
+\bibitem[Huckvale(2025)]{gbphone2025}
+Mark Huckvale.
+\newblock {GBPhone}.
+\newblock Hugging Face, 2025.
+
+\bibitem[Jain and Wallace(2019)]{jain2019}
+Sarthak Jain and Byron~C. Wallace.
+\newblock {{A}ttention is not {E}xplanation}.
+\newblock In \emph{Proceedings of the 2019 Conference of the {N}orth {A}merican
+  Chapter of the {A}ssociation for {C}omputational {L}inguistics: Human
+  Language Technologies, Volume 1 (Long and Short Papers)}, pages 3543--3556,
+  2019.
+
+\bibitem[Kirkpatrick et~al.(2017)Kirkpatrick, Pascanu, Rabinowitz, Veness,
+  Desjardins, Rusu, Milan, Quan, Ramalho, Grabska-Barwinska, Hassabis, Clopath,
+  Kumaran, and Hadsell]{kirkpatrick2017}
+James Kirkpatrick, Razvan Pascanu, Neil Rabinowitz, Joel Veness, Guillaume
+  Desjardins, Andrei~A. Rusu, Kieran Milan, John Quan, Tiago Ramalho, Agnieszka
+  Grabska-Barwinska, Demis Hassabis, Claudia Clopath, Dharshan Kumaran, and
+  Raia Hadsell.
+\newblock {Overcoming catastrophic forgetting in neural networks}.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 114\penalty0
+  (13):\penalty0 3521--3526, 2017.
+
+\bibitem[Kobayashi et~al.(2020)Kobayashi, Kuribayashi, Yokoi, and
+  Inui]{kobayashi2020}
+Goro Kobayashi, Tatsuki Kuribayashi, Sho Yokoi, and Kentaro Inui.
+\newblock {Attention is Not Only a Weight: Analyzing Transformers with Vector
+  Norms}.
+\newblock In \emph{Proceedings of the 2020 Conference on Empirical Methods in
+  Natural Language Processing ({EMNLP})}, pages 7057--7075, 2020.
+
+\bibitem[Kuhl(1991)]{kuhl1991}
+Patricia~K. Kuhl.
+\newblock {Human adults and human infants show a ``perceptual magnet effect''
+  for the prototypes of speech categories, monkeys do not}.
+\newblock \emph{Perception \& Psychophysics}, 50\penalty0 (2):\penalty0
+  93--107, 1991.
+
+\bibitem[Kuhl et~al.(2008)Kuhl, Conboy, Coffey-Corina, Padden, Rivera-Gaxiola,
+  and Nelson]{kuhl2008}
+Patricia~K Kuhl, Barbara~T Conboy, Sharon Coffey-Corina, Denise Padden, Maritza
+  Rivera-Gaxiola, and Tobey Nelson.
+\newblock {Phonetic learning as a pathway to language: new data and native
+  language magnet theory expanded (NLM-e)}.
+\newblock \emph{Philosophical Transactions of the Royal Society B: Biological
+  Sciences}, 363\penalty0 (1493):\penalty0 979--1000, 2008.
+
+\bibitem[Kumar et~al.(2022)Kumar, Raghunathan, Jones, Ma, and Liang]{kumar2022}
+Ananya Kumar, Aditi Raghunathan, Robbie Jones, Tengyu Ma, and Percy Liang.
+\newblock {Fine-Tuning can Distort Pretrained Features and Underperform
+  Out-of-Distribution}.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2022.
+
+\bibitem[Kurata and Audhkhasi(2019)]{kurata2019}
+Gakuto Kurata and Kartik Audhkhasi.
+\newblock {Guiding CTC Posterior Spike Timings for Improved Posterior Fusion
+  and Knowledge Distillation}.
+\newblock In \emph{Interspeech 2019}, pages 1616--1620, 2019.
+
+\bibitem[Li et~al.(2026)Li, Chang, Bharadwaj, Yeo, Choi, Zhu, Mortensen, and
+  Watanabe]{powsm2025}
+Chin-Jou Li, Kalvin Chang, Shikhar Bharadwaj, Eunjung Yeo, Kwanghee Choi, Jian
+  Zhu, David~R. Mortensen, and Shinji Watanabe.
+\newblock {{POWSM}: A Phonetic Open Whisper-Style Speech Foundation Model}.
+\newblock In \emph{Proceedings of the 64th Annual Meeting of the {A}ssociation
+  for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages
+  17882--17899, 2026.
+
+\bibitem[Li et~al.(2023)Li, Holtzman, Fried, Liang, Eisner, Hashimoto,
+  Zettlemoyer, and Lewis]{li2023}
+Xiang~Lisa Li, Ari Holtzman, Daniel Fried, Percy Liang, Jason Eisner, Tatsunori
+  Hashimoto, Luke Zettlemoyer, and Mike Lewis.
+\newblock {Contrastive Decoding: Open-ended Text Generation as Optimization}.
+\newblock In \emph{Proceedings of the 61st Annual Meeting of the {A}ssociation
+  for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages
+  12286--12312, 2023.
+
+\bibitem[Li et~al.(2020)Li, Dalmia, Li, Lee, Littell, Yao, Anastasopoulos,
+  Mortensen, Neubig, Black, and Metze]{li2020}
+Xinjian Li, Siddharth Dalmia, Juncheng Li, Matthew Lee, Patrick Littell, Jiali
+  Yao, Antonios Anastasopoulos, David~R. Mortensen, Graham Neubig, Alan~W
+  Black, and Florian Metze.
+\newblock {Universal Phone Recognition with a Multilingual Allophone System}.
+\newblock In \emph{IEEE ICASSP 2020}, pages 8249--8253, 2020.
+
+\bibitem[Liu et~al.(2021)Liu, Sap, Lu, Swayamdipta, Bhagavatula, Smith, and
+  Choi]{liu2021}
+Alisa Liu, Maarten Sap, Ximing Lu, Swabha Swayamdipta, Chandra Bhagavatula,
+  Noah~A. Smith, and Yejin Choi.
+\newblock {{DE}xperts: Decoding-Time Controlled Text Generation with Experts
+  and Anti-Experts}.
+\newblock In \emph{Proceedings of the 59th Annual Meeting of the {A}ssociation
+  for {C}omputational {L}inguistics and the 11th International Joint Conference
+  on Natural Language Processing (Volume 1: Long Papers)}, pages 6691--6706,
+  2021.
+
+\bibitem[Liu et~al.(2018)Liu, Jin, and Zhang]{liu2018}
+Hu~Liu, Sheng Jin, and Changshui Zhang.
+\newblock {Connectionist Temporal Classification with Maximum Entropy
+  Regularization}.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~31, pages 837--847, 2018.
+
+\bibitem[Liu(2026)]{liu2026}
+Zehan Liu.
+\newblock {Scoring L2 Pronunciation Without Synthesis: Counterfactual Velocity
+  Contrast in Frozen Flow-Matching TTS}.
+\newblock arXiv:2611.29985, 2026.
+
+\bibitem[Metzger et~al.(2026)Metzger, Srivastava, and
+  Mukhamedvaleev]{metzger2026}
+Alexander Metzger, Aruna Srivastava, and Ruslan Mukhamedvaleev.
+\newblock {Scaling Human and G2P Supervision for Robust Phonetic
+  Transcription}.
+\newblock In \emph{Interspeech 2026}, pages 575--580, 2026.
+
+\bibitem[Mohebbi et~al.(2023)Mohebbi, Zuidema, Chrupa{\l}a, and
+  Alishahi]{mohebbi2023vz}
+Hosein Mohebbi, Willem Zuidema, Grzegorz Chrupa{\l}a, and Afra Alishahi.
+\newblock {Quantifying Context Mixing in Transformers}.
+\newblock In \emph{Proceedings of the 17th Conference of the {E}uropean Chapter
+  of the {A}ssociation for {C}omputational {L}inguistics}, pages 3378--3400,
+  2023.
+
+\bibitem[Panayotov et~al.(2015)Panayotov, Chen, Povey, and
+  Khudanpur]{panayotov2015}
+Vassil Panayotov, Guoguo Chen, Daniel Povey, and Sanjeev Khudanpur.
+\newblock {Librispeech: An ASR corpus based on public domain audio books}.
+\newblock In \emph{IEEE ICASSP 2015}, pages 5206--5210, 2015.
+
+\bibitem[Parikh et~al.(2025)Parikh, Tejedor-Garcia, Cucchiarini, and
+  Strik]{parikh2025}
+Aditya~Kamlesh Parikh, Cristian Tejedor-Garcia, Catia Cucchiarini, and Helmer
+  Strik.
+\newblock {Evaluating Logit-Based GOP Scores for Mispronunciation Detection}.
+\newblock In \emph{Interspeech 2025}, pages 2405--2409, 2025.
+
+\bibitem[Pasad et~al.(2021)Pasad, Chou, and Livescu]{pasad2021}
+Ankita Pasad, Ju-Chieh Chou, and Karen Livescu.
+\newblock {Layer-Wise Analysis of a Self-Supervised Speech Representation
+  Model}.
+\newblock In \emph{2021 IEEE Automatic Speech Recognition and Understanding
+  Workshop (ASRU)}, pages 914--921, 2021.
+
+\bibitem[Pasad et~al.(2023)Pasad, Shi, and Livescu]{pasad2023}
+Ankita Pasad, Bowen Shi, and Karen Livescu.
+\newblock {Comparative Layer-Wise Analysis of Self-Supervised Speech Models}.
+\newblock In \emph{IEEE ICASSP 2023}, pages 1--5, 2023.
+
+\bibitem[Phan et~al.(2025)Phan, Kuronen, Kautonen, Ullakonoja, von Zansen,
+  Getman, Voskoboinik, Grósz, and Kurimo]{phan2025}
+Nhan Phan, Mikko Kuronen, Maria Kautonen, Riikka Ullakonoja, Anna von Zansen,
+  Yaroslav Getman, Ekaterina Voskoboinik, Tamás Grósz, and Mikko Kurimo.
+\newblock {Mispronunciation Detection Without L2 Pronunciation Dataset in
+  Low-Resource Setting: A Case Study in Finland Swedish}.
+\newblock In \emph{Interspeech 2025}, pages 2435--2439, 2025.
+
+\bibitem[Phy(2022)]{phy2022}
+Vitou Phy.
+\newblock {wav2vec2-xls-r-300m-timit-phoneme}.
+\newblock Hugging Face, 2022.
+
+\bibitem[Pratap et~al.(2020)Pratap, Xu, Sriram, Synnaeve, and
+  Collobert]{mls2020}
+Vineel Pratap, Qiantong Xu, Anuroop Sriram, Gabriel Synnaeve, and Ronan
+  Collobert.
+\newblock {MLS: A Large-Scale Multilingual Dataset for Speech Research}.
+\newblock In \emph{Interspeech 2020}, pages 2757--2761, 2020.
+
+\bibitem[Shahin and Ahmed(2024)]{shahin2024}
+Mostafa Shahin and Beena Ahmed.
+\newblock {Phonological-Level Mispronunciation Detection and Diagnosis}.
+\newblock In \emph{Interspeech 2024}, pages 307--311, 2024.
+
+\bibitem[Shahin et~al.(2025)Shahin, Epps, and Ahmed]{shahin2025}
+Mostafa Shahin, Julien Epps, and Beena Ahmed.
+\newblock {Phonological level wav2vec2-based Mispronunciation Detection and
+  Diagnosis method}.
+\newblock \emph{Speech Communication}, 173:\penalty0 103249, 2025.
+
+\bibitem[Shi et~al.(2026)Shi, Rackauckas, Yip, Halpern, Campos, Brace, Yang,
+  Feng, Shi, Narayanan, Satterfield, and Xu]{shi2026}
+Zhonghao Shi, Zackary Rackauckas, Jasmine Yip, Savannah Halpern, Simon Campos,
+  Lauren Brace, Emma Yang, Tiantian Feng, Xuan Shi, Shrikanth Narayanan, Teresa
+  Satterfield, and Ying Xu.
+\newblock {PEDBench: Can Speech Models Detect Phonetic Errors?}
+\newblock arXiv:2610.20830, 2026.
+
+\bibitem[Shim et~al.(2022)Shim, Choi, and Sung]{shim2022}
+Kyuhong Shim, Jungwook Choi, and Wonyong Sung.
+\newblock {Understanding the Role of Self Attention for Efficient Speech
+  Recognition}.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2022.
+\newblock URL \url{https://openreview.net/forum?id=AvcfxqRy4Y}.
+
+\bibitem[Tortel(2008)]{tortel2008}
+Anne Tortel.
+\newblock {ANGLISH: Une base de données comparatives de l'anglais lu,
+  répété et parlé en L1 \& L2}.
+\newblock \emph{TIPA. Travaux interdisciplinaires sur la parole et le langage},
+  27:\penalty0 111--122, 2008.
+
+\bibitem[Tu et~al.(2026)Tu, Khanh, Dat, Huan, Van~Luong, Cuong, and
+  Thu~Trang]{tu2026}
+Huu~Tuong Tu, Ha~Viet Khanh, Tran~Tien Dat, Vu~Huan, Thien Van~Luong,
+  Nguyen~Tien Cuong, and Nguyen~Thi Thu~Trang.
+\newblock {Mispronunciation Detection and Diagnosis Without Model Training: A
+  Retrieval-Based Approach}.
+\newblock In \emph{IEEE ICASSP 2026}, pages 16312--16316, 2026.
+
+\bibitem[Tweddle et~al.(2026)Tweddle, Donati, and Wall]{tweddle2026}
+Daniel Tweddle, Eugenio Donati, and Julie Wall.
+\newblock {The MRP Corpus: A Speech Dataset of Modern Received Pronunciation}.
+\newblock \emph{Electronics}, 15\penalty0 (17):\penalty0 3873, 2026.
+
+\bibitem[Vidal et~al.(2023)Vidal, Riera, and Ferrer]{vidal2023}
+Jazmín Vidal, Pablo Riera, and Luciana Ferrer.
+\newblock {Mispronunciation detection using self-supervised speech
+  representations}.
+\newblock In \emph{9th Workshop on Speech and Language Technology in Education
+  (SLaTE)}, pages 71--75, 2023.
+
+\bibitem[Vig et~al.(2020)Vig, Gehrmann, Belinkov, Qian, Nevo, Singer, and
+  Shieber]{vig2020}
+Jesse Vig, Sebastian Gehrmann, Yonatan Belinkov, Sharon Qian, Daniel Nevo,
+  Yaron Singer, and Stuart Shieber.
+\newblock {Investigating Gender Bias in Language Models Using Causal Mediation
+  Analysis}.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~33, pages 12388--12401, 2020.
+
+\bibitem[Walther et~al.(2016)Walther, Nili, Ejaz, Alink, Kriegeskorte, and
+  Diedrichsen]{walther2016}
+Alexander Walther, Hamed Nili, Naveed Ejaz, Arjen Alink, Nikolaus Kriegeskorte,
+  and Jörn Diedrichsen.
+\newblock {Reliability of dissimilarity measures for multi-voxel pattern
+  analysis}.
+\newblock \emph{NeuroImage}, 137:\penalty0 188--200, 2016.
+
+\bibitem[Warren(1970)]{warren1970}
+Richard~M. Warren.
+\newblock {Perceptual Restoration of Missing Speech Sounds}.
+\newblock \emph{Science}, 167\penalty0 (3917):\penalty0 392--393, 1970.
+
+\bibitem[Weinberger and Kunath(2011)]{weinberger2011}
+Steven~H. Weinberger and Stephen~A. Kunath.
+\newblock {The Speech Accent Archive: towards a typology of English accents}.
+\newblock In \emph{Corpus-based Studies in Language Use, Language Learning, and
+  Language Documentation}, pages 265--281. Brill, 2011.
+
+\bibitem[Witt and Young(2000)]{witt2000}
+S.M Witt and S.J Young.
+\newblock {Phone-level pronunciation scoring and assessment for interactive
+  language learning}.
+\newblock \emph{Speech Communication}, 30\penalty0 (2-3):\penalty0 95--108,
+  2000.
+
+\bibitem[Wortsman et~al.(2022)Wortsman, Ilharco, Kim, Li, Kornblith, Roelofs,
+  Lopes, Hajishirzi, Farhadi, Namkoong, and Schmidt]{wortsman2022}
+Mitchell Wortsman, Gabriel Ilharco, Jong~Wook Kim, Mike Li, Simon Kornblith,
+  Rebecca Roelofs, Raphael~Gontijo Lopes, Hannaneh Hajishirzi, Ali Farhadi,
+  Hongseok Namkoong, and Ludwig Schmidt.
+\newblock {Robust fine-tuning of zero-shot models}.
+\newblock In \emph{2022 IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}, pages 7949--7961, 2022.
+
+\bibitem[Xu et~al.(2022)Xu, Baevski, and Auli]{xu2022}
+Qiantong Xu, Alexei Baevski, and Michael Auli.
+\newblock {Simple and Effective Zero-shot Cross-lingual Phoneme Recognition}.
+\newblock In \emph{Interspeech 2022}, pages 2113--2117, 2022.
+
+\bibitem[Yamagishi et~al.(2019)Yamagishi, Veaux, and MacDonald]{vctk2019}
+Junichi Yamagishi, Christophe Veaux, and Kirsten MacDonald.
+\newblock {CSTR VCTK Corpus: English Multi-speaker Corpus for CSTR Voice
+  Cloning Toolkit (version 0.92)}.
+\newblock University of Edinburgh. The Centre for Speech Technology Research
+  (CSTR), 2019.
+
+\bibitem[Yang et~al.(2022)Yang, Hirschi, Looney, Kang, and Hansen]{yang2022}
+Mu~Yang, Kevin Hirschi, Stephen~Daniel Looney, Okim Kang, and John~H.L. Hansen.
+\newblock {Improving Mispronunciation Detection with Wav2vec2-based Momentum
+  Pseudo-Labeling for Accentedness and Intelligibility Assessment}.
+\newblock In \emph{Interspeech 2022}, pages 4481--4485, 2022.
+
+\bibitem[Yang et~al.(2020)Yang, Liu, and yi~Lee]{yang2020sa}
+Shu-wen Yang, Andy~T. Liu, and Hung yi~Lee.
+\newblock {Understanding Self-Attention of Self-Supervised Audio Transformers}.
+\newblock arXiv:2006.03265, 2020.
+
+\bibitem[Yang et~al.(2025)Yang, Phan, Schlüter, and Ney]{yang2025}
+Zijian Yang, Minh-Nghia Phan, Ralf Schlüter, and Hermann Ney.
+\newblock {Label-Context-Dependent Internal Language Model Estimation for CTC}.
+\newblock In \emph{Interspeech 2025}, pages 5193--5197, 2025.
+
+\bibitem[Zhang et~al.(2021{\natexlab{a}})Zhang, Zhang, Wang, Yan, Song, Huang,
+  Li, Povey, and Wang]{speechocean2021}
+Junbo Zhang, Zhiwen Zhang, Yongqing Wang, Zhiyong Yan, Qiong Song, Yukai Huang,
+  Ke~Li, Daniel Povey, and Yujun Wang.
+\newblock {speechocean762: An Open-Source Non-Native English Speech Corpus for
+  Pronunciation Assessment}.
+\newblock In \emph{Interspeech 2021}, pages 3710--3714, 2021{\natexlab{a}}.
+
+\bibitem[Zhang et~al.(2021{\natexlab{b}})Zhang, Loweimi, Bell, and
+  Renals]{zhang2021}
+Shucong Zhang, Erfan Loweimi, Peter Bell, and Steve Renals.
+\newblock {On The Usefulness of Self-Attention for Automatic Speech Recognition
+  with Transformers}.
+\newblock In \emph{2021 IEEE Spoken Language Technology Workshop (SLT)}, pages
+  89--96, 2021{\natexlab{b}}.
+
+\bibitem[Zhao et~al.(2018)Zhao, Sonsaat, Silpachai, Lucic,
+  Chukharev-Hudilainen, Levis, and Gutierrez-Osuna]{l2arctic2018}
+Guanlong Zhao, Sinem Sonsaat, Alif Silpachai, Ivana Lucic, Evgeny
+  Chukharev-Hudilainen, John Levis, and Ricardo Gutierrez-Osuna.
+\newblock {L2-ARCTIC: A Non-native English Speech Corpus}.
+\newblock In \emph{Interspeech 2018}, pages 2783--2787, 2018.
+
+\bibitem[Zhao and Bell(2025)]{zhao2025}
+Zeyu Zhao and Peter Bell.
+\newblock {Regarding the Existence of the Internal Language Model in CTC-Based
+  E2E ASR}.
+\newblock In \emph{IEEE ICASSP 2025}, pages 1--5, 2025.
+
+\bibitem[Zhu et~al.(2025)Zhu, Samir, Chodroff, and Mortensen]{zipa2025}
+Jian Zhu, Farhan Samir, Eleanor Chodroff, and David~R. Mortensen.
+\newblock {{ZIPA}: A family of efficient models for multilingual phone
+  recognition}.
+\newblock In \emph{Proceedings of the 63rd Annual Meeting of the {A}ssociation
+  for {C}omputational {L}inguistics (Volume 1: Long Papers)}, pages
+  19568--19585, 2025.
+
+\end{thebibliography}

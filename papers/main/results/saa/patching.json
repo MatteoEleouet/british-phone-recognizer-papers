@@ -1,0 +1,1654 @@
+{
+ "run": "k-neutral-cl11-s0",
+ "AUC": {
+  "fine-tuned": {
+   "L2-ARCTIC": [
+    0.7479,
+    0.6972,
+    0.7894
+   ],
+   "new learners": [
+    0.7503,
+    0.7244,
+    0.7746
+   ]
+  },
+  "residual after layer 1": {
+   "L2-ARCTIC": [
+    0.7479,
+    0.6963,
+    0.7891
+   ],
+   "new learners": [
+    0.7495,
+    0.7236,
+    0.7742
+   ]
+  },
+  "residual after layer 2": {
+   "L2-ARCTIC": [
+    0.7481,
+    0.6967,
+    0.7893
+   ],
+   "new learners": [
+    0.7498,
+    0.7238,
+    0.7745
+   ]
+  },
+  "residual after layer 3": {
+   "L2-ARCTIC": [
+    0.7486,
+    0.6961,
+    0.7901
+   ],
+   "new learners": [
+    0.7502,
+    0.7241,
+    0.7752
+   ]
+  },
+  "residual after layer 4": {
+   "L2-ARCTIC": [
+    0.7495,
+    0.6962,
+    0.7918
+   ],
+   "new learners": [
+    0.7508,
+    0.7253,
+    0.7749
+   ]
+  },
+  "residual after layer 5": {
+   "L2-ARCTIC": [
+    0.7516,
+    0.6976,
+    0.7955
+   ],
+   "new learners": [
+    0.7533,
+    0.7285,
+    0.7771
+   ]
+  },
+  "residual after layer 6": {
+   "L2-ARCTIC": [
+    0.7542,
+    0.7018,
+    0.7979
+   ],
+   "new learners": [
+    0.756,
+    0.7308,
+    0.7796
+   ]
+  },
+  "residual after layer 7": {
+   "L2-ARCTIC": [
+    0.7561,
+    0.7035,
+    0.7999
+   ],
+   "new learners": [
+    0.7584,
+    0.7326,
+    0.7818
+   ]
+  },
+  "residual after layer 8": {
+   "L2-ARCTIC": [
+    0.7579,
+    0.7049,
+    0.8022
+   ],
+   "new learners": [
+    0.7596,
+    0.7335,
+    0.7827
+   ]
+  },
+  "residual after layer 9": {
+   "L2-ARCTIC": [
+    0.7603,
+    0.7077,
+    0.8043
+   ],
+   "new learners": [
+    0.7619,
+    0.7357,
+    0.7848
+   ]
+  },
+  "residual after layer 10": {
+   "L2-ARCTIC": [
+    0.7623,
+    0.7107,
+    0.8059
+   ],
+   "new learners": [
+    0.7631,
+    0.737,
+    0.7861
+   ]
+  },
+  "residual after layer 11": {
+   "L2-ARCTIC": [
+    0.7643,
+    0.7123,
+    0.8081
+   ],
+   "new learners": [
+    0.7652,
+    0.7394,
+    0.788
+   ]
+  },
+  "residual after layer 12": {
+   "L2-ARCTIC": [
+    0.7674,
+    0.7143,
+    0.811
+   ],
+   "new learners": [
+    0.7678,
+    0.7425,
+    0.7902
+   ]
+  },
+  "residual after layer 13": {
+   "L2-ARCTIC": [
+    0.7703,
+    0.7178,
+    0.8137
+   ],
+   "new learners": [
+    0.7709,
+    0.7458,
+    0.7926
+   ]
+  },
+  "residual after layer 14": {
+   "L2-ARCTIC": [
+    0.7728,
+    0.7208,
+    0.8159
+   ],
+   "new learners": [
+    0.773,
+    0.748,
+    0.7942
+   ]
+  },
+  "residual after layer 15": {
+   "L2-ARCTIC": [
+    0.7729,
+    0.72,
+    0.8166
+   ],
+   "new learners": [
+    0.7738,
+    0.7494,
+    0.7945
+   ]
+  },
+  "residual after layer 16": {
+   "L2-ARCTIC": [
+    0.7758,
+    0.7224,
+    0.8195
+   ],
+   "new learners": [
+    0.7756,
+    0.7518,
+    0.7953
+   ]
+  },
+  "residual after layer 17": {
+   "L2-ARCTIC": [
+    0.7785,
+    0.7249,
+    0.822
+   ],
+   "new learners": [
+    0.7764,
+    0.7528,
+    0.7968
+   ]
+  },
+  "residual after layer 18": {
+   "L2-ARCTIC": [
+    0.7794,
+    0.7257,
+    0.8228
+   ],
+   "new learners": [
+    0.7767,
+    0.7534,
+    0.796
+   ]
+  },
+  "residual after layer 19": {
+   "L2-ARCTIC": [
+    0.7798,
+    0.7258,
+    0.8234
+   ],
+   "new learners": [
+    0.7771,
+    0.7533,
+    0.7966
+   ]
+  },
+  "residual after layer 20": {
+   "L2-ARCTIC": [
+    0.7788,
+    0.7242,
+    0.8224
+   ],
+   "new learners": [
+    0.7771,
+    0.753,
+    0.7965
+   ]
+  },
+  "residual after layer 21": {
+   "L2-ARCTIC": [
+    0.7779,
+    0.7244,
+    0.8211
+   ],
+   "new learners": [
+    0.7771,
+    0.7526,
+    0.7965
+   ]
+  },
+  "residual after layer 22": {
+   "L2-ARCTIC": [
+    0.779,
+    0.7266,
+    0.8214
+   ],
+   "new learners": [
+    0.7778,
+    0.7533,
+    0.7976
+   ]
+  },
+  "residual after layer 23": {
+   "L2-ARCTIC": [
+    0.778,
+    0.7261,
+    0.8196
+   ],
+   "new learners": [
+    0.7784,
+    0.7538,
+    0.7976
+   ]
+  },
+  "residual after layer 24": {
+   "L2-ARCTIC": [
+    0.7769,
+    0.7264,
+    0.818
+   ],
+   "new learners": [
+    0.7793,
+    0.755,
+    0.798
+   ]
+  },
+  "attention 9-16": {
+   "L2-ARCTIC": [
+    0.774,
+    0.7214,
+    0.8175
+   ],
+   "new learners": [
+    0.7728,
+    0.7485,
+    0.7942
+   ]
+  },
+  "attention 9": {
+   "L2-ARCTIC": [
+    0.7497,
+    0.6983,
+    0.7918
+   ],
+   "new learners": [
+    0.754,
+    0.7283,
+    0.7783
+   ]
+  },
+  "attention 10": {
+   "L2-ARCTIC": [
+    0.749,
+    0.6979,
+    0.791
+   ],
+   "new learners": [
+    0.7515,
+    0.7254,
+    0.7762
+   ]
+  },
+  "attention 11": {
+   "L2-ARCTIC": [
+    0.7495,
+    0.6986,
+    0.7912
+   ],
+   "new learners": [
+    0.7519,
+    0.7259,
+    0.7765
+   ]
+  },
+  "attention 12": {
+   "L2-ARCTIC": [
+    0.7515,
+    0.7022,
+    0.7928
+   ],
+   "new learners": [
+    0.7515,
+    0.7251,
+    0.7763
+   ]
+  },
+  "attention 13": {
+   "L2-ARCTIC": [
+    0.7552,
+    0.7052,
+    0.7967
+   ],
+   "new learners": [
+    0.7558,
+    0.7309,
+    0.7795
+   ]
+  },
+  "attention 14": {
+   "L2-ARCTIC": [
+    0.7563,
+    0.7046,
+    0.7988
+   ],
+   "new learners": [
+    0.7558,
+    0.7305,
+    0.7809
+   ]
+  },
+  "attention 15": {
+   "L2-ARCTIC": [
+    0.7579,
+    0.7085,
+    0.8011
+   ],
+   "new learners": [
+    0.7559,
+    0.731,
+    0.7796
+   ]
+  },
+  "attention 16": {
+   "L2-ARCTIC": [
+    0.7611,
+    0.7082,
+    0.8041
+   ],
+   "new learners": [
+    0.7624,
+    0.7379,
+    0.7854
+   ]
+  },
+  "base": {
+   "L2-ARCTIC": [
+    0.7867,
+    0.7355,
+    0.827
+   ],
+   "new learners": [
+    0.7846,
+    0.7617,
+    0.805
+   ]
+  }
+ },
+ "patches": {
+  "residual after layer 1": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     -0.0,
+     -0.0025,
+     0.0024
+    ],
+    "patched - base": [
+     -0.0388,
+     -0.0502,
+     -0.0274
+    ],
+    "R": [
+     -0.001,
+     -0.0693,
+     0.0613
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     -0.0008,
+     -0.0029,
+     0.0011
+    ],
+    "patched - base": [
+     -0.0351,
+     -0.0481,
+     -0.0222
+    ],
+    "R": [
+     -0.0235,
+     -0.1022,
+     0.0329
+    ]
+   }
+  },
+  "residual after layer 2": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0002,
+     -0.0026,
+     0.0034
+    ],
+    "patched - base": [
+     -0.0385,
+     -0.0495,
+     -0.0274
+    ],
+    "R": [
+     0.0055,
+     -0.0781,
+     0.0828
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     -0.0005,
+     -0.003,
+     0.0018
+    ],
+    "patched - base": [
+     -0.0348,
+     -0.0482,
+     -0.0219
+    ],
+    "R": [
+     -0.0153,
+     -0.0989,
+     0.0539
+    ]
+   }
+  },
+  "residual after layer 3": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0006,
+     -0.0032,
+     0.0044
+    ],
+    "patched - base": [
+     -0.0381,
+     -0.0484,
+     -0.0274
+    ],
+    "R": [
+     0.0159,
+     -0.0876,
+     0.1044
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     -0.0001,
+     -0.003,
+     0.0026
+    ],
+    "patched - base": [
+     -0.0344,
+     -0.0472,
+     -0.0216
+    ],
+    "R": [
+     -0.0037,
+     -0.0952,
+     0.0769
+    ]
+   }
+  },
+  "residual after layer 4": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0016,
+     -0.003,
+     0.0056
+    ],
+    "patched - base": [
+     -0.0372,
+     -0.048,
+     -0.0264
+    ],
+    "R": [
+     0.0406,
+     -0.0848,
+     0.1405
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0005,
+     -0.0026,
+     0.0033
+    ],
+    "patched - base": [
+     -0.0338,
+     -0.0467,
+     -0.0213
+    ],
+    "R": [
+     0.0143,
+     -0.0854,
+     0.094
+    ]
+   }
+  },
+  "residual after layer 5": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0036,
+     -0.0016,
+     0.0086
+    ],
+    "patched - base": [
+     -0.0351,
+     -0.0459,
+     -0.0246
+    ],
+    "R": [
+     0.0939,
+     -0.0445,
+     0.2188
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.003,
+     -0.0009,
+     0.0063
+    ],
+    "patched - base": [
+     -0.0313,
+     -0.0438,
+     -0.0195
+    ],
+    "R": [
+     0.0875,
+     -0.0253,
+     0.1813
+    ]
+   }
+  },
+  "residual after layer 6": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0063,
+     -0.0003,
+     0.0125
+    ],
+    "patched - base": [
+     -0.0325,
+     -0.0426,
+     -0.0221
+    ],
+    "R": [
+     0.1619,
+     -0.0083,
+     0.309
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0057,
+     0.0009,
+     0.0097
+    ],
+    "patched - base": [
+     -0.0286,
+     -0.0407,
+     -0.0177
+    ],
+    "R": [
+     0.1662,
+     0.0318,
+     0.2842
+    ]
+   }
+  },
+  "residual after layer 7": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0081,
+     0.0003,
+     0.0151
+    ],
+    "patched - base": [
+     -0.0306,
+     -0.0408,
+     -0.0204
+    ],
+    "R": [
+     0.2102,
+     0.0092,
+     0.368
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0081,
+     0.0025,
+     0.0127
+    ],
+    "patched - base": [
+     -0.0262,
+     -0.038,
+     -0.015
+    ],
+    "R": [
+     0.2364,
+     0.0899,
+     0.3835
+    ]
+   }
+  },
+  "residual after layer 8": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0099,
+     0.0015,
+     0.0176
+    ],
+    "patched - base": [
+     -0.0288,
+     -0.039,
+     -0.019
+    ],
+    "R": [
+     0.2562,
+     0.0418,
+     0.4229
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0093,
+     0.0035,
+     0.0144
+    ],
+    "patched - base": [
+     -0.025,
+     -0.0367,
+     -0.0141
+    ],
+    "R": [
+     0.2708,
+     0.1108,
+     0.4388
+    ]
+   }
+  },
+  "residual after layer 9": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0124,
+     0.0039,
+     0.02
+    ],
+    "patched - base": [
+     -0.0264,
+     -0.0363,
+     -0.0173
+    ],
+    "R": [
+     0.3193,
+     0.1206,
+     0.4829
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0116,
+     0.0054,
+     0.0168
+    ],
+    "patched - base": [
+     -0.0227,
+     -0.0341,
+     -0.012
+    ],
+    "R": [
+     0.3369,
+     0.1743,
+     0.5241
+    ]
+   }
+  },
+  "residual after layer 10": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0143,
+     0.0061,
+     0.0221
+    ],
+    "patched - base": [
+     -0.0244,
+     -0.0343,
+     -0.0151
+    ],
+    "R": [
+     0.3703,
+     0.1769,
+     0.5307
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0128,
+     0.0063,
+     0.0182
+    ],
+    "patched - base": [
+     -0.0215,
+     -0.0325,
+     -0.0108
+    ],
+    "R": [
+     0.3739,
+     0.2097,
+     0.565
+    ]
+   }
+  },
+  "residual after layer 11": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0164,
+     0.0081,
+     0.0241
+    ],
+    "patched - base": [
+     -0.0224,
+     -0.0319,
+     -0.0131
+    ],
+    "R": [
+     0.4229,
+     0.2408,
+     0.5918
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0149,
+     0.0078,
+     0.0205
+    ],
+    "patched - base": [
+     -0.0194,
+     -0.0302,
+     -0.0091
+    ],
+    "R": [
+     0.4339,
+     0.268,
+     0.6314
+    ]
+   }
+  },
+  "residual after layer 12": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0194,
+     0.0108,
+     0.0274
+    ],
+    "patched - base": [
+     -0.0193,
+     -0.0289,
+     -0.0107
+    ],
+    "R": [
+     0.5015,
+     0.3234,
+     0.6721
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0175,
+     0.0098,
+     0.0237
+    ],
+    "patched - base": [
+     -0.0168,
+     -0.0274,
+     -0.0068
+    ],
+    "R": [
+     0.5104,
+     0.3427,
+     0.723
+    ]
+   }
+  },
+  "residual after layer 13": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0224,
+     0.0133,
+     0.0303
+    ],
+    "patched - base": [
+     -0.0164,
+     -0.0264,
+     -0.0077
+    ],
+    "R": [
+     0.5768,
+     0.3838,
+     0.7585
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0205,
+     0.0123,
+     0.0274
+    ],
+    "patched - base": [
+     -0.0137,
+     -0.0241,
+     -0.0043
+    ],
+    "R": [
+     0.5992,
+     0.4248,
+     0.8321
+    ]
+   }
+  },
+  "residual after layer 14": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0249,
+     0.0155,
+     0.0329
+    ],
+    "patched - base": [
+     -0.0138,
+     -0.0234,
+     -0.0052
+    ],
+    "R": [
+     0.6429,
+     0.4548,
+     0.8397
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0227,
+     0.014,
+     0.0301
+    ],
+    "patched - base": [
+     -0.0116,
+     -0.021,
+     -0.0027
+    ],
+    "R": [
+     0.6622,
+     0.4939,
+     0.8899
+    ]
+   }
+  },
+  "residual after layer 15": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.025,
+     0.0153,
+     0.0331
+    ],
+    "patched - base": [
+     -0.0138,
+     -0.0236,
+     -0.0052
+    ],
+    "R": [
+     0.6445,
+     0.4442,
+     0.8373
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0235,
+     0.0146,
+     0.031
+    ],
+    "patched - base": [
+     -0.0108,
+     -0.019,
+     -0.003
+    ],
+    "R": [
+     0.6843,
+     0.5283,
+     0.8786
+    ]
+   }
+  },
+  "residual after layer 16": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0278,
+     0.0184,
+     0.036
+    ],
+    "patched - base": [
+     -0.0109,
+     -0.0197,
+     -0.0028
+    ],
+    "R": [
+     0.7182,
+     0.5374,
+     0.9101
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0253,
+     0.0158,
+     0.0337
+    ],
+    "patched - base": [
+     -0.009,
+     -0.016,
+     -0.0025
+    ],
+    "R": [
+     0.7371,
+     0.587,
+     0.8954
+    ]
+   }
+  },
+  "residual after layer 17": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0305,
+     0.0209,
+     0.0391
+    ],
+    "patched - base": [
+     -0.0082,
+     -0.0163,
+     -0.001
+    ],
+    "R": [
+     0.7879,
+     0.608,
+     0.9675
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0261,
+     0.0158,
+     0.0353
+    ],
+    "patched - base": [
+     -0.0082,
+     -0.0146,
+     -0.0031
+    ],
+    "R": [
+     0.7612,
+     0.6137,
+     0.8812
+    ]
+   }
+  },
+  "residual after layer 18": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0315,
+     0.0224,
+     0.04
+    ],
+    "patched - base": [
+     -0.0073,
+     -0.0156,
+     -0.0003
+    ],
+    "R": [
+     0.8118,
+     0.6356,
+     0.9904
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0263,
+     0.0155,
+     0.0363
+    ],
+    "patched - base": [
+     -0.008,
+     -0.0139,
+     -0.0033
+    ],
+    "R": [
+     0.7681,
+     0.6143,
+     0.8778
+    ]
+   }
+  },
+  "residual after layer 19": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0319,
+     0.0223,
+     0.0409
+    ],
+    "patched - base": [
+     -0.0068,
+     -0.0148,
+     -0.0003
+    ],
+    "R": [
+     0.8233,
+     0.6502,
+     0.9911
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0267,
+     0.0154,
+     0.0373
+    ],
+    "patched - base": [
+     -0.0076,
+     -0.0137,
+     -0.003
+    ],
+    "R": [
+     0.7796,
+     0.6067,
+     0.8888
+    ]
+   }
+  },
+  "residual after layer 20": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0309,
+     0.0205,
+     0.04
+    ],
+    "patched - base": [
+     -0.0079,
+     -0.0163,
+     -0.001
+    ],
+    "R": [
+     0.7973,
+     0.6176,
+     0.9625
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0268,
+     0.0154,
+     0.0373
+    ],
+    "patched - base": [
+     -0.0075,
+     -0.0134,
+     -0.0032
+    ],
+    "R": [
+     0.781,
+     0.6061,
+     0.8853
+    ]
+   }
+  },
+  "residual after layer 21": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.03,
+     0.0199,
+     0.039
+    ],
+    "patched - base": [
+     -0.0087,
+     -0.0171,
+     -0.002
+    ],
+    "R": [
+     0.7743,
+     0.6083,
+     0.9407
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0268,
+     0.0153,
+     0.0371
+    ],
+    "patched - base": [
+     -0.0075,
+     -0.0135,
+     -0.0032
+    ],
+    "R": [
+     0.7807,
+     0.6133,
+     0.8788
+    ]
+   }
+  },
+  "residual after layer 22": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.031,
+     0.0214,
+     0.0404
+    ],
+    "patched - base": [
+     -0.0077,
+     -0.0151,
+     -0.0012
+    ],
+    "R": [
+     0.8012,
+     0.6594,
+     0.9593
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0275,
+     0.0162,
+     0.0376
+    ],
+    "patched - base": [
+     -0.0068,
+     -0.0126,
+     -0.0027
+    ],
+    "R": [
+     0.8008,
+     0.6462,
+     0.8995
+    ]
+   }
+  },
+  "residual after layer 23": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0301,
+     0.0206,
+     0.0397
+    ],
+    "patched - base": [
+     -0.0087,
+     -0.0155,
+     -0.0028
+    ],
+    "R": [
+     0.7762,
+     0.6376,
+     0.912
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.028,
+     0.0164,
+     0.0384
+    ],
+    "patched - base": [
+     -0.0063,
+     -0.0124,
+     -0.002
+    ],
+    "R": [
+     0.8176,
+     0.6532,
+     0.9216
+    ]
+   }
+  },
+  "residual after layer 24": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.029,
+     0.0193,
+     0.0391
+    ],
+    "patched - base": [
+     -0.0098,
+     -0.0162,
+     -0.0042
+    ],
+    "R": [
+     0.7477,
+     0.6098,
+     0.8764
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0289,
+     0.0171,
+     0.0395
+    ],
+    "patched - base": [
+     -0.0054,
+     -0.0114,
+     -0.001
+    ],
+    "R": [
+     0.8437,
+     0.6744,
+     0.9684
+    ]
+   }
+  },
+  "attention 9-16": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0261,
+     0.0181,
+     0.0332
+    ],
+    "patched - base": [
+     -0.0127,
+     -0.0221,
+     -0.0039
+    ],
+    "R": [
+     0.6726,
+     0.507,
+     0.8765
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0225,
+     0.0143,
+     0.0296
+    ],
+    "patched - base": [
+     -0.0118,
+     -0.0204,
+     -0.0036
+    ],
+    "R": [
+     0.6568,
+     0.5138,
+     0.8559
+    ]
+   }
+  },
+  "attention 9": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0017,
+     -0.0019,
+     0.0051
+    ],
+    "patched - base": [
+     -0.037,
+     -0.0488,
+     -0.0258
+    ],
+    "R": [
+     0.0451,
+     -0.049,
+     0.1336
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0037,
+     0.0006,
+     0.0062
+    ],
+    "patched - base": [
+     -0.0306,
+     -0.0439,
+     -0.0181
+    ],
+    "R": [
+     0.1082,
+     0.0175,
+     0.2073
+    ]
+   }
+  },
+  "attention 10": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0011,
+     -0.0017,
+     0.0038
+    ],
+    "patched - base": [
+     -0.0376,
+     -0.0488,
+     -0.0271
+    ],
+    "R": [
+     0.0287,
+     -0.0461,
+     0.0972
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0012,
+     -0.0008,
+     0.003
+    ],
+    "patched - base": [
+     -0.0331,
+     -0.0467,
+     -0.0204
+    ],
+    "R": [
+     0.0337,
+     -0.023,
+     0.1
+    ]
+   }
+  },
+  "attention 11": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0016,
+     -0.0011,
+     0.0043
+    ],
+    "patched - base": [
+     -0.0371,
+     -0.0488,
+     -0.0258
+    ],
+    "R": [
+     0.0415,
+     -0.028,
+     0.108
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0015,
+     -0.0006,
+     0.0032
+    ],
+    "patched - base": [
+     -0.0328,
+     -0.0459,
+     -0.02
+    ],
+    "R": [
+     0.0448,
+     -0.0163,
+     0.1059
+    ]
+   }
+  },
+  "attention 12": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0036,
+     0.0008,
+     0.0061
+    ],
+    "patched - base": [
+     -0.0352,
+     -0.0457,
+     -0.0238
+    ],
+    "R": [
+     0.0922,
+     0.0219,
+     0.1689
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0012,
+     -0.0006,
+     0.003
+    ],
+    "patched - base": [
+     -0.0331,
+     -0.047,
+     -0.0204
+    ],
+    "R": [
+     0.0344,
+     -0.0204,
+     0.0982
+    ]
+   }
+  },
+  "attention 13": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0072,
+     0.0044,
+     0.0101
+    ],
+    "patched - base": [
+     -0.0315,
+     -0.0427,
+     -0.0209
+    ],
+    "R": [
+     0.1862,
+     0.1169,
+     0.2785
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0055,
+     0.0028,
+     0.0077
+    ],
+    "patched - base": [
+     -0.0288,
+     -0.0409,
+     -0.0171
+    ],
+    "R": [
+     0.16,
+     0.0972,
+     0.2396
+    ]
+   }
+  },
+  "attention 14": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0083,
+     0.0044,
+     0.0121
+    ],
+    "patched - base": [
+     -0.0304,
+     -0.0418,
+     -0.0195
+    ],
+    "R": [
+     0.215,
+     0.1134,
+     0.3368
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0055,
+     0.0029,
+     0.0081
+    ],
+    "patched - base": [
+     -0.0288,
+     -0.0417,
+     -0.0158
+    ],
+    "R": [
+     0.159,
+     0.0801,
+     0.2842
+    ]
+   }
+  },
+  "attention 15": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.01,
+     0.0057,
+     0.0145
+    ],
+    "patched - base": [
+     -0.0288,
+     -0.0394,
+     -0.0185
+    ],
+    "R": [
+     0.2577,
+     0.153,
+     0.3843
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0056,
+     0.002,
+     0.0091
+    ],
+    "patched - base": [
+     -0.0287,
+     -0.0402,
+     -0.0177
+    ],
+    "R": [
+     0.1626,
+     0.0673,
+     0.2519
+    ]
+   }
+  },
+  "attention 16": {
+   "L2-ARCTIC": {
+    "patched - fine-tuned": [
+     0.0131,
+     0.0089,
+     0.0172
+    ],
+    "patched - base": [
+     -0.0256,
+     -0.0365,
+     -0.0152
+    ],
+    "R": [
+     0.339,
+     0.2302,
+     0.49
+    ]
+   },
+   "new learners": {
+    "patched - fine-tuned": [
+     0.0121,
+     0.0079,
+     0.0153
+    ],
+    "patched - base": [
+     -0.0222,
+     -0.0339,
+     -0.0114
+    ],
+    "R": [
+     0.3516,
+     0.2508,
+     0.5041
+    ]
+   }
+  }
+ },
+ "predictions": {
+  "1. R < 0.5 at the point estimate for every residual patch l <= 16 on L2-ARCTIC": false,
+  "2. R for the attention outputs of 9-16 all at once below 0.5 on L2-ARCTIC (point estimate)": false,
+  "3. R for the residual patch l = 24 above 0.5 on L2-ARCTIC (point estimate)": true
+ },
+ "checks": {
+  "unpatched row - fine-tuned forward, largest |logit| difference": [
+   0.000235,
+   0.000329,
+   0.000539,
+   0.000469,
+   0.0005,
+   0.000976
+  ],
+  "base: largest score difference from the cached one (L2-ARCTIC, 972 learners)": [
+   2.609039,
+   2.883015
+  ],
+  "base: units scored here and not in the cache, or the reverse": [
+   0,
+   0
+  ],
+  "base: AUC point estimate here - from the cached scores": {
+   "L2-ARCTIC": -6e-06,
+   "new learners": 2e-06
+  },
+  "fine-tuned: largest score difference from the cached one (L2-ARCTIC, 972 learners)": [
+   0.859877,
+   3.638328
+  ],
+  "fine-tuned: units scored here and not in the cache, or the reverse": [
+   0,
+   0
+  ],
+  "fine-tuned: AUC point estimate here - from the cached scores": {
+   "L2-ARCTIC": 1e-06,
+   "new learners": 5e-06
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "stops": 397,
+ "measured": 397,
+ "scores": {
+  "vot_ms": {
+   "auc_within_groups": 0.5423,
+   "ci_2.5_97.5": [
+    0.4885,
+    0.5965
+   ],
+   "auc_england": 0.4247,
+   "auc_french": 0.5586,
+   "by_word": {
+    "please": {
+     "auc": 0.681,
+     "aspirated": 25,
+     "not": 32
+    },
+    "call": {
+     "auc": 0.621,
+     "aspirated": 12,
+     "not": 45
+    },
+    "peas": {
+     "auc": 0.58,
+     "aspirated": 25,
+     "not": 30
+    },
+    "plastic": {
+     "auc": 0.453,
+     "aspirated": 22,
+     "not": 35
+    },
+    "toy": {
+     "auc": 0.805,
+     "aspirated": 31,
+     "not": 26
+    },
+    "kids": {
+     "auc": 0.481,
+     "aspirated": 11,
+     "not": 46
+    },
+    "train": {
+     "auc": 0.495,
+     "aspirated": 6,
+     "not": 51
+    }
+   },
+   "median": {
+    "england, aspirated": 53.94,
+    "england, not aspirated": 59.81,
+    "england, all": 56.69,
+    "french, aspirated": 55.5,
+    "french, not aspirated": 41.41,
+    "french, all": 44.69
+   },
+   "natives_longer_than_french_auc": 0.5762
+  },
+  "vot_relative": {
+   "auc_within_groups": 0.5087,
+   "ci_2.5_97.5": [
+    0.449,
+    0.5688
+   ],
+   "auc_england": 0.4226,
+   "auc_french": 0.5206,
+   "by_word": {
+    "please": {
+     "auc": 0.69,
+     "aspirated": 25,
+     "not": 32
+    },
+    "call": {
+     "auc": 0.584,
+     "aspirated": 12,
+     "not": 45
+    },
+    "peas": {
+     "auc": 0.578,
+     "aspirated": 25,
+     "not": 30
+    },
+    "plastic": {
+     "auc": 0.433,
+     "aspirated": 22,
+     "not": 35
+    },
+    "toy": {
+     "auc": 0.805,
+     "aspirated": 31,
+     "not": 26
+    },
+    "kids": {
+     "auc": 0.457,
+     "aspirated": 11,
+     "not": 46
+    },
+    "train": {
+     "auc": 0.438,
+     "aspirated": 6,
+     "not": 51
+    }
+   },
+   "median": {
+    "england, aspirated": 0.7,
+    "england, not aspirated": 0.83,
+    "england, all": 0.76,
+    "french, aspirated": 0.71,
+    "french, not aspirated": 0.6,
+    "french, all": 0.62
+   },
+   "natives_longer_than_french_auc": 0.5698
+  }
+ },
+ "recognizers": {
+  "base": {
+   "spearman": {
+    "england": 0.209,
+    "french": 0.143
+   },
+   "auc_vot_over_35ms": 0.5662,
+   "n": 397
+  },
+  "f1-head": {
+   "spearman": {
+    "england": 0.145,
+    "french": 0.066
+   },
+   "auc_vot_over_35ms": 0.5246,
+   "n": 397
+  },
+  "f1-lpft": {
+   "spearman": {
+    "england": 0.137,
+    "french": 0.027
+   },
+   "auc_vot_over_35ms": 0.5255,
+   "n": 397
+  },
+  "r5-lpft-l2a": {
+   "spearman": {
+    "england": 0.068,
+    "french": -0.019
+   },
+   "auc_vot_over_35ms": 0.4702,
+   "n": 397
+  },
+  "r11-lpft-l2a-only": {
+   "spearman": {
+    "england": 0.154,
+    "french": 0.069
+   },
+   "auc_vot_over_35ms": 0.5345,
+   "n": 397
+  },
+  "koel": {
+   "spearman": {
+    "england": -0.028,
+    "french": -0.09
+   },
+   "auc_vot_over_35ms": 0.4424,
+   "n": 283
+  },
+  "xeus": {
+   "spearman": {
+    "england": 0.272,
+    "french": 0.322
+   },
+   "auc_vot_over_35ms": 0.6877,
+   "n": 397
+  },
+  "powsm": {
+   "spearman": {
+    "england": 0.146,
+    "french": 0.065
+   },
+   "auc_vot_over_35ms": 0.5661,
+   "n": 397
+  }
+ }
+}

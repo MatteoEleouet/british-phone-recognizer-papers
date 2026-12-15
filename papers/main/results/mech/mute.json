@@ -1,0 +1,90 @@
+{
+ "AUC": {
+  "base": {
+   "L2-ARCTIC": [
+    0.7867,
+    0.7355,
+    0.827
+   ],
+   "new learners": [
+    0.7846,
+    0.7617,
+    0.8049
+   ]
+  },
+  "contradictions": {
+   "L2-ARCTIC": [
+    0.7677,
+    0.7223,
+    0.8067
+   ],
+   "new learners": [
+    0.7794,
+    0.7585,
+    0.7959
+   ]
+  },
+  "contradictions with removals": {
+   "L2-ARCTIC": [
+    0.7631,
+    0.7165,
+    0.8031
+   ],
+   "new learners": [
+    0.7696,
+    0.749,
+    0.788
+   ]
+  },
+  "contradictions, trained with the limit": {
+   "L2-ARCTIC": [
+    0.7938,
+    0.75,
+    0.8285
+   ],
+   "new learners": [
+    0.7792,
+    0.756,
+    0.799
+   ]
+  }
+ },
+ "minus": {
+  "contradictions with removals - contradictions": {
+   "L2-ARCTIC": [
+    -0.0046,
+    -0.0092,
+    0.0001
+   ],
+   "new learners": [
+    -0.0098,
+    -0.0147,
+    -0.0056
+   ]
+  },
+  "contradictions with removals - base": {
+   "L2-ARCTIC": [
+    -0.0236,
+    -0.0358,
+    -0.0091
+   ],
+   "new learners": [
+    -0.0151,
+    -0.0271,
+    -0.0036
+   ]
+  },
+  "contradictions with removals - contradictions, trained with the limit": {
+   "L2-ARCTIC": [
+    -0.0307,
+    -0.0438,
+    -0.0192
+   ],
+   "new learners": [
+    -0.0097,
+    -0.025,
+    0.0044
+   ]
+  }
+ }
+}

@@ -1,0 +1,45 @@
+\begin{longtable}{@{}lcrl@{}}
+\toprule
+Recognizer & Runs & AUC & Change from base \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{4}{@{}l}{\emph{Public recognizers}} \\
+Base & 1 & 0.787 &  \\
+Base, 4-bit & 1 & 0.789 & $+$0.002 [$-$0.001, $+$0.006] \\
+GBPhone & 1 & 0.744 & $-$0.043 [$-$0.058, $-$0.026] \\
+ZIPA-large & 1 & 0.706 & $-$0.081 [$-$0.104, $-$0.059] \\
+PhoneticXEUS & 1 & 0.690 & $-$0.097 [$-$0.120, $-$0.074] \\
+POWSM-CTC & 1 & 0.736 & $-$0.051 [$-$0.070, $-$0.032] \\
+\multicolumn{4}{@{}l}{\emph{Main experiment, 10.9 h}} \\
+Neutral splices & 3 & 0.748 & $-$0.039 [$-$0.050, $-$0.028] \\
+French-typical contradictions & 3 & 0.767 & $-$0.019 [$-$0.031, $-$0.006] \\
+Any-sound contradictions & 3 & 0.765 & $-$0.022 [$-$0.033, $-$0.009] \\
+French-typical, 4-bit copy of seed 0 & 1 & 0.772 & $-$0.015 [$-$0.027, $-$0.001] \\
+ASR encoder, any-sound 25\,\% & 3 & 0.740 & $-$0.046 [$-$0.064, $-$0.029] \\
+\multicolumn{4}{@{}l}{\emph{Earlier series, 7.3 h, 32-bit}} \\
+Output layer only & 3 & 0.778 & $-$0.008 [$-$0.014, $-$0.003] \\
+Output layer, then all (LP-FT) & 3 & 0.750 & $-$0.037 [$-$0.048, $-$0.025] \\
+All layers from the start, 8 epochs & 1 & 0.753 & $-$0.034 [$-$0.044, $-$0.023] \\
+All layers from the start, 5 epochs & 1 & 0.760 & $-$0.027 [$-$0.036, $-$0.017] \\
+LP-FT, layer-wise rate decay & 1 & 0.768 & $-$0.019 [$-$0.027, $-$0.011] \\
+\quad with 20\,\% French & 1 & 0.764 & $-$0.022 [$-$0.032, $-$0.014] \\
+\quad with 20\,\% seven languages & 1 & 0.768 & $-$0.018 [$-$0.026, $-$0.011] \\
+Output layer only, 20\,\% French & 1 & 0.778 & $-$0.008 [$-$0.015, $-$0.003] \\
+Output layer reading a learned mix of layers & 1 & 0.775 & $-$0.011 [$-$0.019, $-$0.004] \\
+0.25 LP-FT + 0.75 base weights & 1 & 0.781 & $-$0.006 [$-$0.010, $-$0.002] \\
+0.5 LP-FT + 0.5 base weights & 1 & 0.773 & $-$0.014 [$-$0.020, $-$0.008] \\
+0.75 LP-FT + 0.25 base weights & 1 & 0.762 & $-$0.025 [$-$0.033, $-$0.016] \\
+LP-FT, blocks of 1 s & 1 & 0.766 & $-$0.021 [$-$0.034, $-$0.004] \\
+LP-FT, blocks of 0.5 s & 1 & 0.770 & $-$0.017 [$-$0.033, $+$0.003] \\
+LP-FT, first version of the contradictions & 2 & 0.768 & $-$0.019 [$-$0.031, $-$0.006] \\
+Frozen w2v-BERT 2.0, output layer & 1 & 0.801 & $+$0.014 [$-$0.001, $+$0.033] \\
+\multicolumn{4}{@{}l}{\emph{Earlier series, 7.3 h, bfloat16}} \\
+Output layer only & 1 & 0.780 & $-$0.006 [$-$0.011, $-$0.002] \\
+LP-FT & 1 & 0.765 & $-$0.022 [$-$0.031, $-$0.013] \\
+All layers from the start & 1 & 0.768 & $-$0.019 [$-$0.027, $-$0.011] \\
+Layer-wise rate decay & 1 & 0.774 & $-$0.013 [$-$0.019, $-$0.007] \\
+LP-FT, layer-wise rate decay & 1 & 0.770 & $-$0.017 [$-$0.024, $-$0.009] \\
+\quad with 20\,\% French & 1 & 0.771 & $-$0.016 [$-$0.023, $-$0.009] \\
+\end{longtable}

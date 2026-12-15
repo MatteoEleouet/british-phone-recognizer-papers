@@ -1,0 +1,111 @@
+\begin{longtable}{@{}p{7.4cm}ccrrrrl@{}}
+\toprule
+Recipe & Seed & Rate & Length & First & Best & Last & End \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{8}{@{}l}{\emph{First code, bfloat16, 7.3 h}} \\
+Output layer only: time masking, LayerDrop & 0 & 1e-4 & 2 epochs & 19.7 & 16.1 & 16.1 & stable \\
+All layers & 0 & 5e-6 & 3 epochs & 19.7 & 14.4 & 14.5 & stable \\
+All layers: time masking, LayerDrop & 0 & 1e-5 & 5 epochs & 19.7 & 17.0 & 85.7 & stopped \\
+All layers: time masking, LayerDrop & 0 & 3e-5 & 5 epochs & 19.7 & 19.7 & 48.8 & collapsed \\
+Layers opened one by one & 0 & 5e-6 & 3 epochs & 19.7 & 15.0 & 15.1 & stable \\
+All layers: L2 penalty 0.1 & 0 & 5e-6 & 3 epochs & 19.7 & 15.1 & 15.1 & stable \\
+All layers: L2 penalty 1, output layer included & 0 & 5e-6 & 3 epochs & 19.7 & 17.2 & 17.2 & stable \\
+\multicolumn{8}{@{}l}{\emph{Earlier series, bfloat16, 7.3 h}} \\
+All layers: CR-CTC & 0 & 5e-6 & 5 epochs & 19.7 & 15.3 & 60.1 & stopped \\
+All layers: input of the first layer frozen & 0 & 5e-6 & 5 epochs & 19.7 & 14.6 & 43.5 & stopped \\
+All layers & 0 & 5e-6 & 5 epochs & 19.7 & 14.5 & 39.7 & stopped \\
+All layers: time masking, LayerDrop & 0 & 5e-6 & 5 epochs & 19.7 & 16.3 & 30.9 & stopped \\
+All layers & 0 & 5e-6 & 5 epochs & 19.7 & 13.6 & 31.9 & stopped \\
+Layers opened one by one & 0 & 5e-6 & 5 epochs & 19.7 & 13.9 & 14.8 & degraded \\
+Output layer only & 0 & 1e-4 & 3 epochs & 19.7 & 15.4 & 15.4 & stable \\
+Output layer only & 1 & 1e-4 & 3 epochs & 19.7 & 15.3 & 15.3 & stable \\
+Output layer only & 2 & 1e-4 & 3 epochs & 19.7 & 15.3 & 15.3 & stable \\
+All layers: L2 penalty 0.1 & 0 & 5e-6 & 5 epochs & 19.7 & 15.1 & 19.4 & degraded \\
+All layers: layer-wise decay 0.85 & 0 & 5e-6 & 5 epochs & 19.7 & 12.9 & 12.9 & stable \\
+All layers: layer-wise decay 0.85 & 0 & 5e-6 & 10 epochs & 19.7 & 11.8 & 12.3 & stable \\
+LP-FT & 0 & 5e-6 & 5 epochs & 15.4 & 11.2 & 20.3 & collapsed \\
+LP-FT: CR-CTC & 0 & 5e-6 & 5 epochs & 15.4 & 13.1 & 48.7 & stopped \\
+LP-FT: layer-wise decay 0.85 & 0 & 5e-6 & 8 epochs & 15.4 & 10.4 & 10.4 & stable \\
+LP-FT: layer-wise decay 0.85, 20\,\% French & 0 & 5e-6 & 8 epochs & 15.4 & 10.8 & 11.1 & stable \\
+LP-FT: layer-wise decay 0.85 & 1 & 5e-6 & 8 epochs & 15.3 & 10.7 & 10.8 & stable \\
+LP-FT: layer-wise decay 0.85 & 2 & 5e-6 & 8 epochs & 15.3 & 10.5 & 10.5 & stable \\
+LP-FT & 1 & 5e-6 & 5 epochs & 15.3 & 11.5 & 28.2 & stopped \\
+LP-FT & 2 & 5e-6 & 5 epochs & 15.3 & 11.0 & 18.4 & collapsed \\
+LP-FT: top 8 layers & 0 & 5e-6 & 8 epochs & 15.4 & 11.5 & 26.7 & stopped \\
+\multicolumn{8}{@{}l}{\emph{Earlier series, 32-bit, 7.3 h}} \\
+LP-FT: blocks of 1 s & 0 & 5e-6 & 8 epochs & 21.2 & 9.7 & 9.7 & stable \\
+LP-FT: blocks of 0.5 s & 0 & 5e-6 & 8 epochs & 31.4 & 12.9 & 12.9 & stable \\
+LP-FT: first version of the contradictions & 0 & 5e-6 & 8 epochs & 12.5 & 4.7 & 4.7 & stable \\
+LP-FT: first version of the contradictions & 1 & 5e-6 & 8 epochs & 12.4 & 4.7 & 4.7 & stable \\
+LP-FT: first version of the contradictions & 2 & 5e-6 & 8 epochs & 12.4 & 11.1 & 11.1 & ended early \\
+All layers & 0 & 5e-6 & 8 epochs & 19.7 & 6.2 & 6.2 & stable \\
+Output layer only & 0 & 1e-4 & 3 epochs & 19.7 & 12.5 & 12.5 & stable \\
+Output layer only: 20\,\% French & 0 & 1e-4 & 3 epochs & 19.7 & 12.5 & 12.5 & stable \\
+Output layer only & 1 & 1e-4 & 3 epochs & 19.7 & 12.4 & 12.4 & stable \\
+Output layer only & 2 & 1e-4 & 3 epochs & 19.7 & 12.4 & 12.4 & stable \\
+LP-FT & 0 & 5e-6 & 8 epochs & 12.5 & 5.6 & 5.6 & stable \\
+LP-FT: layer-wise decay 0.85 & 0 & 5e-6 & 8 epochs & 12.5 & 8.0 & 8.0 & stable \\
+LP-FT: layer-wise decay 0.85, 20\,\% French & 0 & 5e-6 & 8 epochs & 12.5 & 8.0 & 8.1 & stable \\
+LP-FT: layer-wise decay 0.85, 20\,\% seven languages & 0 & 5e-6 & 8 epochs & 12.5 & 8.1 & 8.1 & stable \\
+LP-FT & 1 & 5e-6 & 8 epochs & 12.4 & 5.6 & 5.6 & stable \\
+LP-FT & 2 & 5e-6 & 8 epochs & 12.4 & 5.6 & 5.6 & stable \\
+Output layer only: learned mix of layers (stuck on the last) & 0 & 1e-4 & 5 epochs & 19.7 & 11.5 & 11.5 & stable \\
+Output layer only: learned mix of layers (stuck on the last), 30\,\% learners, human labels & 0 & 1e-4 & 5 epochs & 19.7 & 12.4 & 12.4 & stable \\
+Output layer only: learned mix of layers & 0 & 1e-4 & 5 epochs & 57.0 & 11.3 & 11.3 & stable \\
+Output layer only: learned mix of layers, 30\,\% learners, human labels & 0 & 1e-4 & 5 epochs & 57.0 & 11.6 & 11.6 & stable \\
+All layers & 0 & 5e-6 & 5 epochs & 19.7 & 7.2 & 7.2 & stable \\
+\multicolumn{8}{@{}l}{\emph{Earlier series, 32-bit, with human labels of learners}} \\
+Output layer only: human labels only, 2.6 h & 0 & 1e-4 & 10 epochs & 19.7 & 19.7 & 28.7 & other labels \\
+LP-FT: human labels only, 2.6 h & 0 & 5e-6 & 8 epochs & 28.7 & 28.7 & 29.4 & other labels \\
+Output layer only: human labels only, 7.4 h & 0 & 1e-4 & 10 epochs & 19.7 & 19.7 & 28.3 & other labels \\
+LP-FT: human labels only, 7.4 h & 0 & 5e-6 & 8 epochs & 28.3 & 28.1 & 28.7 & other labels \\
+Output layer only: 30\,\% learners, human labels & 0 & 1e-4 & 3 epochs & 19.7 & 13.3 & 13.3 & stable \\
+Output layer only: 30\,\% learners, human labels & 1 & 1e-4 & 3 epochs & 19.7 & 13.4 & 13.4 & stable \\
+Output layer only: 30\,\% learners, human labels & 2 & 1e-4 & 3 epochs & 19.7 & 13.5 & 13.5 & stable \\
+LP-FT: 30\,\% learners, human labels & 0 & 5e-6 & 8 epochs & 13.3 & 5.7 & 5.7 & stable \\
+LP-FT: 30\,\% learners, human labels & 1 & 5e-6 & 8 epochs & 13.4 & 5.8 & 5.8 & stable \\
+LP-FT: 30\,\% learners, human labels & 2 & 5e-6 & 8 epochs & 13.5 & 5.8 & 5.8 & stable \\
+LP-FT: layer-wise decay 0.85, 30\,\% learners, human labels & 0 & 5e-6 & 8 epochs & 13.3 & 8.1 & 8.1 & stable \\
+\multicolumn{8}{@{}l}{\emph{Main experiment, 32-bit, filtered data, 10.9 h}} \\
+Output layer only & 0 & 1e-4 & 816 steps & 19.6 & 12.7 & 12.7 & stable \\
+Output layer only & 1 & 1e-4 & 816 steps & 19.6 & 12.7 & 12.7 & stable \\
+Output layer only & 2 & 1e-4 & 816 steps & 19.6 & 12.6 & 12.6 & stable \\
+LP-FT: neutral splices & 0 & 5e-6 & 2720 steps & 12.7 & 6.3 & 6.3 & stable \\
+LP-FT: neutral splices & 1 & 5e-6 & 2720 steps & 12.7 & 6.3 & 6.4 & stable \\
+LP-FT: neutral splices & 2 & 5e-6 & 2720 steps & 12.6 & 6.3 & 6.4 & stable \\
+LP-FT & 0 & 5e-6 & 2720 steps & 12.7 & 6.3 & 6.3 & stable \\
+LP-FT: French-typical & 0 & 5e-6 & 2720 steps & 12.7 & 6.5 & 6.5 & stable \\
+LP-FT: French-typical & 1 & 5e-6 & 2720 steps & 12.7 & 6.6 & 6.6 & stable \\
+LP-FT: French-typical & 2 & 5e-6 & 2720 steps & 12.6 & 6.6 & 6.6 & stable \\
+LP-FT: any-sound 7\,\% & 0 & 5e-6 & 2720 steps & 12.7 & 6.6 & 6.6 & stable \\
+LP-FT: any-sound 7\,\% & 1 & 5e-6 & 2720 steps & 12.7 & 6.6 & 6.6 & stable \\
+LP-FT: any-sound 7\,\% & 2 & 5e-6 & 2720 steps & 12.6 & 6.6 & 6.6 & stable \\
+LP-FT: blocks of 0.5 s & 0 & 5e-6 & 2720 steps & 31.6 & 13.1 & 13.2 & stable \\
+\multicolumn{8}{@{}l}{\emph{Fewer or more hours, 32-bit, filtered data}} \\
+Output layer only, 1.5 h & 0 & 1e-4 & 816 steps & 19.6 & 12.8 & 12.9 & stable \\
+LP-FT: neutral splices, 1.5 h & 0 & 5e-6 & 2720 steps & 12.8 & 6.6 & 6.7 & stable \\
+Output layer only, 2.8 h & 0 & 1e-4 & 816 steps & 19.6 & 12.8 & 12.8 & stable \\
+Output layer only, 5.5 h & 0 & 1e-4 & 816 steps & 19.6 & 12.8 & 12.8 & stable \\
+LP-FT: neutral splices, 2.8 h & 0 & 5e-6 & 2720 steps & 12.8 & 6.5 & 6.6 & stable \\
+LP-FT: neutral splices, 5.5 h & 0 & 5e-6 & 2720 steps & 12.8 & 6.6 & 6.6 & stable \\
+LP-FT: French-typical, 1.5 h & 0 & 5e-6 & 2720 steps & 12.8 & 6.9 & 6.9 & stable \\
+LP-FT: French-typical, 2.8 h & 0 & 5e-6 & 2720 steps & 12.8 & 6.8 & 6.8 & stable \\
+LP-FT: French-typical, 5.5 h & 0 & 5e-6 & 2720 steps & 12.8 & 6.7 & 6.8 & stable \\
+Output layer only, 19.6 h & 0 & 1e-4 & 816 steps & 19.6 & 12.8 & 12.8 & stable \\
+LP-FT: neutral splices, 19.6 h & 0 & 5e-6 & 2720 steps & 12.8 & 6.5 & 6.5 & stable \\
+LP-FT: French-typical, 19.6 h & 0 & 5e-6 & 2720 steps & 12.8 & 6.7 & 6.7 & stable \\
+\multicolumn{8}{@{}l}{\emph{Dose and encoder, 32-bit, filtered data, 10.9 h}} \\
+ASR encoder, output layer only & 0 & 1e-3 & 816 steps & -- & 11.0 & 11.0 & stable \\
+ASR encoder, output layer only & 1 & 1e-3 & 816 steps & -- & 10.9 & 10.9 & stable \\
+ASR encoder, output layer only & 2 & 1e-3 & 816 steps & -- & 10.6 & 10.7 & stable \\
+ASR encoder, LP-FT: any-sound 25\,\% & 0 & 3e-5 & 2720 steps & 11.0 & 4.9 & 5.0 & stable \\
+ASR encoder, LP-FT: any-sound 25\,\% & 1 & 3e-5 & 2720 steps & 10.9 & 4.8 & 4.9 & stable \\
+ASR encoder, LP-FT: any-sound 25\,\% & 2 & 3e-5 & 2720 steps & 10.7 & 4.9 & 4.9 & stable \\
+Self-supervised encoder, output layer only & 0 & 1e-3 & 816 steps & -- & 100.0 & 100.0 & did not learn \\
+Self-supervised encoder, LP-FT: any-sound 25\,\% & 0 & 3e-5 & 2720 steps & 100.0 & 6.1 & 6.1 & stable \\
+LP-FT: any-sound 25\,\% & 0 & 5e-6 & 2720 steps & 12.7 & 6.9 & 7.0 & stable \\
+LP-FT: any-sound 25\,\%, nine tenths & 0 & 5e-6 & 2720 steps & 12.7 & 6.9 & 7.0 & stable \\
+\end{longtable}

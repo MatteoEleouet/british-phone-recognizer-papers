@@ -1,0 +1,634 @@
+{
+ "speakers": 43,
+ "units": 219,
+ "reliable_units": 181,
+ "contrast_units": 39,
+ "reliable": {
+  "base": {
+   "gop_pooled": 0.8191,
+   "gop_per_speaker": 0.788,
+   "gop_phone_stratified": 0.7751,
+   "lpr_pooled": 0.8334,
+   "lpr_per_speaker": 0.8035,
+   "lpr_phone_stratified": 0.7842
+  },
+  "koel": {
+   "gop_pooled": 0.851,
+   "gop_per_speaker": 0.8424,
+   "gop_phone_stratified": 0.8057,
+   "gop_pooled_diff": [
+    0.013,
+    0.0315,
+    0.0537
+   ],
+   "gop_per_speaker_diff": [
+    0.0288,
+    0.0535,
+    0.0803
+   ],
+   "gop_phone_stratified_diff": [
+    0.0073,
+    0.0308,
+    0.0558
+   ],
+   "lpr_pooled": 0.8519,
+   "lpr_per_speaker": 0.8426,
+   "lpr_phone_stratified": 0.8067,
+   "lpr_pooled_diff": [
+    0.0023,
+    0.0182,
+    0.0362
+   ],
+   "lpr_per_speaker_diff": [
+    0.0144,
+    0.0382,
+    0.0636
+   ],
+   "lpr_phone_stratified_diff": [
+    0.0005,
+    0.0227,
+    0.0446
+   ]
+  },
+  "koel+base": {
+   "gop_pooled": 0.8463,
+   "gop_per_speaker": 0.8259,
+   "gop_phone_stratified": 0.7981,
+   "gop_pooled_diff": [
+    0.0181,
+    0.027,
+    0.0382
+   ],
+   "gop_per_speaker_diff": [
+    0.0267,
+    0.0375,
+    0.0493
+   ],
+   "gop_phone_stratified_diff": [
+    0.0067,
+    0.0229,
+    0.0399
+   ],
+   "lpr_pooled": 0.8726,
+   "lpr_per_speaker": 0.8618,
+   "lpr_phone_stratified": 0.8153,
+   "lpr_pooled_diff": [
+    0.0285,
+    0.039,
+    0.0517
+   ],
+   "lpr_per_speaker_diff": [
+    0.0417,
+    0.0576,
+    0.0753
+   ],
+   "lpr_phone_stratified_diff": [
+    0.0171,
+    0.0313,
+    0.0464
+   ]
+  },
+  "r11-lpft-l2a-only": {
+   "gop_pooled": 0.8506,
+   "gop_per_speaker": 0.835,
+   "gop_phone_stratified": 0.7817,
+   "gop_pooled_diff": [
+    0.0145,
+    0.0306,
+    0.0503
+   ],
+   "gop_per_speaker_diff": [
+    0.0249,
+    0.0459,
+    0.0693
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0093,
+    0.0066,
+    0.0235
+   ],
+   "lpr_pooled": 0.8551,
+   "lpr_per_speaker": 0.8405,
+   "lpr_phone_stratified": 0.783,
+   "lpr_pooled_diff": [
+    0.0066,
+    0.0211,
+    0.0374
+   ],
+   "lpr_per_speaker_diff": [
+    0.0155,
+    0.0359,
+    0.059
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0157,
+    -0.0013,
+    0.0138
+   ]
+  },
+  "r12-lpft-human": {
+   "gop_pooled": 0.8297,
+   "gop_per_speaker": 0.8162,
+   "gop_phone_stratified": 0.7564,
+   "gop_pooled_diff": [
+    -0.0065,
+    0.0101,
+    0.0305
+   ],
+   "gop_per_speaker_diff": [
+    0.006,
+    0.0269,
+    0.0507
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0357,
+    -0.0185,
+    -0.001
+   ],
+   "lpr_pooled": 0.8347,
+   "lpr_per_speaker": 0.8216,
+   "lpr_phone_stratified": 0.7608,
+   "lpr_pooled_diff": [
+    -0.0145,
+    0.0009,
+    0.0184
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0035,
+    0.0169,
+    0.0403
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0401,
+    -0.0231,
+    -0.008
+   ]
+  },
+  "zipa": {
+   "gop_pooled": 0.6788,
+   "gop_per_speaker": 0.6539,
+   "gop_phone_stratified": 0.6718,
+   "gop_pooled_diff": [
+    -0.1642,
+    -0.1409,
+    -0.116
+   ],
+   "gop_per_speaker_diff": [
+    -0.1632,
+    -0.135,
+    -0.1056
+   ],
+   "gop_phone_stratified_diff": [
+    -0.1312,
+    -0.1032,
+    -0.0757
+   ],
+   "lpr_pooled": 0.7049,
+   "lpr_per_speaker": 0.681,
+   "lpr_phone_stratified": 0.6969,
+   "lpr_pooled_diff": [
+    -0.1515,
+    -0.129,
+    -0.1061
+   ],
+   "lpr_per_speaker_diff": [
+    -0.1524,
+    -0.1234,
+    -0.0943
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.1141,
+    -0.0877,
+    -0.0629
+   ]
+  },
+  "xeus": {
+   "gop_pooled": 0.7375,
+   "gop_per_speaker": 0.7276,
+   "gop_phone_stratified": 0.7056,
+   "gop_pooled_diff": [
+    -0.1031,
+    -0.0819,
+    -0.0566
+   ],
+   "gop_per_speaker_diff": [
+    -0.0856,
+    -0.0616,
+    -0.0327
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0998,
+    -0.0696,
+    -0.0387
+   ],
+   "lpr_pooled": 0.7492,
+   "lpr_per_speaker": 0.7388,
+   "lpr_phone_stratified": 0.7133,
+   "lpr_pooled_diff": [
+    -0.103,
+    -0.0844,
+    -0.0629
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0875,
+    -0.0656,
+    -0.0409
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.1006,
+    -0.0708,
+    -0.0422
+   ]
+  },
+  "powsm": {
+   "gop_pooled": 0.8259,
+   "gop_per_speaker": 0.8167,
+   "gop_phone_stratified": 0.7155,
+   "gop_pooled_diff": [
+    -0.0186,
+    0.0063,
+    0.0347
+   ],
+   "gop_per_speaker_diff": [
+    0.0029,
+    0.0278,
+    0.0551
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0877,
+    -0.0603,
+    -0.0305
+   ],
+   "lpr_pooled": 0.8285,
+   "lpr_per_speaker": 0.8175,
+   "lpr_phone_stratified": 0.7164,
+   "lpr_pooled_diff": [
+    -0.0265,
+    -0.0052,
+    0.0185
+   ],
+   "lpr_per_speaker_diff": [
+    -0.009,
+    0.0135,
+    0.0355
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0916,
+    -0.0684,
+    -0.0411
+   ]
+  },
+  "gbphone": {
+   "gop_pooled": 0.6854,
+   "gop_per_speaker": 0.6597,
+   "gop_phone_stratified": 0.7045,
+   "gop_pooled_diff": [
+    -0.1528,
+    -0.1341,
+    -0.1133
+   ],
+   "gop_per_speaker_diff": [
+    -0.1534,
+    -0.1291,
+    -0.1028
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0959,
+    -0.0708,
+    -0.0441
+   ],
+   "lpr_pooled": 0.7002,
+   "lpr_per_speaker": 0.6739,
+   "lpr_phone_stratified": 0.7183,
+   "lpr_pooled_diff": [
+    -0.153,
+    -0.1335,
+    -0.113
+   ],
+   "lpr_per_speaker_diff": [
+    -0.1542,
+    -0.1302,
+    -0.1049
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0894,
+    -0.0665,
+    -0.0417
+   ]
+  }
+ },
+ "contrast": {
+  "base": {
+   "gop_pooled": 0.7925,
+   "gop_per_speaker": 0.724,
+   "gop_phone_stratified": 0.8422,
+   "lpr_pooled": 0.8237,
+   "lpr_per_speaker": 0.7697,
+   "lpr_phone_stratified": 0.85
+  },
+  "koel": {
+   "gop_pooled": 0.8778,
+   "gop_per_speaker": 0.8562,
+   "gop_phone_stratified": 0.8364,
+   "gop_pooled_diff": [
+    0.0587,
+    0.0849,
+    0.1178
+   ],
+   "gop_per_speaker_diff": [
+    0.0918,
+    0.1306,
+    0.1769
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0372,
+    -0.0055,
+    0.0198
+   ],
+   "lpr_pooled": 0.8786,
+   "lpr_per_speaker": 0.859,
+   "lpr_phone_stratified": 0.8363,
+   "lpr_pooled_diff": [
+    0.035,
+    0.0547,
+    0.0784
+   ],
+   "lpr_per_speaker_diff": [
+    0.0564,
+    0.0878,
+    0.1251
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0448,
+    -0.0131,
+    0.0117
+   ]
+  },
+  "koel+base": {
+   "gop_pooled": 0.8531,
+   "gop_per_speaker": 0.8071,
+   "gop_phone_stratified": 0.8481,
+   "gop_pooled_diff": [
+    0.0447,
+    0.0603,
+    0.0793
+   ],
+   "gop_per_speaker_diff": [
+    0.0622,
+    0.0823,
+    0.1048
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0165,
+    0.0063,
+    0.0236
+   ],
+   "lpr_pooled": 0.8845,
+   "lpr_per_speaker": 0.8549,
+   "lpr_phone_stratified": 0.8599,
+   "lpr_pooled_diff": [
+    0.0466,
+    0.0606,
+    0.0784
+   ],
+   "lpr_per_speaker_diff": [
+    0.0655,
+    0.0844,
+    0.1066
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0085,
+    0.0103,
+    0.0254
+   ]
+  },
+  "r11-lpft-l2a-only": {
+   "gop_pooled": 0.8796,
+   "gop_per_speaker": 0.868,
+   "gop_phone_stratified": 0.8588,
+   "gop_pooled_diff": [
+    0.0581,
+    0.0869,
+    0.1234
+   ],
+   "gop_per_speaker_diff": [
+    0.0993,
+    0.1424,
+    0.1936
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0039,
+    0.0168,
+    0.0358
+   ],
+   "lpr_pooled": 0.8781,
+   "lpr_per_speaker": 0.8673,
+   "lpr_phone_stratified": 0.8598,
+   "lpr_pooled_diff": [
+    0.0327,
+    0.054,
+    0.0809
+   ],
+   "lpr_per_speaker_diff": [
+    0.0591,
+    0.0959,
+    0.1425
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0088,
+    0.0101,
+    0.0269
+   ]
+  },
+  "r12-lpft-human": {
+   "gop_pooled": 0.8474,
+   "gop_per_speaker": 0.8269,
+   "gop_phone_stratified": 0.8319,
+   "gop_pooled_diff": [
+    0.0239,
+    0.0549,
+    0.0915
+   ],
+   "gop_per_speaker_diff": [
+    0.0554,
+    0.1023,
+    0.1513
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0375,
+    -0.0103,
+    0.0139
+   ],
+   "lpr_pooled": 0.851,
+   "lpr_per_speaker": 0.8304,
+   "lpr_phone_stratified": 0.8335,
+   "lpr_pooled_diff": [
+    0.0027,
+    0.0272,
+    0.0551
+   ],
+   "lpr_per_speaker_diff": [
+    0.0218,
+    0.0595,
+    0.1014
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.042,
+    -0.0163,
+    0.0059
+   ]
+  },
+  "zipa": {
+   "gop_pooled": 0.7063,
+   "gop_per_speaker": 0.6658,
+   "gop_phone_stratified": 0.69,
+   "gop_pooled_diff": [
+    -0.1251,
+    -0.0864,
+    -0.0424
+   ],
+   "gop_per_speaker_diff": [
+    -0.1066,
+    -0.0608,
+    -0.0069
+   ],
+   "gop_phone_stratified_diff": [
+    -0.1929,
+    -0.1513,
+    -0.1102
+   ],
+   "lpr_pooled": 0.7394,
+   "lpr_per_speaker": 0.7104,
+   "lpr_phone_stratified": 0.7274,
+   "lpr_pooled_diff": [
+    -0.116,
+    -0.0848,
+    -0.049
+   ],
+   "lpr_per_speaker_diff": [
+    -0.1084,
+    -0.0617,
+    -0.0036
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.1625,
+    -0.1224,
+    -0.0861
+   ]
+  },
+  "xeus": {
+   "gop_pooled": 0.7782,
+   "gop_per_speaker": 0.7686,
+   "gop_phone_stratified": 0.7423,
+   "gop_pooled_diff": [
+    -0.0558,
+    -0.0146,
+    0.0333
+   ],
+   "gop_per_speaker_diff": [
+    -0.005,
+    0.0427,
+    0.0966
+   ],
+   "gop_phone_stratified_diff": [
+    -0.1375,
+    -0.0999,
+    -0.0605
+   ],
+   "lpr_pooled": 0.7916,
+   "lpr_per_speaker": 0.7838,
+   "lpr_phone_stratified": 0.7446,
+   "lpr_pooled_diff": [
+    -0.0658,
+    -0.0323,
+    0.0057
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0265,
+    0.0124,
+    0.0592
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.1433,
+    -0.1054,
+    -0.0663
+   ]
+  },
+  "powsm": {
+   "gop_pooled": 0.8225,
+   "gop_per_speaker": 0.8083,
+   "gop_phone_stratified": 0.7784,
+   "gop_pooled_diff": [
+    -0.0166,
+    0.0297,
+    0.0822
+   ],
+   "gop_per_speaker_diff": [
+    0.0407,
+    0.0839,
+    0.1305
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0992,
+    -0.0633,
+    -0.0278
+   ],
+   "lpr_pooled": 0.8207,
+   "lpr_per_speaker": 0.8064,
+   "lpr_phone_stratified": 0.7769,
+   "lpr_pooled_diff": [
+    -0.0406,
+    -0.0032,
+    0.0372
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0004,
+    0.0364,
+    0.076
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.1078,
+    -0.0726,
+    -0.0388
+   ]
+  },
+  "gbphone": {
+   "gop_pooled": 0.7435,
+   "gop_per_speaker": 0.7046,
+   "gop_phone_stratified": 0.7444,
+   "gop_pooled_diff": [
+    -0.0814,
+    -0.0491,
+    -0.0141
+   ],
+   "gop_per_speaker_diff": [
+    -0.0635,
+    -0.0201,
+    0.0242
+   ],
+   "gop_phone_stratified_diff": [
+    -0.1363,
+    -0.0978,
+    -0.0648
+   ],
+   "lpr_pooled": 0.766,
+   "lpr_per_speaker": 0.7269,
+   "lpr_phone_stratified": 0.7656,
+   "lpr_pooled_diff": [
+    -0.0893,
+    -0.0576,
+    -0.0258
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0852,
+    -0.0431,
+    -0.0009
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.1227,
+    -0.0842,
+    -0.0521
+   ]
+  }
+ }
+}

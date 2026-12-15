@@ -1,0 +1,83 @@
+{
+ "settings": [
+  "12-17-24",
+  "12-9-16",
+  "12-1-8",
+  "12-1-24",
+  "3-17-24",
+  "3-9-16",
+  "3-1-8",
+  "3-1-24"
+ ],
+ "held-out six": [
+  "ABA",
+  "ASI",
+  "HJK",
+  "BWC",
+  "EBVS",
+  "HQTV"
+ ],
+ "selection (18 speakers, seed 0, point estimate of G)": {
+  "12-17-24": 0.0006,
+  "12-9-16": 0.008,
+  "12-1-8": 0.0026,
+  "12-1-24": 0.0206,
+  "3-17-24": 0.0131,
+  "3-9-16": 0.037,
+  "3-1-8": 0.041,
+  "3-1-24": 0.0593
+ },
+ "chosen": "3-1-24",
+ "test": {
+  "k-neutral-cl11-s0": {
+   "G, held-out six": [
+    0.0643,
+    0.0365,
+    0.0911
+   ],
+   "G per held-out speaker": {
+    "ABA": 0.0719,
+    "ASI": 0.0722,
+    "HJK": -0.0226,
+    "BWC": 0.0668,
+    "EBVS": 0.0514,
+    "HQTV": 0.0604
+   },
+   "G, 972 learners": [
+    0.0367,
+    0.0229,
+    0.0505
+   ]
+  },
+  "k-neutral-cl11-s1": {
+   "G, held-out six": [
+    0.0663,
+    0.0364,
+    0.0924
+   ],
+   "G, 972 learners": [
+    0.0376,
+    0.0227,
+    0.0517
+   ]
+  },
+  "k-neutral-cl11-s2": {
+   "G, held-out six": [
+    0.064,
+    0.0379,
+    0.0891
+   ],
+   "G, 972 learners": [
+    0.0374,
+    0.0234,
+    0.0509
+   ]
+  }
+ },
+ "predictions": {
+  "1. the setting chosen on the 18 is a window over layers 9-16": false,
+  "2. G on the six > 0 at the point estimate for all three seeds, and > 0 for at least 5 of the 6 speakers with seed 0": true,
+  "3. G on the 972 learners > 0 with its interval above zero, seed 0": true
+ },
+ "checks": "the 972 learners' G of each seed in windows.json found again within 1e-4"
+}

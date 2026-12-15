@@ -1,0 +1,162 @@
+{
+ "AUC": {
+  "base": {
+   "L2-ARCTIC": [
+    0.7867,
+    0.7355,
+    0.827
+   ],
+   "new learners": [
+    0.7846,
+    0.7617,
+    0.8049
+   ]
+  },
+  "free run": {
+   "L2-ARCTIC": [
+    0.7405,
+    0.6889,
+    0.7851
+   ],
+   "new learners": [
+    0.7618,
+    0.7352,
+    0.7851
+   ]
+  },
+  "limited run": {
+   "L2-ARCTIC": [
+    0.7693,
+    0.7217,
+    0.8086
+   ],
+   "new learners": [
+    0.7714,
+    0.7438,
+    0.793
+   ]
+  },
+  "output layer only": {
+   "L2-ARCTIC": [
+    0.7004,
+    0.6453,
+    0.7484
+   ],
+   "new learners": [
+    0.7222,
+    0.6824,
+    0.7576
+   ]
+  },
+  "limited run + free run": {
+   "L2-ARCTIC": [
+    0.7727,
+    0.7215,
+    0.8147
+   ],
+   "new learners": [
+    0.7818,
+    0.757,
+    0.8026
+   ]
+  }
+ },
+ "minus": {
+  "limited run - free run": {
+   "L2-ARCTIC": [
+    0.0288,
+    0.0181,
+    0.0414
+   ],
+   "new learners": [
+    0.0096,
+    -0.008,
+    0.0246
+   ]
+  },
+  "limited run - output layer only": {
+   "L2-ARCTIC": [
+    0.0689,
+    0.0521,
+    0.0878
+   ],
+   "new learners": [
+    0.0493,
+    0.0174,
+    0.0903
+   ]
+  },
+  "free run - output layer only": {
+   "L2-ARCTIC": [
+    0.0401,
+    0.026,
+    0.0553
+   ],
+   "new learners": [
+    0.0397,
+    0.0134,
+    0.0762
+   ]
+  },
+  "limited run + free run - limited run": {
+   "L2-ARCTIC": [
+    0.0033,
+    -0.0021,
+    0.0083
+   ],
+   "new learners": [
+    0.0104,
+    0.0045,
+    0.0181
+   ]
+  },
+  "limited run + free run - free run": {
+   "L2-ARCTIC": [
+    0.0322,
+    0.0252,
+    0.0401
+   ],
+   "new learners": [
+    0.02,
+    0.0092,
+    0.0299
+   ]
+  },
+  "limited run + free run - base": {
+   "L2-ARCTIC": [
+    -0.014,
+    -0.0297,
+    0.0028
+   ],
+   "new learners": [
+    -0.0028,
+    -0.0143,
+    0.0095
+   ]
+  },
+  "limited run - base": {
+   "L2-ARCTIC": [
+    -0.0174,
+    -0.0318,
+    0.0001
+   ],
+   "new learners": [
+    -0.0132,
+    -0.0283,
+    0.0013
+   ]
+  },
+  "free run - base": {
+   "L2-ARCTIC": [
+    -0.0462,
+    -0.0639,
+    -0.0293
+   ],
+   "new learners": [
+    -0.0228,
+    -0.0345,
+    -0.0096
+   ]
+  }
+ }
+}

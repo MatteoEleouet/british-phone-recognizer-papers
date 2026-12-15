@@ -1,0 +1,20 @@
+\begin{tabular}{@{}llllllrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{F1 (\%) under the rule} & & \multicolumn{2}{c}{1 random phone per phone} \\
+\cmidrule(lr){2-6}\cmidrule(l){8-9}
+Recognizer & Usual & Interm. & Strict & Canon. & Usual+diag. & PER (\%) & Usual & Strict \\
+\midrule
+Base recognizer & \val{i.base.usual} & \val{o.base.inter} & \val{i.base.strict} & \val{i.base.places} & \val{o.base.heard} & \val{o.base.per} & \val{base.pad.usual} & \val{base.pad.strict} \\
+TIMIT recognizer A & \val{i.tx.usual} & \val{o.tx.inter} & \val{i.tx.strict} & \val{i.tx.places} & \val{o.tx.heard} & \val{o.tx.per} & \val{tx.pad.usual} & \val{tx.pad.strict} \\
+TIMIT recognizer B & \val{i.txb.usual} & \val{o.txb.inter} & \val{i.txb.strict} & \val{i.txb.places} & \val{o.txb.heard} & \val{o.txb.per} & \val{txb.pad.usual} & \val{txb.pad.strict} \\
+HuPER & \val{i.hup.usual} & \val{o.hup.inter} & \val{i.hup.strict} & \val{i.hup.places} & \val{o.hup.heard} & \val{o.hup.per} & \val{hup.pad.usual} & \val{hup.pad.strict} \\
+\multicolumn{9}{@{}l}{\emph{Trained on L2-ARCTIC itself, split unknown (not ranked)}} \\
+Koel Labs & \val{i.koel.usual} & \val{o.koel.inter} & \val{i.koel.strict} & \val{i.koel.places} & \val{o.koel.heard} & \val{o.koel.per} & \val{koel.pad.usual} & \val{koel.pad.strict} \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Paired differences from the base recognizer, same resamplings}} \\
+TIMIT recognizer A & \val{d.tx-base.usual} & \val{d.tx-base.inter.v} & \val{d.tx-base.strict} & \val{d.tx-base.places} & \val{d.tx-base.heard.v} & \val{d.tx-base.per.v} &  &  \\
+TIMIT recognizer B & \val{d.txb-base.usual} & \val{d.txb-base.inter.v} & \val{d.txb-base.strict} & \val{d.txb-base.places} & \val{d.txb-base.heard.v} & \val{d.txb-base.per.v} &  &  \\
+HuPER & \val{d.hup-base.usual} & \val{d.hup-base.inter.v} & \val{d.hup-base.strict} & \val{d.hup-base.places} & \val{d.hup-base.heard.v} & \val{d.hup-base.per.v} &  &  \\
+Koel Labs (not ranked) & \val{d.koel-base.usual} & \val{d.koel-base.inter.v} & \val{d.koel-base.strict} & \val{d.koel-base.places} & \val{d.koel-base.heard.v} & \val{d.koel-base.per.v} &  &  \\
+\bottomrule
+\end{tabular}

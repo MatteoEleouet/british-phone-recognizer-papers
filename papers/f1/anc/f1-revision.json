@@ -1,0 +1,477 @@
+{
+ "added phones": {
+  "released": {
+   "A": 2416,
+   "A at deleted canonical places": 425,
+   "of which the deleted canonical phone": 336,
+   "A, the rest": 1991,
+   "usual F1": 0.6377895752895753,
+   "intermediate F1": 0.4938340807174888,
+   "intermediate F1, the rest only": 0.5142523591789084
+  },
+  "retrieval": {
+   "A": 30539,
+   "A at deleted canonical places": 791,
+   "of which the deleted canonical phone": 655,
+   "A, the rest": 29748,
+   "usual F1": 0.7149073728708193,
+   "intermediate F1": 0.14903322793012286,
+   "intermediate F1, the rest only": 0.1521526289328147
+  },
+  "base": {
+   "A": 882,
+   "A at deleted canonical places": 265,
+   "of which the deleted canonical phone": 220,
+   "A, the rest": 617,
+   "usual F1": 0.44284117467737016,
+   "intermediate F1": 0.40641611489322016,
+   "intermediate F1, the rest only": 0.41671447695544084
+  },
+  "vitouphy/wav2vec2-xls-r-300m-timit-phoneme": {
+   "A": 732,
+   "A at deleted canonical places": 127,
+   "of which the deleted canonical phone": 87,
+   "A, the rest": 605,
+   "usual F1": 0.4596936542669584,
+   "intermediate F1": 0.432014477255902,
+   "intermediate F1, the rest only": 0.4365752285951787
+  },
+  "jimregan/wav2vec2-xls-r-300m-phoneme-timit": {
+   "A": 2319,
+   "A at deleted canonical places": 238,
+   "of which the deleted canonical phone": 125,
+   "A, the rest": 2081,
+   "usual F1": 0.47504572772406584,
+   "intermediate F1": 0.39521739130434785,
+   "intermediate F1, the rest only": 0.4021530747677334
+  },
+  "huper29/huper_recognizer": {
+   "A": 683,
+   "A at deleted canonical places": 88,
+   "of which the deleted canonical phone": 65,
+   "A, the rest": 595,
+   "usual F1": 0.43704945515507126,
+   "intermediate F1": 0.41338301752160467,
+   "intermediate F1, the rest only": 0.4162874251497006
+  },
+  "KoelLabs/xlsr-english-01": {
+   "A": 407,
+   "A at deleted canonical places": 270,
+   "of which the deleted canonical phone": 236,
+   "A, the rest": 137,
+   "usual F1": 0.6635167922359851,
+   "intermediate F1": 0.6307356154406409,
+   "intermediate F1, the rest only": 0.6521084337349398
+  }
+ },
+ "paired differences": {
+  "phone prior - base": {
+   "usual F1": [
+    -0.025324,
+    -0.1112,
+    0.0662
+   ],
+   "intermediate F1": [
+    -0.027984,
+    -0.130455,
+    0.068619
+   ],
+   "strict F1": [
+    -0.004795,
+    -0.107186,
+    0.095116
+   ],
+   "places only F1": [
+    -0.010269,
+    -0.118701,
+    0.098955
+   ],
+   "heard phone F1": [
+    0.001743,
+    -0.116442,
+    0.111614
+   ],
+   "diagnosis error rate": [
+    -0.052767,
+    -0.190649,
+    0.083627
+   ],
+   "phone error rate": [
+    -0.024033,
+    -0.046667,
+    -0.000288
+   ]
+  },
+  "jimregan/wav2vec2-xls-r-300m-phoneme-timit - vitouphy/wav2vec2-xls-r-300m-timit-phoneme": {
+   "usual F1": [
+    0.015352,
+    0.003504,
+    0.029645
+   ],
+   "intermediate F1": [
+    -0.036797,
+    -0.051866,
+    -0.018512
+   ],
+   "strict F1": [
+    -0.04267,
+    -0.056837,
+    -0.026588
+   ],
+   "places only F1": [
+    -6.9e-05,
+    -0.010332,
+    0.009984
+   ],
+   "heard phone F1": [
+    -0.006135,
+    -0.02048,
+    0.009106
+   ],
+   "diagnosis error rate": [
+    0.039943,
+    0.013919,
+    0.066036
+   ],
+   "phone error rate": [
+    0.050473,
+    0.040198,
+    0.060491
+   ]
+  },
+  "jimregan/wav2vec2-xls-r-300m-phoneme-timit - huper29/huper_recognizer": {
+   "usual F1": [
+    0.037997,
+    0.020919,
+    0.053691
+   ],
+   "intermediate F1": [
+    -0.018166,
+    -0.032826,
+    -0.003253
+   ],
+   "strict F1": [
+    -0.015562,
+    -0.032222,
+    0.002918
+   ],
+   "places only F1": [
+    0.025284,
+    0.000894,
+    0.04539
+   ],
+   "heard phone F1": [
+    0.028488,
+    0.010148,
+    0.04783
+   ],
+   "diagnosis error rate": [
+    -0.003465,
+    -0.044487,
+    0.031369
+   ],
+   "phone error rate": [
+    0.029122,
+    0.016549,
+    0.043448
+   ]
+  },
+  "base, 1 random phone after each phone - base": {
+   "usual F1": [
+    0.238541,
+    0.162432,
+    0.314297
+   ],
+   "intermediate F1": [
+    -0.214409,
+    -0.284432,
+    -0.145322
+   ],
+   "strict F1": [
+    -0.285984,
+    -0.350416,
+    -0.218101
+   ],
+   "places only F1": [
+    -0.018395,
+    -0.027519,
+    -0.0099
+   ],
+   "heard phone F1": [
+    -0.031714,
+    -0.068902,
+    0.001434
+   ],
+   "diagnosis error rate": [
+    0.319822,
+    0.27655,
+    0.374723
+   ],
+   "phone error rate": [
+    0.958515,
+    0.947867,
+    0.969438
+   ]
+  },
+  "released, 1 random phone after each phone - released": {
+   "usual F1": [
+    0.17187,
+    0.098194,
+    0.257801
+   ],
+   "intermediate F1": [
+    -0.314733,
+    -0.372257,
+    -0.240077
+   ],
+   "strict F1": [
+    -0.324159,
+    -0.396843,
+    -0.235293
+   ],
+   "places only F1": [
+    -0.02623,
+    -0.033891,
+    -0.015893
+   ],
+   "heard phone F1": [
+    -0.03433,
+    -0.080007,
+    0.006789
+   ],
+   "diagnosis error rate": [
+    0.288205,
+    0.245543,
+    0.35235
+   ],
+   "phone error rate": [
+    1.048148,
+    1.03871,
+    1.057419
+   ]
+  },
+  "vitouphy/wav2vec2-xls-r-300m-timit-phoneme, 1 random phone after each phone - vitouphy/wav2vec2-xls-r-300m-timit-phoneme": {
+   "usual F1": [
+    0.175885,
+    0.122297,
+    0.225914
+   ],
+   "intermediate F1": [
+    -0.235481,
+    -0.299055,
+    -0.165337
+   ],
+   "strict F1": [
+    -0.288288,
+    -0.348165,
+    -0.222047
+   ],
+   "places only F1": [
+    -0.017816,
+    -0.02344,
+    -0.012113
+   ],
+   "heard phone F1": [
+    -0.046404,
+    -0.079038,
+    -0.013903
+   ],
+   "diagnosis error rate": [
+    0.292034,
+    0.255271,
+    0.344994
+   ],
+   "phone error rate": [
+    0.929737,
+    0.912966,
+    0.942637
+   ]
+  },
+  "jimregan/wav2vec2-xls-r-300m-phoneme-timit, 1 random phone after each phone - jimregan/wav2vec2-xls-r-300m-phoneme-timit": {
+   "usual F1": [
+    0.158275,
+    0.106345,
+    0.210349
+   ],
+   "intermediate F1": [
+    -0.217698,
+    -0.279692,
+    -0.149871
+   ],
+   "strict F1": [
+    -0.257702,
+    -0.321694,
+    -0.194202
+   ],
+   "places only F1": [
+    -0.020635,
+    -0.028776,
+    -0.012724
+   ],
+   "heard phone F1": [
+    -0.026125,
+    -0.052756,
+    -4.3e-05
+   ],
+   "diagnosis error rate": [
+    0.229864,
+    0.192253,
+    0.282681
+   ],
+   "phone error rate": [
+    1.010053,
+    0.992515,
+    1.023204
+   ]
+  },
+  "huper29/huper_recognizer, 1 random phone after each phone - huper29/huper_recognizer": {
+   "usual F1": [
+    0.173475,
+    0.127172,
+    0.229009
+   ],
+   "intermediate F1": [
+    -0.212219,
+    -0.268421,
+    -0.145852
+   ],
+   "strict F1": [
+    -0.259587,
+    -0.314543,
+    -0.193351
+   ],
+   "places only F1": [
+    -0.014432,
+    -0.020596,
+    -0.008848
+   ],
+   "heard phone F1": [
+    -0.047182,
+    -0.081625,
+    -0.014112
+   ],
+   "diagnosis error rate": [
+    0.281305,
+    0.251465,
+    0.316737
+   ],
+   "phone error rate": [
+    0.88262,
+    0.859349,
+    0.899602
+   ]
+  },
+  "KoelLabs/xlsr-english-01, 1 random phone after each phone - KoelLabs/xlsr-english-01": {
+   "usual F1": [
+    0.199084,
+    0.119758,
+    0.28861
+   ],
+   "intermediate F1": [
+    -0.424879,
+    -0.477236,
+    -0.344086
+   ],
+   "strict F1": [
+    -0.500013,
+    -0.537213,
+    -0.428637
+   ],
+   "places only F1": [
+    -0.025608,
+    -0.031979,
+    -0.018025
+   ],
+   "heard phone F1": [
+    -0.073055,
+    -0.12332,
+    -0.019347
+   ],
+   "diagnosis error rate": [
+    0.378407,
+    0.331134,
+    0.451749
+   ],
+   "phone error rate": [
+    0.986591,
+    0.979259,
+    0.992483
+   ]
+  },
+  "base, 2 random phones added - base": {
+   "usual F1": [
+    0.246847,
+    0.168275,
+    0.323563
+   ],
+   "intermediate F1": [
+    -0.29446,
+    -0.380473,
+    -0.21521
+   ],
+   "strict F1": [
+    -0.333265,
+    -0.422757,
+    -0.250015
+   ],
+   "places only F1": [
+    -0.032968,
+    -0.046456,
+    -0.018471
+   ],
+   "heard phone F1": [
+    0.004187,
+    -0.048889,
+    0.050588
+   ],
+   "diagnosis error rate": [
+    0.27887,
+    0.245584,
+    0.318795
+   ],
+   "phone error rate": [
+    1.943662,
+    1.92594,
+    1.962186
+   ]
+  },
+  "base, 4 random phones added - base": {
+   "usual F1": [
+    0.254415,
+    0.165236,
+    0.335973
+   ],
+   "intermediate F1": [
+    -0.346398,
+    -0.446443,
+    -0.259083
+   ],
+   "strict F1": [
+    -0.362423,
+    -0.468394,
+    -0.269902
+   ],
+   "places only F1": [
+    -0.071754,
+    -0.101134,
+    -0.045524
+   ],
+   "heard phone F1": [
+    0.076729,
+    0.013342,
+    0.133376
+   ],
+   "diagnosis error rate": [
+    0.186117,
+    0.15284,
+    0.224937
+   ],
+   "phone error rate": [
+    3.918769,
+    3.888048,
+    3.950799
+   ]
+  }
+ },
+ "checks": "scores of every output and padding found again; paired difference released - base found again from the rebuilt resamplings"
+}

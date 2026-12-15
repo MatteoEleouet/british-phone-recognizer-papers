@@ -1,0 +1,33 @@
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{6}{c}{F1 (\%) under the rule} & & & \\
+\cmidrule(lr){2-7}
+Output & Usual & Interm. & Strict & Canon. & Usual+diag. & Str.+diag. & MCC & DER & PER \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{No audio}} \\
+Empty (rejects every phone) & \val{o.empty.usual} & \val{o.empty.inter} & \val{o.empty.strict} & \val{o.empty.places} & \val{o.empty.heard} & \val{o.empty.sd} & \val{o.empty.mcc} & \val{o.empty.der} & \val{o.empty.per} \\
+Canonical phones, copied & \val{o.copy.usual} & \val{o.copy.inter} & \val{o.copy.strict} & \val{o.copy.places} & \val{o.copy.heard} & \val{o.copy.sd} & \val{o.copy.mcc} & \val{o.copy.der} & \val{o.copy.per} \\
+All 39 phones at each place & \val{o.all.usual} & \val{o.all.inter} & \val{o.all.strict} & \val{o.all.places} & \val{o.all.heard} & \val{o.all.sd} & \val{o.all.mcc} & \val{o.all.der} & \val{o.all.per} \\
+Phone prior, no sentence & \val{o.prior.usual} & \val{o.prior.inter} & \val{o.prior.strict} & \val{o.prior.places} & \val{o.prior.heard} & \val{o.prior.sd} & \val{o.prior.mcc} & \val{o.prior.der} & \val{o.prior.per} \\
+Other learners' errors & \val{o.text.usual} & \val{o.text.inter} & \val{o.text.strict} & \val{o.text.places} & \val{o.text.heard} & \val{o.text.sd} & \val{o.text.mcc} & \val{o.text.der} & \val{o.text.per} \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Base recognizer, never trained on learners}} \\
+Its output & \val{o.base.usual} & \val{o.base.inter} & \val{o.base.strict} & \val{o.base.places} & \val{o.base.heard} & \val{o.base.sd} & \val{o.base.mcc} & \val{o.base.der} & \val{o.base.per} \\
+1 random phone added & \val{o.rand1.usual} & \val{o.rand1.inter} & \val{o.rand1.strict} & \val{o.rand1.places} & \val{o.rand1.heard} & \val{o.rand1.sd} & \val{o.rand1.mcc} & \val{o.rand1.der} & \val{o.rand1.per} \\
+2 random phones added & \val{o.rand2.usual} & \val{o.rand2.inter} & \val{o.rand2.strict} & \val{o.rand2.places} & \val{o.rand2.heard} & \val{o.rand2.sd} & \val{o.rand2.mcc} & \val{o.rand2.der} & \val{o.rand2.per} \\
+4 random phones added & \val{o.rand4.usual} & \val{o.rand4.inter} & \val{o.rand4.strict} & \val{o.rand4.places} & \val{o.rand4.heard} & \val{o.rand4.sd} & \val{o.rand4.mcc} & \val{o.rand4.der} & \val{o.rand4.per} \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Retrieval (PER-MDD), re-implemented from its paper}} \\
+As in its paper & \val{o.retr.usual} & \val{o.retr.inter} & \val{o.retr.strict} & \val{o.retr.places} & \val{o.retr.heard} & \val{o.retr.sd} & \val{o.retr.mcc} & \val{o.retr.der} & \val{o.retr.per} \\
+Other sentences only & \val{o.retrother.usual} & \val{o.retrother.inter} & \val{o.retrother.strict} & \val{o.retrother.places} & \val{o.retrother.heard} & \val{o.retrother.sd} & \val{o.retrother.mcc} & \val{o.retrother.der} & \val{o.retrother.per} \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Released hypotheses (an acoustic model of Geng et al.)}} \\
+As released & \val{o.rel.usual} & \val{o.rel.inter} & \val{o.rel.strict} & \val{o.rel.places} & \val{o.rel.heard} & \val{o.rel.sd} & \val{o.rel.mcc} & \val{o.rel.der} & \val{o.rel.per} \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Annotators' transcription (oracle), degraded at random}} \\
+As annotated & \val{o.oracle.usual} & \val{o.oracle.inter} & \val{o.oracle.strict} & \val{o.oracle.places} & \val{o.oracle.heard} & \val{o.oracle.sd} & \val{o.oracle.mcc} & \val{o.oracle.der} & \val{o.oracle.per} \\
+Phones substituted, rate 0.4 & \val{o.dsub.usual} & \val{o.dsub.inter} & \val{o.dsub.strict} & \val{o.dsub.places} & \val{o.dsub.heard} & \val{o.dsub.sd} & \val{o.dsub.mcc} & \val{o.dsub.der} & \val{o.dsub.per} \\
+Phones inserted, rate 0.4 & \val{o.dins.usual} & \val{o.dins.inter} & \val{o.dins.strict} & \val{o.dins.places} & \val{o.dins.heard} & \val{o.dins.sd} & \val{o.dins.mcc} & \val{o.dins.der} & \val{o.dins.per} \\
+Phones deleted, rate 0.4 & \val{o.ddel.usual} & \val{o.ddel.inter} & \val{o.ddel.strict} & \val{o.ddel.places} & \val{o.ddel.heard} & \val{o.ddel.sd} & \val{o.ddel.mcc} & \val{o.ddel.der} & \val{o.ddel.per} \\
+\bottomrule
+\end{tabular}

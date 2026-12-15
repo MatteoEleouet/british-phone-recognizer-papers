@@ -1,0 +1,301 @@
+{
+ "arms": {
+  "base": [
+   "base"
+  ],
+  "dictionary": [
+   "k-timitdict-s0",
+   "k-timitdict-s1"
+  ],
+  "hand": [
+   "k-timithand-s0",
+   "k-timithand-s1"
+  ]
+ },
+ "AUC": {
+  "972 learners": {
+   "paper's score": {
+    "base": [
+     0.784614,
+     0.761306,
+     0.804774
+    ],
+    "dictionary": [
+     0.752116,
+     0.726614,
+     0.775631
+    ],
+    "hand": [
+     0.781712,
+     0.755248,
+     0.803497
+    ]
+   },
+   "without blank": {
+    "base": [
+     0.788422,
+     0.76533,
+     0.808757
+    ],
+    "dictionary": [
+     0.760593,
+     0.735627,
+     0.783288
+    ],
+    "hand": [
+     0.786996,
+     0.760004,
+     0.809059
+    ]
+   }
+  },
+  "L2-ARCTIC (24)": {
+   "paper's score": {
+    "base": [
+     0.786689,
+     0.738902,
+     0.82829
+    ],
+    "dictionary": [
+     0.738085,
+     0.692478,
+     0.779213
+    ],
+    "hand": [
+     0.790137,
+     0.746271,
+     0.82759
+    ]
+   },
+   "without blank": {
+    "base": [
+     0.77346,
+     0.72919,
+     0.812582
+    ],
+    "dictionary": [
+     0.727975,
+     0.684987,
+     0.767603
+    ],
+    "hand": [
+     0.795655,
+     0.757104,
+     0.82894
+    ]
+   }
+  }
+ },
+ "minus": {
+  "972 learners": {
+   "paper's score": {
+    "dictionary - base": [
+     -0.032498,
+     -0.042767,
+     -0.020188
+    ],
+    "hand - base": [
+     -0.002902,
+     -0.019997,
+     0.011872
+    ],
+    "hand - dictionary": [
+     0.029596,
+     0.011171,
+     0.046075
+    ]
+   },
+   "without blank": {
+    "dictionary - base": [
+     -0.027829,
+     -0.038764,
+     -0.016684
+    ],
+    "hand - base": [
+     -0.001426,
+     -0.019325,
+     0.013296
+    ],
+    "hand - dictionary": [
+     0.026403,
+     0.008566,
+     0.042142
+    ]
+   }
+  },
+  "L2-ARCTIC (24)": {
+   "paper's score": {
+    "dictionary - base": [
+     -0.048604,
+     -0.062869,
+     -0.035628
+    ],
+    "hand - base": [
+     0.003448,
+     -0.006437,
+     0.014194
+    ],
+    "hand - dictionary": [
+     0.052052,
+     0.03894,
+     0.066121
+    ]
+   },
+   "without blank": {
+    "dictionary - base": [
+     -0.045485,
+     -0.058055,
+     -0.033757
+    ],
+    "hand - base": [
+     0.022195,
+     0.010506,
+     0.033795
+    ],
+    "hand - dictionary": [
+     0.06768,
+     0.052795,
+     0.083315
+    ]
+   }
+  }
+ },
+ "written": {
+  "base": {
+   "expected": {
+    "value": [
+     0.477449,
+     0.416341,
+     0.531572
+    ],
+    "minus base": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "minus dictionary": [
+     -0.175335,
+     -0.238801,
+     -0.122364
+    ]
+   },
+   "heard": {
+    "value": [
+     0.32927,
+     0.291882,
+     0.365758
+    ],
+    "minus base": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "minus dictionary": [
+     0.124948,
+     0.089561,
+     0.165794
+    ]
+   }
+  },
+  "dictionary": {
+   "expected": {
+    "value": [
+     0.652784,
+     0.604021,
+     0.692946
+    ],
+    "minus base": [
+     0.175335,
+     0.122364,
+     0.238801
+    ],
+    "minus dictionary": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "heard": {
+    "value": [
+     0.204322,
+     0.169162,
+     0.239769
+    ],
+    "minus base": [
+     -0.124948,
+     -0.165794,
+     -0.089561
+    ],
+    "minus dictionary": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "hand": {
+   "expected": {
+    "value": [
+     0.495829,
+     0.450245,
+     0.5403
+    ],
+    "minus base": [
+     0.018381,
+     -0.036212,
+     0.083886
+    ],
+    "minus dictionary": [
+     -0.156954,
+     -0.188545,
+     -0.12837
+    ]
+   },
+   "heard": {
+    "value": [
+     0.276467,
+     0.245279,
+     0.308783
+    ],
+    "minus base": [
+     -0.052802,
+     -0.09906,
+     -0.010094
+    ],
+    "minus dictionary": [
+     0.072146,
+     0.035092,
+     0.105458
+    ]
+   }
+  }
+ },
+ "validation": {
+  "k-timitdict-s0": {
+   "best validation PER": 0.05481,
+   "before training": 0.12203,
+   "stopped": null
+  },
+  "k-timitdict-s1": {
+   "best validation PER": 0.05504,
+   "before training": 0.12235,
+   "stopped": null
+  },
+  "k-timithand-s0": {
+   "best validation PER": 0.1243,
+   "before training": 0.21858,
+   "stopped": null
+  },
+  "k-timithand-s1": {
+   "best validation PER": 0.12449,
+   "before training": 0.21895,
+   "stopped": null
+  }
+ },
+ "predictions (METHODOLOGY.md §4.77)": {
+  "1: dict - base below zero, interval below zero, on both corpora": true,
+  "2: hand - dict above zero, interval above zero, on both corpora": true,
+  "3: hand - base >= -0.010 at the point on both corpora": true,
+  "4: hand runs write the dictionary phone at the 972's errors less often than dict runs (point)": true
+ }
+}

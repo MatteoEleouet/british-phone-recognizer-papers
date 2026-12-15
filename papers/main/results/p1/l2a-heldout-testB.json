@@ -1,0 +1,110 @@
+{
+ "positions": 14730,
+ "errors": 2635,
+ "speakers": 6,
+ "common_utterances": 781,
+ "models": {
+  "base": {
+   "gop_pooled": 0.7917,
+   "gop_per_speaker": 0.7691,
+   "gop_phone_stratified": 0.7856,
+   "by_l1_gop": {
+    "arabic": 0.8674,
+    "hindi": 0.6924,
+    "korean": 0.6049,
+    "mandarin": 0.7548,
+    "spanish": 0.8118,
+    "vietnamese": 0.8834
+   },
+   "lpr_pooled": 0.8051,
+   "lpr_per_speaker": 0.7854,
+   "lpr_phone_stratified": 0.7902,
+   "by_l1_lpr": {
+    "arabic": 0.8743,
+    "hindi": 0.7034,
+    "korean": 0.6434,
+    "mandarin": 0.7783,
+    "spanish": 0.8248,
+    "vietnamese": 0.8884
+   }
+  },
+  "f1-head": {
+   "gop_pooled": 0.7681,
+   "gop_per_speaker": 0.74,
+   "gop_phone_stratified": 0.7733,
+   "by_l1_gop": {
+    "arabic": 0.8428,
+    "hindi": 0.6724,
+    "korean": 0.5309,
+    "mandarin": 0.719,
+    "spanish": 0.8005,
+    "vietnamese": 0.8743
+   },
+   "lpr_pooled": 0.7883,
+   "lpr_per_speaker": 0.7613,
+   "lpr_phone_stratified": 0.7814,
+   "by_l1_lpr": {
+    "arabic": 0.8561,
+    "hindi": 0.6918,
+    "korean": 0.5668,
+    "mandarin": 0.7506,
+    "spanish": 0.8191,
+    "vietnamese": 0.8832
+   },
+   "lpr_pooled_diff": [
+    -0.0359,
+    -0.0164,
+    -0.0075
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0463,
+    -0.0232,
+    -0.0086
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0148,
+    -0.0088,
+    -0.0015
+   ]
+  },
+  "w2vbert-probe": {
+   "gop_pooled": 0.8264,
+   "gop_per_speaker": 0.8068,
+   "gop_phone_stratified": 0.8024,
+   "by_l1_gop": {
+    "arabic": 0.8645,
+    "hindi": 0.7197,
+    "korean": 0.6637,
+    "mandarin": 0.8676,
+    "spanish": 0.8323,
+    "vietnamese": 0.8928
+   },
+   "lpr_pooled": 0.8233,
+   "lpr_per_speaker": 0.8025,
+   "lpr_phone_stratified": 0.8015,
+   "by_l1_lpr": {
+    "arabic": 0.8598,
+    "hindi": 0.7149,
+    "korean": 0.656,
+    "mandarin": 0.8623,
+    "spanish": 0.8276,
+    "vietnamese": 0.8943
+   },
+   "lpr_pooled_diff": [
+    -0.0029,
+    0.0174,
+    0.0454
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0028,
+    0.0161,
+    0.0455
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0188,
+    0.0094,
+    0.0387
+   ]
+  }
+ }
+}

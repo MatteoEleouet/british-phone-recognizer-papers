@@ -1,0 +1,110 @@
+{
+ "paragraph in OpenSLR 83 southern": {
+  "asr": {
+   "utterances": 4331,
+   "speakers": 36,
+   "with paragraph": 144,
+   "speakers with paragraph": 36
+  },
+  "asr-val": {
+   "utterances": 724,
+   "speakers": 6,
+   "with paragraph": 24,
+   "speakers with paragraph": 6
+  },
+  "head": {
+   "utterances": 1822,
+   "speakers": 15,
+   "with paragraph": 60,
+   "speakers with paragraph": 15
+  }
+ },
+ "earlier validation utterances whose sentence is also trained on": [
+  633,
+  724
+ ],
+ "cl1": {
+  "utterances": 1516,
+  "speakers": 7,
+  "phones": 46847,
+  "validation utterances": 291,
+  "validation speakers": 6,
+  "corpora": {
+   "slr83": 379,
+   "vctk": 1137
+  }
+ },
+ "cl3": {
+  "utterances": 2803,
+  "speakers": 14,
+  "phones": 86324,
+  "validation utterances": 291,
+  "validation speakers": 6,
+  "corpora": {
+   "slr83": 692,
+   "vctk": 2111
+  }
+ },
+ "cl5": {
+  "utterances": 5432,
+  "speakers": 26,
+  "phones": 167708,
+  "validation utterances": 291,
+  "validation speakers": 6,
+  "corpora": {
+   "slr83": 1323,
+   "vctk": 4109
+  }
+ },
+ "cl11": {
+  "utterances": 9775,
+  "speakers": 53,
+  "phones": 325090,
+  "validation utterances": 291,
+  "validation speakers": 6,
+  "corpora": {
+   "slr83": 3209,
+   "vctk": 6566
+  }
+ },
+ "cl21": {
+  "utterances": 18041,
+  "speakers": 93,
+  "phones": 577419,
+  "validation utterances": 291,
+  "validation speakers": 6,
+  "corpora": {
+   "slr83": 5163,
+   "vctk": 12878
+  }
+ },
+ "calibration": {
+  "utterances": 426,
+  "speakers": 15,
+  "phones": 25374
+ },
+ "neutral-cl11 labels changed": {
+  "phones": 325090,
+  "replaced": 0,
+  "dropped": 0,
+  "share": 0.0
+ },
+ "synth-cl11 labels changed": {
+  "phones": 325090,
+  "replaced": 13692,
+  "dropped": 1135,
+  "share": 0.0456
+ },
+ "wide-cl11 labels changed": {
+  "phones": 325090,
+  "replaced": 17022,
+  "dropped": 0,
+  "share": 0.0524
+ },
+ "wide25-cl11 labels changed": {
+  "phones": 325090,
+  "replaced": 47130,
+  "dropped": 0,
+  "share": 0.145
+ }
+}

@@ -1,0 +1,2031 @@
+{
+ "AUC": {
+  "base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7823,
+     0.7186,
+     0.8314
+    ],
+    "Archive, contrasts": [
+     0.8536,
+     0.7914,
+     0.907
+    ],
+    "L2-ARCTIC": [
+     0.7793,
+     0.7305,
+     0.8187
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7842,
+     0.7201,
+     0.8269
+    ],
+    "Archive, contrasts": [
+     0.85,
+     0.7887,
+     0.8986
+    ],
+    "L2-ARCTIC": [
+     0.7867,
+     0.7363,
+     0.8266
+    ]
+   }
+  },
+  "k-neutral-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7549,
+     0.6964,
+     0.8078
+    ],
+    "Archive, contrasts": [
+     0.798,
+     0.7099,
+     0.8858
+    ],
+    "L2-ARCTIC": [
+     0.7395,
+     0.6908,
+     0.7789
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7552,
+     0.6937,
+     0.8008
+    ],
+    "Archive, contrasts": [
+     0.8134,
+     0.7333,
+     0.8863
+    ],
+    "L2-ARCTIC": [
+     0.7479,
+     0.7,
+     0.7877
+    ]
+   }
+  },
+  "k-neutral-cl11-s1": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7525,
+     0.6958,
+     0.8047
+    ],
+    "Archive, contrasts": [
+     0.7952,
+     0.7051,
+     0.8869
+    ],
+    "L2-ARCTIC": [
+     0.7399,
+     0.692,
+     0.7788
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7596,
+     0.7011,
+     0.806
+    ],
+    "Archive, contrasts": [
+     0.8066,
+     0.7292,
+     0.879
+    ],
+    "L2-ARCTIC": [
+     0.7465,
+     0.6964,
+     0.7869
+    ]
+   }
+  },
+  "k-neutral-cl11-s2": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7536,
+     0.6954,
+     0.8059
+    ],
+    "Archive, contrasts": [
+     0.7953,
+     0.7063,
+     0.8879
+    ],
+    "L2-ARCTIC": [
+     0.7402,
+     0.6915,
+     0.7798
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7604,
+     0.7001,
+     0.8066
+    ],
+    "Archive, contrasts": [
+     0.8183,
+     0.7411,
+     0.8869
+    ],
+    "L2-ARCTIC": [
+     0.7483,
+     0.7005,
+     0.7881
+    ]
+   }
+  },
+  "k-synth-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7756,
+     0.7178,
+     0.8228
+    ],
+    "Archive, contrasts": [
+     0.8335,
+     0.7586,
+     0.9065
+    ],
+    "L2-ARCTIC": [
+     0.7569,
+     0.7103,
+     0.7959
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.783,
+     0.7247,
+     0.8276
+    ],
+    "Archive, contrasts": [
+     0.8475,
+     0.7786,
+     0.9076
+    ],
+    "L2-ARCTIC": [
+     0.7677,
+     0.723,
+     0.8052
+    ]
+   }
+  },
+  "k-synth-cl11-s1": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7788,
+     0.7219,
+     0.8267
+    ],
+    "Archive, contrasts": [
+     0.8376,
+     0.7634,
+     0.9099
+    ],
+    "L2-ARCTIC": [
+     0.7569,
+     0.7104,
+     0.7954
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.782,
+     0.7187,
+     0.8266
+    ],
+    "Archive, contrasts": [
+     0.8493,
+     0.7823,
+     0.9063
+    ],
+    "L2-ARCTIC": [
+     0.7673,
+     0.7221,
+     0.8055
+    ]
+   }
+  },
+  "k-synth-cl11-s2": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7798,
+     0.7229,
+     0.8275
+    ],
+    "Archive, contrasts": [
+     0.8367,
+     0.7637,
+     0.9079
+    ],
+    "L2-ARCTIC": [
+     0.7563,
+     0.7103,
+     0.795
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7831,
+     0.7232,
+     0.8275
+    ],
+    "Archive, contrasts": [
+     0.8524,
+     0.7831,
+     0.9116
+    ],
+    "L2-ARCTIC": [
+     0.7675,
+     0.7224,
+     0.8049
+    ]
+   }
+  },
+  "k-wide-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7681,
+     0.7115,
+     0.8172
+    ],
+    "Archive, contrasts": [
+     0.81,
+     0.7264,
+     0.8917
+    ],
+    "L2-ARCTIC": [
+     0.7586,
+     0.7083,
+     0.7985
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7721,
+     0.7163,
+     0.8179
+    ],
+    "Archive, contrasts": [
+     0.8245,
+     0.7539,
+     0.894
+    ],
+    "L2-ARCTIC": [
+     0.7648,
+     0.7164,
+     0.8049
+    ]
+   }
+  },
+  "k-wide-cl11-s1": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7692,
+     0.7135,
+     0.8152
+    ],
+    "Archive, contrasts": [
+     0.8067,
+     0.7256,
+     0.889
+    ],
+    "L2-ARCTIC": [
+     0.7593,
+     0.7095,
+     0.7993
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7694,
+     0.7125,
+     0.8158
+    ],
+    "Archive, contrasts": [
+     0.8191,
+     0.7476,
+     0.8914
+    ],
+    "L2-ARCTIC": [
+     0.7647,
+     0.7156,
+     0.8049
+    ]
+   }
+  },
+  "k-wide-cl11-s2": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7674,
+     0.7104,
+     0.8171
+    ],
+    "Archive, contrasts": [
+     0.8018,
+     0.7156,
+     0.8878
+    ],
+    "L2-ARCTIC": [
+     0.7565,
+     0.7074,
+     0.7959
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7745,
+     0.7189,
+     0.8182
+    ],
+    "Archive, contrasts": [
+     0.82,
+     0.7491,
+     0.8891
+    ],
+    "L2-ARCTIC": [
+     0.7658,
+     0.7177,
+     0.8057
+    ]
+   }
+  },
+  "k-head-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7791,
+     0.7199,
+     0.8268
+    ],
+    "Archive, contrasts": [
+     0.8445,
+     0.7736,
+     0.9093
+    ],
+    "L2-ARCTIC": [
+     0.7722,
+     0.7232,
+     0.8126
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7833,
+     0.7184,
+     0.8281
+    ],
+    "Archive, contrasts": [
+     0.8545,
+     0.7924,
+     0.9098
+    ],
+    "L2-ARCTIC": [
+     0.7769,
+     0.727,
+     0.8169
+    ]
+   }
+  },
+  "k-plain-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.756,
+     0.6973,
+     0.808
+    ],
+    "Archive, contrasts": [
+     0.7967,
+     0.7078,
+     0.8883
+    ],
+    "L2-ARCTIC": [
+     0.7334,
+     0.6854,
+     0.7724
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7532,
+     0.6951,
+     0.798
+    ],
+    "Archive, contrasts": [
+     0.8066,
+     0.7328,
+     0.8801
+    ],
+    "L2-ARCTIC": [
+     0.7448,
+     0.6975,
+     0.7836
+    ]
+   }
+  },
+  "l-asr-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7731,
+     0.7156,
+     0.8174
+    ],
+    "Archive, contrasts": [
+     0.8024,
+     0.7336,
+     0.8769
+    ],
+    "L2-ARCTIC": [
+     0.7414,
+     0.6901,
+     0.7838
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7771,
+     0.7197,
+     0.819
+    ],
+    "Archive, contrasts": [
+     0.8009,
+     0.7308,
+     0.8696
+    ],
+    "L2-ARCTIC": [
+     0.7405,
+     0.6884,
+     0.7841
+    ]
+   }
+  },
+  "l-asr-s1": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7656,
+     0.7067,
+     0.8105
+    ],
+    "Archive, contrasts": [
+     0.7915,
+     0.7207,
+     0.87
+    ],
+    "L2-ARCTIC": [
+     0.7346,
+     0.6836,
+     0.7774
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7717,
+     0.714,
+     0.814
+    ],
+    "Archive, contrasts": [
+     0.7888,
+     0.7129,
+     0.8608
+    ],
+    "L2-ARCTIC": [
+     0.739,
+     0.6855,
+     0.7839
+    ]
+   }
+  },
+  "l-asr-s2": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7736,
+     0.7179,
+     0.8168
+    ],
+    "Archive, contrasts": [
+     0.7963,
+     0.7226,
+     0.873
+    ],
+    "L2-ARCTIC": [
+     0.737,
+     0.6848,
+     0.7794
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7724,
+     0.7157,
+     0.8134
+    ],
+    "Archive, contrasts": [
+     0.7781,
+     0.7031,
+     0.8516
+    ],
+    "L2-ARCTIC": [
+     0.7412,
+     0.6893,
+     0.785
+    ]
+   }
+  },
+  "f1-head": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.7808,
+     0.7209,
+     0.8281
+    ],
+    "Archive, contrasts": [
+     0.8453,
+     0.7739,
+     0.9112
+    ],
+    "L2-ARCTIC": [
+     0.7729,
+     0.7237,
+     0.8131
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.7863,
+     0.7226,
+     0.8297
+    ],
+    "Archive, contrasts": [
+     0.8552,
+     0.7921,
+     0.9107
+    ],
+    "L2-ARCTIC": [
+     0.7784,
+     0.728,
+     0.8185
+    ]
+   }
+  }
+ },
+ "minus base": {
+  "base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Archive, contrasts": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "L2-ARCTIC": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "Archive, contrasts": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "L2-ARCTIC": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "k-neutral-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0275,
+     -0.0726,
+     0.0138
+    ],
+    "Archive, contrasts": [
+     -0.0556,
+     -0.1102,
+     0.0007
+    ],
+    "L2-ARCTIC": [
+     -0.0397,
+     -0.0528,
+     -0.0263
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.029,
+     -0.0656,
+     0.0064
+    ],
+    "Archive, contrasts": [
+     -0.0366,
+     -0.0849,
+     0.0144
+    ],
+    "L2-ARCTIC": [
+     -0.0388,
+     -0.05,
+     -0.0271
+    ]
+   }
+  },
+  "k-neutral-cl11-s1": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0299,
+     -0.0728,
+     0.0115
+    ],
+    "Archive, contrasts": [
+     -0.0583,
+     -0.1126,
+     -0.0009
+    ],
+    "L2-ARCTIC": [
+     -0.0393,
+     -0.0525,
+     -0.0259
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0246,
+     -0.0607,
+     0.0116
+    ],
+    "Archive, contrasts": [
+     -0.0434,
+     -0.0924,
+     0.0078
+    ],
+    "L2-ARCTIC": [
+     -0.0402,
+     -0.052,
+     -0.0282
+    ]
+   }
+  },
+  "k-neutral-cl11-s2": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0288,
+     -0.0729,
+     0.0126
+    ],
+    "Archive, contrasts": [
+     -0.0582,
+     -0.1118,
+     0.0003
+    ],
+    "L2-ARCTIC": [
+     -0.039,
+     -0.0521,
+     -0.0256
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0238,
+     -0.0572,
+     0.0094
+    ],
+    "Archive, contrasts": [
+     -0.0317,
+     -0.0751,
+     0.0158
+    ],
+    "L2-ARCTIC": [
+     -0.0384,
+     -0.0494,
+     -0.0271
+    ]
+   }
+  },
+  "k-synth-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0068,
+     -0.0462,
+     0.0285
+    ],
+    "Archive, contrasts": [
+     -0.0201,
+     -0.0571,
+     0.0189
+    ],
+    "L2-ARCTIC": [
+     -0.0223,
+     -0.0356,
+     -0.0082
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0012,
+     -0.0363,
+     0.0303
+    ],
+    "Archive, contrasts": [
+     -0.0025,
+     -0.0411,
+     0.0402
+    ],
+    "L2-ARCTIC": [
+     -0.0189,
+     -0.0303,
+     -0.006
+    ]
+   }
+  },
+  "k-synth-cl11-s1": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0035,
+     -0.043,
+     0.0316
+    ],
+    "Archive, contrasts": [
+     -0.016,
+     -0.0527,
+     0.0232
+    ],
+    "L2-ARCTIC": [
+     -0.0224,
+     -0.0357,
+     -0.0078
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0022,
+     -0.036,
+     0.0264
+    ],
+    "Archive, contrasts": [
+     -0.0007,
+     -0.0396,
+     0.0394
+    ],
+    "L2-ARCTIC": [
+     -0.0194,
+     -0.031,
+     -0.0063
+    ]
+   }
+  },
+  "k-synth-cl11-s2": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0026,
+     -0.0421,
+     0.033
+    ],
+    "Archive, contrasts": [
+     -0.0168,
+     -0.0535,
+     0.0198
+    ],
+    "L2-ARCTIC": [
+     -0.023,
+     -0.0358,
+     -0.0087
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0011,
+     -0.0335,
+     0.0285
+    ],
+    "Archive, contrasts": [
+     0.0024,
+     -0.0351,
+     0.0448
+    ],
+    "L2-ARCTIC": [
+     -0.0192,
+     -0.0307,
+     -0.0055
+    ]
+   }
+  },
+  "k-wide-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0142,
+     -0.0577,
+     0.0255
+    ],
+    "Archive, contrasts": [
+     -0.0436,
+     -0.092,
+     0.0042
+    ],
+    "L2-ARCTIC": [
+     -0.0206,
+     -0.0337,
+     -0.0075
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0121,
+     -0.0475,
+     0.0233
+    ],
+    "Archive, contrasts": [
+     -0.0255,
+     -0.0656,
+     0.0261
+    ],
+    "L2-ARCTIC": [
+     -0.0219,
+     -0.0333,
+     -0.0094
+    ]
+   }
+  },
+  "k-wide-cl11-s1": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0131,
+     -0.0582,
+     0.0279
+    ],
+    "Archive, contrasts": [
+     -0.0469,
+     -0.1017,
+     0.0038
+    ],
+    "L2-ARCTIC": [
+     -0.0199,
+     -0.0326,
+     -0.007
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0148,
+     -0.0493,
+     0.0198
+    ],
+    "Archive, contrasts": [
+     -0.0309,
+     -0.078,
+     0.0222
+    ],
+    "L2-ARCTIC": [
+     -0.022,
+     -0.0338,
+     -0.0092
+    ]
+   }
+  },
+  "k-wide-cl11-s2": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.015,
+     -0.0594,
+     0.027
+    ],
+    "Archive, contrasts": [
+     -0.0518,
+     -0.1065,
+     0.0002
+    ],
+    "L2-ARCTIC": [
+     -0.0228,
+     -0.036,
+     -0.0097
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0097,
+     -0.0462,
+     0.0257
+    ],
+    "Archive, contrasts": [
+     -0.03,
+     -0.0739,
+     0.0223
+    ],
+    "L2-ARCTIC": [
+     -0.0209,
+     -0.0327,
+     -0.0083
+    ]
+   }
+  },
+  "k-head-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0032,
+     -0.0319,
+     0.0194
+    ],
+    "Archive, contrasts": [
+     -0.0091,
+     -0.0307,
+     0.014
+    ],
+    "L2-ARCTIC": [
+     -0.007,
+     -0.0127,
+     -0.0016
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0009,
+     -0.0229,
+     0.0172
+    ],
+    "Archive, contrasts": [
+     0.0045,
+     -0.0157,
+     0.0327
+    ],
+    "L2-ARCTIC": [
+     -0.0098,
+     -0.0157,
+     -0.0042
+    ]
+   }
+  },
+  "k-plain-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0263,
+     -0.0713,
+     0.016
+    ],
+    "Archive, contrasts": [
+     -0.0569,
+     -0.1112,
+     0.0009
+    ],
+    "L2-ARCTIC": [
+     -0.0459,
+     -0.0592,
+     -0.0332
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.031,
+     -0.0651,
+     0.0039
+    ],
+    "Archive, contrasts": [
+     -0.0434,
+     -0.0902,
+     0.0049
+    ],
+    "L2-ARCTIC": [
+     -0.0419,
+     -0.0529,
+     -0.0296
+    ]
+   }
+  },
+  "l-asr-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0092,
+     -0.0569,
+     0.0375
+    ],
+    "Archive, contrasts": [
+     -0.0511,
+     -0.0977,
+     0.0003
+    ],
+    "L2-ARCTIC": [
+     -0.0379,
+     -0.0557,
+     -0.0206
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0071,
+     -0.0528,
+     0.0378
+    ],
+    "Archive, contrasts": [
+     -0.0491,
+     -0.0999,
+     0.007
+    ],
+    "L2-ARCTIC": [
+     -0.0462,
+     -0.0642,
+     -0.0287
+    ]
+   }
+  },
+  "l-asr-s1": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0167,
+     -0.0666,
+     0.0317
+    ],
+    "Archive, contrasts": [
+     -0.062,
+     -0.1111,
+     -0.0068
+    ],
+    "L2-ARCTIC": [
+     -0.0446,
+     -0.0622,
+     -0.0272
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0125,
+     -0.0615,
+     0.0383
+    ],
+    "Archive, contrasts": [
+     -0.0612,
+     -0.1169,
+     -0.0002
+    ],
+    "L2-ARCTIC": [
+     -0.0476,
+     -0.0666,
+     -0.0297
+    ]
+   }
+  },
+  "l-asr-s2": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0088,
+     -0.0591,
+     0.0427
+    ],
+    "Archive, contrasts": [
+     -0.0573,
+     -0.1089,
+     -0.0026
+    ],
+    "L2-ARCTIC": [
+     -0.0423,
+     -0.0601,
+     -0.0251
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0118,
+     -0.0575,
+     0.0365
+    ],
+    "Archive, contrasts": [
+     -0.072,
+     -0.1281,
+     -0.0128
+    ],
+    "L2-ARCTIC": [
+     -0.0455,
+     -0.0637,
+     -0.0275
+    ]
+   }
+  },
+  "f1-head": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0015,
+     -0.0299,
+     0.0212
+    ],
+    "Archive, contrasts": [
+     -0.0082,
+     -0.0295,
+     0.0153
+    ],
+    "L2-ARCTIC": [
+     -0.0063,
+     -0.0118,
+     -0.001
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0021,
+     -0.0188,
+     0.0214
+    ],
+    "Archive, contrasts": [
+     0.0051,
+     -0.0153,
+     0.0334
+    ],
+    "L2-ARCTIC": [
+     -0.0083,
+     -0.014,
+     -0.0032
+    ]
+   }
+  }
+ },
+ "comparisons": {
+  "k-neutral-cl11-s0 - k-head-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0243,
+     -0.055,
+     0.0074
+    ],
+    "Archive, contrasts": [
+     -0.0465,
+     -0.0925,
+     0.0007
+    ],
+    "L2-ARCTIC": [
+     -0.0327,
+     -0.0445,
+     -0.0201
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.028,
+     -0.061,
+     0.0048
+    ],
+    "Archive, contrasts": [
+     -0.0411,
+     -0.0933,
+     0.0061
+    ],
+    "L2-ARCTIC": [
+     -0.029,
+     -0.0388,
+     -0.0186
+    ]
+   }
+  },
+  "k-plain-cl11-s0 - k-head-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0231,
+     -0.0569,
+     0.0133
+    ],
+    "Archive, contrasts": [
+     -0.0478,
+     -0.0955,
+     0.0016
+    ],
+    "L2-ARCTIC": [
+     -0.0388,
+     -0.0509,
+     -0.0262
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0301,
+     -0.0622,
+     0.0021
+    ],
+    "Archive, contrasts": [
+     -0.0479,
+     -0.0963,
+     -0.0029
+    ],
+    "L2-ARCTIC": [
+     -0.0321,
+     -0.0423,
+     -0.0216
+    ]
+   }
+  },
+  "k-neutral-cl11-s0 - k-plain-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0011,
+     -0.019,
+     0.0152
+    ],
+    "Archive, contrasts": [
+     0.0013,
+     -0.0215,
+     0.0239
+    ],
+    "L2-ARCTIC": [
+     0.0061,
+     0.0023,
+     0.0097
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0021,
+     -0.0159,
+     0.0193
+    ],
+    "Archive, contrasts": [
+     0.0068,
+     -0.0137,
+     0.0304
+    ],
+    "L2-ARCTIC": [
+     0.0031,
+     -0.0009,
+     0.007
+    ]
+   }
+  },
+  "k-synth-cl11-s0 - k-neutral-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.0207,
+     0.0014,
+     0.0402
+    ],
+    "Archive, contrasts": [
+     0.0355,
+     0.002,
+     0.0688
+    ],
+    "L2-ARCTIC": [
+     0.0174,
+     0.0117,
+     0.0246
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0277,
+     0.0074,
+     0.0497
+    ],
+    "Archive, contrasts": [
+     0.0341,
+     0.0001,
+     0.0756
+    ],
+    "L2-ARCTIC": [
+     0.0198,
+     0.0132,
+     0.0277
+    ]
+   }
+  },
+  "k-wide-cl11-s0 - k-neutral-cl11-s0": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.0132,
+     -0.0036,
+     0.0306
+    ],
+    "Archive, contrasts": [
+     0.012,
+     -0.0201,
+     0.0467
+    ],
+    "L2-ARCTIC": [
+     0.0191,
+     0.0134,
+     0.0252
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0168,
+     0.0004,
+     0.0357
+    ],
+    "Archive, contrasts": [
+     0.0111,
+     -0.0174,
+     0.0475
+    ],
+    "L2-ARCTIC": [
+     0.0169,
+     0.0104,
+     0.0233
+    ]
+   }
+  }
+ },
+ "arms": {
+  "k-neutral-cl11 (3) - base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0287,
+     -0.073,
+     0.0127
+    ],
+    "Archive, contrasts": [
+     -0.0574,
+     -0.1084,
+     -0.0001
+    ],
+    "L2-ARCTIC": [
+     -0.0394,
+     -0.0525,
+     -0.0261
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0258,
+     -0.0603,
+     0.0086
+    ],
+    "Archive, contrasts": [
+     -0.0373,
+     -0.0819,
+     0.0112
+    ],
+    "L2-ARCTIC": [
+     -0.0391,
+     -0.05,
+     -0.0276
+    ]
+   }
+  },
+  "k-synth-cl11 (3) - base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0043,
+     -0.0433,
+     0.0301
+    ],
+    "Archive, contrasts": [
+     -0.0176,
+     -0.0541,
+     0.0202
+    ],
+    "L2-ARCTIC": [
+     -0.0226,
+     -0.0355,
+     -0.0084
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0015,
+     -0.0349,
+     0.0281
+    ],
+    "Archive, contrasts": [
+     -0.0003,
+     -0.0382,
+     0.04
+    ],
+    "L2-ARCTIC": [
+     -0.0192,
+     -0.0306,
+     -0.0061
+    ]
+   }
+  },
+  "k-wide-cl11 (3) - base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0141,
+     -0.0586,
+     0.0268
+    ],
+    "Archive, contrasts": [
+     -0.0474,
+     -0.1009,
+     0.0022
+    ],
+    "L2-ARCTIC": [
+     -0.0211,
+     -0.0339,
+     -0.0082
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0122,
+     -0.0468,
+     0.0232
+    ],
+    "Archive, contrasts": [
+     -0.0288,
+     -0.0696,
+     0.0221
+    ],
+    "L2-ARCTIC": [
+     -0.0216,
+     -0.0332,
+     -0.0089
+    ]
+   }
+  },
+  "k-head-cl11 (1) - base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0032,
+     -0.0319,
+     0.0194
+    ],
+    "Archive, contrasts": [
+     -0.0091,
+     -0.0307,
+     0.014
+    ],
+    "L2-ARCTIC": [
+     -0.007,
+     -0.0127,
+     -0.0016
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0009,
+     -0.0229,
+     0.0172
+    ],
+    "Archive, contrasts": [
+     0.0045,
+     -0.0157,
+     0.0327
+    ],
+    "L2-ARCTIC": [
+     -0.0098,
+     -0.0157,
+     -0.0042
+    ]
+   }
+  },
+  "k-plain-cl11 (1) - base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0263,
+     -0.0713,
+     0.016
+    ],
+    "Archive, contrasts": [
+     -0.0569,
+     -0.1112,
+     0.0009
+    ],
+    "L2-ARCTIC": [
+     -0.0459,
+     -0.0592,
+     -0.0332
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.031,
+     -0.0651,
+     0.0039
+    ],
+    "Archive, contrasts": [
+     -0.0434,
+     -0.0902,
+     0.0049
+    ],
+    "L2-ARCTIC": [
+     -0.0419,
+     -0.0529,
+     -0.0296
+    ]
+   }
+  },
+  "l-asr (3) - base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0116,
+     -0.0605,
+     0.0374
+    ],
+    "Archive, contrasts": [
+     -0.0568,
+     -0.1048,
+     -0.0039
+    ],
+    "L2-ARCTIC": [
+     -0.0416,
+     -0.0594,
+     -0.0242
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0105,
+     -0.0563,
+     0.0367
+    ],
+    "Archive, contrasts": [
+     -0.0608,
+     -0.1135,
+     -0.001
+    ],
+    "L2-ARCTIC": [
+     -0.0464,
+     -0.0645,
+     -0.0291
+    ]
+   }
+  },
+  "f1-head (1) - base": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0015,
+     -0.0299,
+     0.0212
+    ],
+    "Archive, contrasts": [
+     -0.0082,
+     -0.0295,
+     0.0153
+    ],
+    "L2-ARCTIC": [
+     -0.0063,
+     -0.0118,
+     -0.001
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0021,
+     -0.0188,
+     0.0214
+    ],
+    "Archive, contrasts": [
+     0.0051,
+     -0.0153,
+     0.0334
+    ],
+    "L2-ARCTIC": [
+     -0.0083,
+     -0.014,
+     -0.0032
+    ]
+   }
+  },
+  "k-neutral-cl11 - k-plain-cl11": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0024,
+     -0.0189,
+     0.0138
+    ],
+    "Archive, contrasts": [
+     -0.0005,
+     -0.0253,
+     0.0233
+    ],
+    "L2-ARCTIC": [
+     0.0065,
+     0.0028,
+     0.0101
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0052,
+     -0.0113,
+     0.0233
+    ],
+    "Archive, contrasts": [
+     0.0061,
+     -0.0151,
+     0.0313
+    ],
+    "L2-ARCTIC": [
+     0.0028,
+     -0.0015,
+     0.0067
+    ]
+   }
+  },
+  "k-synth-cl11 - k-neutral-cl11": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.0244,
+     0.0039,
+     0.0447
+    ],
+    "Archive, contrasts": [
+     0.0398,
+     0.0047,
+     0.0754
+    ],
+    "L2-ARCTIC": [
+     0.0168,
+     0.0112,
+     0.0235
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0243,
+     0.0036,
+     0.0446
+    ],
+    "Archive, contrasts": [
+     0.037,
+     0.0038,
+     0.0733
+    ],
+    "L2-ARCTIC": [
+     0.0199,
+     0.0129,
+     0.0283
+    ]
+   }
+  },
+  "k-synth-cl11 - k-plain-cl11": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.022,
+     -0.0028,
+     0.0463
+    ],
+    "Archive, contrasts": [
+     0.0393,
+     -0.0004,
+     0.0789
+    ],
+    "L2-ARCTIC": [
+     0.0233,
+     0.0169,
+     0.0315
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0295,
+     0.0059,
+     0.0547
+    ],
+    "Archive, contrasts": [
+     0.0431,
+     0.0082,
+     0.0848
+    ],
+    "L2-ARCTIC": [
+     0.0227,
+     0.0154,
+     0.031
+    ]
+   }
+  },
+  "k-wide-cl11 - k-neutral-cl11": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     0.0146,
+     -0.0043,
+     0.032
+    ],
+    "Archive, contrasts": [
+     0.01,
+     -0.0229,
+     0.0407
+    ],
+    "L2-ARCTIC": [
+     0.0183,
+     0.0126,
+     0.0245
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     0.0135,
+     -0.0025,
+     0.0313
+    ],
+    "Archive, contrasts": [
+     0.0084,
+     -0.0189,
+     0.0428
+    ],
+    "L2-ARCTIC": [
+     0.0175,
+     0.0116,
+     0.0242
+    ]
+   }
+  },
+  "k-neutral-cl11 - k-head-cl11": {
+   "GOP-SF-SD": {
+    "Archive, reliable": [
+     -0.0255,
+     -0.0562,
+     0.0066
+    ],
+    "Archive, contrasts": [
+     -0.0483,
+     -0.0931,
+     -0.0009
+    ],
+    "L2-ARCTIC": [
+     -0.0323,
+     -0.0444,
+     -0.0198
+    ]
+   },
+   "ratio": {
+    "Archive, reliable": [
+     -0.0249,
+     -0.056,
+     0.0057
+    ],
+    "Archive, contrasts": [
+     -0.0418,
+     -0.0875,
+     0.0009
+    ],
+    "L2-ARCTIC": [
+     -0.0294,
+     -0.0392,
+     -0.0191
+    ]
+   }
+  }
+ },
+ "change of the loss": {
+  "k-neutral-cl11-s0": {
+   "Archive, reliable": [
+    0.0015,
+    -0.0305,
+    0.0312
+   ],
+   "Archive, contrasts": [
+    -0.0189,
+    -0.066,
+    0.0276
+   ],
+   "L2-ARCTIC": [
+    -0.001,
+    -0.013,
+    0.0114
+   ]
+  },
+  "k-neutral-cl11-s1": {
+   "Archive, reliable": [
+    -0.0053,
+    -0.0369,
+    0.0243
+   ],
+   "Archive, contrasts": [
+    -0.0149,
+    -0.0593,
+    0.0301
+   ],
+   "L2-ARCTIC": [
+    0.0009,
+    -0.0125,
+    0.0143
+   ]
+  },
+  "k-neutral-cl11-s2": {
+   "Archive, reliable": [
+    -0.005,
+    -0.0387,
+    0.0252
+   ],
+   "Archive, contrasts": [
+    -0.0265,
+    -0.0709,
+    0.0179
+   ],
+   "L2-ARCTIC": [
+    -0.0006,
+    -0.0128,
+    0.0129
+   ]
+  },
+  "k-synth-cl11-s0": {
+   "Archive, reliable": [
+    -0.0055,
+    -0.0354,
+    0.0199
+   ],
+   "Archive, contrasts": [
+    -0.0175,
+    -0.0535,
+    0.0153
+   ],
+   "L2-ARCTIC": [
+    -0.0034,
+    -0.0151,
+    0.0079
+   ]
+  },
+  "k-synth-cl11-s1": {
+   "Archive, reliable": [
+    -0.0013,
+    -0.0319,
+    0.0265
+   ],
+   "Archive, contrasts": [
+    -0.0152,
+    -0.0501,
+    0.0226
+   ],
+   "L2-ARCTIC": [
+    -0.003,
+    -0.0143,
+    0.0086
+   ]
+  },
+  "k-synth-cl11-s2": {
+   "Archive, reliable": [
+    -0.0015,
+    -0.0318,
+    0.0258
+   ],
+   "Archive, contrasts": [
+    -0.0192,
+    -0.0575,
+    0.0134
+   ],
+   "L2-ARCTIC": [
+    -0.0038,
+    -0.0154,
+    0.0079
+   ]
+  },
+  "k-wide-cl11-s0": {
+   "Archive, reliable": [
+    -0.0021,
+    -0.0321,
+    0.0246
+   ],
+   "Archive, contrasts": [
+    -0.0181,
+    -0.0621,
+    0.0218
+   ],
+   "L2-ARCTIC": [
+    0.0013,
+    -0.0111,
+    0.0134
+   ]
+  },
+  "k-wide-cl11-s1": {
+   "Archive, reliable": [
+    0.0017,
+    -0.0341,
+    0.0293
+   ],
+   "Archive, contrasts": [
+    -0.0159,
+    -0.0709,
+    0.028
+   ],
+   "L2-ARCTIC": [
+    0.0021,
+    -0.0103,
+    0.0145
+   ]
+  },
+  "k-wide-cl11-s2": {
+   "Archive, reliable": [
+    -0.0052,
+    -0.0376,
+    0.0233
+   ],
+   "Archive, contrasts": [
+    -0.0217,
+    -0.0727,
+    0.0203
+   ],
+   "L2-ARCTIC": [
+    -0.0019,
+    -0.0147,
+    0.0096
+   ]
+  },
+  "k-head-cl11-s0": {
+   "Archive, reliable": [
+    -0.0023,
+    -0.0266,
+    0.0174
+   ],
+   "Archive, contrasts": [
+    -0.0136,
+    -0.0448,
+    0.0101
+   ],
+   "L2-ARCTIC": [
+    0.0027,
+    -0.0036,
+    0.0094
+   ]
+  },
+  "k-plain-cl11-s0": {
+   "Archive, reliable": [
+    0.0047,
+    -0.0282,
+    0.0366
+   ],
+   "Archive, contrasts": [
+    -0.0135,
+    -0.058,
+    0.032
+   ],
+   "L2-ARCTIC": [
+    -0.004,
+    -0.0158,
+    0.0079
+   ]
+  },
+  "l-asr-s0": {
+   "Archive, reliable": [
+    -0.0022,
+    -0.0318,
+    0.0239
+   ],
+   "Archive, contrasts": [
+    -0.002,
+    -0.0401,
+    0.0352
+   ],
+   "L2-ARCTIC": [
+    0.0083,
+    -0.0039,
+    0.0206
+   ]
+  },
+  "l-asr-s1": {
+   "Archive, reliable": [
+    -0.0042,
+    -0.0377,
+    0.0241
+   ],
+   "Archive, contrasts": [
+    -0.0008,
+    -0.0374,
+    0.0354
+   ],
+   "L2-ARCTIC": [
+    0.003,
+    -0.0082,
+    0.0151
+   ]
+  },
+  "l-asr-s2": {
+   "Archive, reliable": [
+    0.003,
+    -0.0267,
+    0.0289
+   ],
+   "Archive, contrasts": [
+    0.0147,
+    -0.0211,
+    0.0549
+   ],
+   "L2-ARCTIC": [
+    0.0032,
+    -0.008,
+    0.015
+   ]
+  },
+  "f1-head": {
+   "Archive, reliable": [
+    -0.0036,
+    -0.0293,
+    0.017
+   ],
+   "Archive, contrasts": [
+    -0.0134,
+    -0.0415,
+    0.009
+   ],
+   "L2-ARCTIC": [
+    0.002,
+    -0.0042,
+    0.0085
+   ]
+  }
+ }
+}

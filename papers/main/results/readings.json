@@ -1,0 +1,227 @@
+{
+ "note": "descriptive, asked after every result was known",
+ "drift, mean frame KL(base || run) on 400 L2-ARCTIC utterances": {
+  "k-timitdict-s0": 0.3685626183804398,
+  "k-timitdict-s1": 0.38874938468192755,
+  "k-timithand-s0": 0.4288720678453245,
+  "k-timithand-s1": 0.523933643437317,
+  "k-neutral-cl11-s0": 0.35341956859583334,
+  "k-neutral-cl11-s1": 0.3534191022614015,
+  "k-neutral-cl11-s2": 0.34217342282585883,
+  "k-synth-cl11-s0": 0.3634528002688541,
+  "k-synth-cl11-s1": null,
+  "k-synth-cl11-s2": null,
+  "k-head-cl11-s0": 0.07161074825485986
+ },
+ "check: drift-kl.json's value for the same runs": {
+  "k-neutral-cl11-s1": 0.35341910226140133,
+  "k-neutral-cl11-s2": 0.34217342282585883,
+  "k-synth-cl11-s1": 0.38875976534098555,
+  "k-synth-cl11-s2": 0.3669631245306477,
+  "k-head-cl11-s0": 0.07161074825485983
+ },
+ "check: share of greedy strings identical to the cached ones": {
+  "base": 0.9958847736625515,
+  "fine-tuned": 0.9989711934156379
+ },
+ "written at the 972 learners' errors (dictionary phone, phone heard)": {
+  "fine-tuned": {
+   "dictionary phone": [
+    0.630987,
+    0.585668,
+    0.67341
+   ],
+   "phone heard": [
+    0.199509,
+    0.170839,
+    0.226706
+   ],
+   "dictionary phone, minus fine-tuned": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dictionary phone, minus base": [
+    0.153538,
+    0.121394,
+    0.187537
+   ]
+  },
+  "residual after layer 4": {
+   "dictionary phone": [
+    0.639102,
+    0.591122,
+    0.683132
+   ],
+   "phone heard": [
+    0.200038,
+    0.169857,
+    0.228998
+   ],
+   "dictionary phone, minus fine-tuned": [
+    0.008115,
+    0.001348,
+    0.014127
+   ],
+   "dictionary phone, minus base": [
+    0.161653,
+    0.129973,
+    0.195556
+   ]
+  },
+  "residual after layer 8": {
+   "dictionary phone": [
+    0.61238,
+    0.56391,
+    0.65671
+   ],
+   "phone heard": [
+    0.229855,
+    0.194347,
+    0.265716
+   ],
+   "dictionary phone, minus fine-tuned": [
+    -0.018607,
+    -0.0422,
+    0.004088
+   ],
+   "dictionary phone, minus base": [
+    0.134931,
+    0.105648,
+    0.172121
+   ]
+  },
+  "residual after layer 12": {
+   "dictionary phone": [
+    0.582789,
+    0.536368,
+    0.625429
+   ],
+   "phone heard": [
+    0.250236,
+    0.214525,
+    0.284713
+   ],
+   "dictionary phone, minus fine-tuned": [
+    -0.048198,
+    -0.070985,
+    -0.023828
+   ],
+   "dictionary phone, minus base": [
+    0.105341,
+    0.078202,
+    0.142549
+   ]
+  },
+  "residual after layer 16": {
+   "dictionary phone": [
+    0.554256,
+    0.506972,
+    0.599985
+   ],
+   "phone heard": [
+    0.261672,
+    0.227332,
+    0.29422
+   ],
+   "dictionary phone, minus fine-tuned": [
+    -0.076731,
+    -0.098517,
+    -0.053846
+   ],
+   "dictionary phone, minus base": [
+    0.076807,
+    0.058981,
+    0.09818
+   ]
+  },
+  "residual after layer 20": {
+   "dictionary phone": [
+    0.54014,
+    0.491099,
+    0.587965
+   ],
+   "phone heard": [
+    0.262918,
+    0.228406,
+    0.294017
+   ],
+   "dictionary phone, minus fine-tuned": [
+    -0.090847,
+    -0.119381,
+    -0.065681
+   ],
+   "dictionary phone, minus base": [
+    0.062691,
+    0.049601,
+    0.077814
+   ]
+  },
+  "residual after layer 24": {
+   "dictionary phone": [
+    0.558407,
+    0.503043,
+    0.602521
+   ],
+   "phone heard": [
+    0.258917,
+    0.226487,
+    0.291603
+   ],
+   "dictionary phone, minus fine-tuned": [
+    -0.07258,
+    -0.113874,
+    -0.035108
+   ],
+   "dictionary phone, minus base": [
+    0.080959,
+    0.045622,
+    0.122192
+   ]
+  },
+  "attention 9-16": {
+   "dictionary phone": [
+    0.575127,
+    0.529732,
+    0.620275
+   ],
+   "phone heard": [
+    0.248764,
+    0.215399,
+    0.28123
+   ],
+   "dictionary phone, minus fine-tuned": [
+    -0.05586,
+    -0.075214,
+    -0.03544
+   ],
+   "dictionary phone, minus base": [
+    0.097679,
+    0.075563,
+    0.125982
+   ]
+  },
+  "base": {
+   "dictionary phone": [
+    0.477449,
+    0.41747,
+    0.531326
+   ],
+   "phone heard": [
+    0.32927,
+    0.291729,
+    0.365563
+   ],
+   "dictionary phone, minus fine-tuned": [
+    -0.153538,
+    -0.187537,
+    -0.121394
+   ],
+   "dictionary phone, minus base": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

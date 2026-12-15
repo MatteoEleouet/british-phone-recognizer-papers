@@ -1,0 +1,184 @@
+{
+ "native_calibration": {
+  "consonants": 1596,
+  "share_of_other_consonants_beaten": {
+   "0.02": 0.8516,
+   "0.05": 0.8527,
+   "0.1": 0.8536,
+   "0.2": 0.8582,
+   "0.35": 0.8412,
+   "0.5": 0.7798,
+   "0.7": 0.6657
+  },
+  "t": 0.2
+ },
+ "saa": {
+  "reliable consonants": {
+   "positions": 129,
+   "table": {
+    "best other consonant": {
+     "pooled": 0.5417,
+     "per_speaker": 0.5471,
+     "phone_stratified": 0.5748,
+     "stratified minus base-broad, learners and words": [
+      -0.3418,
+      -0.2635,
+      -0.1843
+     ]
+    },
+    "dropped": {
+     "pooled": 0.5828,
+     "per_speaker": 0.589,
+     "phone_stratified": 0.5934
+    },
+    "base": {
+     "pooled": 0.8678,
+     "per_speaker": 0.8295,
+     "phone_stratified": 0.8393
+    },
+    "base-broad": {
+     "pooled": 0.8678,
+     "per_speaker": 0.8295,
+     "phone_stratified": 0.8392
+    },
+    "koel+base-broad": {
+     "pooled": 0.9144,
+     "per_speaker": 0.9012,
+     "phone_stratified": 0.8653
+    },
+    "fusion: TTS + base-broad": {
+     "pooled": 0.8402,
+     "per_speaker": 0.8026,
+     "phone_stratified": 0.8211,
+     "stratified minus base-broad, learners and words": [
+      -0.0399,
+      -0.0175,
+      0.0059
+     ]
+    },
+    "fusion: TTS + KoelLabs + base-broad": {
+     "pooled": 0.9015,
+     "per_speaker": 0.8865,
+     "phone_stratified": 0.8589,
+     "stratified minus koel+base-broad, learners and words": [
+      -0.0207,
+      -0.0068,
+      0.0077
+     ]
+    }
+   }
+  },
+  "French contrasts": {
+   "positions": 39,
+   "table": {
+    "best other consonant": {
+     "pooled": 0.5478,
+     "per_speaker": 0.5666,
+     "phone_stratified": 0.5823,
+     "stratified minus base-broad, learners and words": [
+      -0.3711,
+      -0.2788,
+      -0.1902
+     ]
+    },
+    "dropped": {
+     "pooled": 0.529,
+     "per_speaker": 0.5305,
+     "phone_stratified": 0.5901
+    },
+    "base": {
+     "pooled": 0.8247,
+     "per_speaker": 0.7679,
+     "phone_stratified": 0.8586
+    },
+    "base-broad": {
+     "pooled": 0.8243,
+     "per_speaker": 0.767,
+     "phone_stratified": 0.8586
+    },
+    "koel+base-broad": {
+     "pooled": 0.8832,
+     "per_speaker": 0.8528,
+     "phone_stratified": 0.8626
+    },
+    "fusion: TTS + base-broad": {
+     "pooled": 0.8204,
+     "per_speaker": 0.7671,
+     "phone_stratified": 0.842,
+     "stratified minus base-broad, learners and words": [
+      -0.0426,
+      -0.0159,
+      0.0107
+     ]
+    },
+    "fusion: TTS + KoelLabs + base-broad": {
+     "pooled": 0.8798,
+     "per_speaker": 0.8501,
+     "phone_stratified": 0.8592,
+     "stratified minus koel+base-broad, learners and words": [
+      -0.0194,
+      -0.0038,
+      0.013
+     ]
+    }
+   }
+  }
+ },
+ "share_preferring_another_consonant": {
+  "england, correct": [
+   0.719,
+   1759
+  ],
+  "england, error": [
+   0.787,
+   47
+  ],
+  "french, correct": [
+   0.74,
+   4999
+  ],
+  "french, error": [
+   0.805,
+   548
+  ]
+ },
+ "l2a_held_out": {
+  "positions": 14355,
+  "errors": 2527,
+  "table": {
+   "best other consonant": {
+    "pooled": 0.5523,
+    "per_speaker": 0.5583,
+    "phone_stratified": 0.5477
+   },
+   "dropped": {
+    "pooled": 0.5308,
+    "per_speaker": 0.5243,
+    "phone_stratified": 0.5562
+   },
+   "base": {
+    "pooled": 0.8057,
+    "per_speaker": 0.7864,
+    "phone_stratified": 0.7905
+   },
+   "base-broad": {
+    "pooled": 0.8053,
+    "per_speaker": 0.7858,
+    "phone_stratified": 0.7905
+   },
+   "fusion: TTS + base-broad": {
+    "pooled": 0.7639,
+    "per_speaker": 0.7493,
+    "phone_stratified": 0.7503
+   }
+  },
+  "gain by speaker, fusion over base-broad": {
+   "ABA": -0.0383,
+   "ASI": -0.0373,
+   "BWC": -0.0337,
+   "EBVS": -0.0412,
+   "HJK": 0.0217,
+   "HQTV": -0.0459
+  }
+ }
+}

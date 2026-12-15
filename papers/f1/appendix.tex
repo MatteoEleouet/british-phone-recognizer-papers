@@ -1,0 +1,212 @@
+\begin{center}\Large\bfseries Appendix\end{center}
+
+\section{Details of the data, the scorers and the outputs}
+\label{app:details}
+
+{\raggedright\paragraph{Corpus.} L2-ARCTIC version 5.0 \citep{l2arctic2018}, distributed under CC BY-NC 4.0: the recordings with phone annotations, from the 16\,kHz copy on Hugging Face (dataset \texttt{chikingsley/l2-arctic-manual-v5.0-16k}), a third-party copy that gives the corpus's canonical phones, perceived phones and split (12 training, 6 validation, 6 test learners). We did not check it file by file against the official version 5.0 release. The one comparison we made is with the copy that IF-MDD's scorer read (the references printed in the released file): the two differ in the perceived phones of \val{map.heard} test recordings and the canonical phones of \val{map.canonical} (Appendix~\ref{app:check}). Phones are folded to the corpus's 39 by removing stress marks and other non-letters; a substitution whose perceived phone the annotators did not name becomes one symbol for an unknown error, which never matches a system's output phone. Silences are left out. On the test recordings: $S=\val{corpus.sub}$ substitutions, $D=\val{corpus.del}$ deletions and $I=\val{corpus.ins}$ insertions among $N=\val{corpus.canonical}$ canonical phones, of which $C=N-S-D=\val{corpus.correct}$ were said correctly; \val{corpus.heard} phones were perceived.\par}
+
+{\raggedright\paragraph{Scorers read.} MDD-Metric (\url{https://github.com/huutuongtu/MDD-Metric}, commit 102d176) aligns with a Needleman--Wunsch function; the repository of \citet{fu2021} (\url{https://github.com/cageyoko/CTC-Attention-Mispronunciation}, commit 34b1568) with Kaldi's \texttt{align-text}; IF-MDD's \texttt{mpd\_eval\_v4.py} (\url{https://github.com/Secondtonumb/IF-MDD}, commit cca150e) with SpeechBrain's edit distance. The three first align canonical with perceived phones, perceived phones with the output and canonical phones with the output, and judge deletions on the last. The repository of \citet{fu2021} holds two versions of \texttt{ins\_del\_sub\_cor\_analysis.py}, in each recipe (checked on its master branch). The one under \texttt{egs/*/utils/scoring/} counts a substitution or a learner's insertion as a true positive only when the output gives the perceived phone (\texttt{op2 == "C"}), a deletion only when the output omits the canonical phone, skips output phones with no perceived partner, and prints precision and recall but no F1 or DER: it is close to our usual rule with diagnosis, which fails the first validity criterion (Section~\ref{sec:protocol}). The one under \texttt{egs/*/result/utils/scoring/}, described next, is the usual rule. In it, the true rejections are the annotated substitutions, insertions and deletions at which the output does not give the canonical phone, those with a phone other than the perceived one included; it also counts the latter apart as diagnosis errors (\texttt{Error\_Diag}) and prints $\mathrm{DER}=\texttt{Error\_Diag}/(\texttt{Error\_Diag}+\texttt{Correct\_Diag})$. Released hypotheses: \url{https://huggingface.co/Haopeng/l2_arctic_OTTC}, file \texttt{mpd.txt}, commit \val{source.commit}, not redistributed; the repository's configuration names the CROTTC loss while the printed F1 is the one \citet{geng2026} give for OTTC. Other corpora: the IqraEval 2026 leaderboard computes its F1 with MDD-Metric's scoring over perceived phones (\url{https://huggingface.co/spaces/IqraEval/Leaderboard}, commit 567a246, \texttt{mdd\_eval/ins\_del\_cor\_sub\_analysis.py}); the \texttt{APA} branch of IF-MDD (commit 269b9d8) converts SpeechOcean762 to the L2-ARCTIC format and scores it with the same \texttt{mpd\_eval\_v4.py}; \citet{geng2026} name no scorer for SpeechOcean762 or ERJ, and no ERJ code is in the IF-MDD repository.\par}
+
+\paragraph{Outputs.} All are scored on the same \val{files.all} test recordings.
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\item \emph{Base recognizer}: wav2vec~2.0 XLSR-53 fine-tuned on Common Voice with eSpeak phones \citep{xu2022}, never trained on learner speech, greedy decoding mapped to the 39 phones (below).
+\item \emph{Padded outputs}: one random phone after each output phone with probability $p\in\{0.25,0.5,1\}$, or 2 or 4 after each; mean of 5 draws.
+\item \emph{Degenerate outputs}: the empty output, the canonical phones copied, and all 39 phones at every canonical position.
+\item \emph{Outputs without audio}: other learners' errors and the phone prior (below); both thresholds chosen on the training learners.
+\item \emph{Retrieval}: PER-MDD \citep{tu2025}, re-implemented from its paper (below); a variant draws neighbours from other sentences only.
+\item \emph{Released hypotheses}: the phones of one acoustic model of \citet{geng2026} for the \val{map.files} test recordings, as written by their scorer.
+\item \emph{Other public recognizers}: two trained on TIMIT \citep{timit1993}, HuPER \citep{guo2026}, and one trained on L2-ARCTIC with an unknown split, reported but never ranked (below).
+\item \emph{Oracle}: the perceived phones themselves, also with phones substituted, inserted or deleted at random at rates 0.05, 0.1, 0.2 and 0.4 (one draw each).
+\end{itemize}
+
+{\raggedright\paragraph{Our scorer.} \texttt{mdd\_score.py} (released with the paper, Python standard library only) aligns and counts as described in Appendix~\ref{app:formulas} and prints MCC over canonical phones with the insertion rate first, then the six rules, the DER, the PER, the floor of the empty output under each rule, the counts over canonical phones (from which any normalized expected cost follows) and a signature (version, aligner, tie rule, phone set, reference hash). \texttt{python mdd\_score.py --selftest} checks the counts of the worked example of Figure~\ref{fig:example} under the six rules. The paper's tables were computed with the same definitions run on a GPU.\par}
+
+\paragraph{Base recognizer.}\texttt{facebook/wav2vec2-xlsr-53-espeak-cv-ft} \citep{xu2022}, greedy CTC decoding. Its IPA symbols are mapped to the 39 phones by a table of ours (released at \codeurl{}, \texttt{ipa39.py}): length marks removed; vowels merged where the 39 phones do not distinguish them (e.g.\ the open back rounded vowel to AA, the reduced vowel to AH); the flap and the glottal stop to T; rhotic vowels, the syllabic nasal and some sequences split into two phones; symbols with no equivalent dropped. Second choice: at each emitted token, the most probable other token that has an equivalent. Random phones: one of the 39, uniformly, with fixed seeds; every padded output is the mean of 5 draws.
+
+{\raggedright\paragraph{Other public recognizers.} Greedy CTC decoding of Hugging Face checkpoints on the same audio, each normalised to zero mean and unit variance; each token mapped by the base recognizer's table after removing diacritics and modifiers. \emph{TIMIT recognizer A}, \texttt{vitouphy/wav2vec2-xls-r-300m-timit-phoneme}, trained on TIMIT \citep{timit1993}: folded TIMIT phones in IPA, one to one, except the flap (to T) and the symbol it shares between SH and ZH (read as SH). \emph{TIMIT recognizer B}, \texttt{jimregan/wav2vec2-xls-r-300m-phoneme-timit} (TIMIT's richer set): syllabic consonants become AH and the consonant, the nasal flap N, the glottal stop and the flap T, the barred vowel IH, and one output its vocabulary file leaves unnamed HH (its position matches TIMIT's voiced h, and most of its emissions align with a perceived HH). \emph{HuPER} \citep{guo2026}, \texttt{huper29/huper\_recognizer} (WavLM-Large trained on TIMIT, then LibriSpeech with corrected labels; no learner speech): the corpus's 39 phones, the flap to T. \emph{Koel Labs}, \texttt{KoelLabs/xlsr-english-01} (XLS-R fine-tuned on about 41 hours that include L2-ARCTIC, split unknown): diacritics removed, syllabic consonants as above, the flap and the glottal stop T, the nasal flap N, three fricatives with no English equivalent dropped (never emitted here).\par}
+
+\paragraph{Retrieval, re-implemented.} HuBERT-large fine-tuned on 960 hours of LibriSpeech \citep{hsu2021}; \citet{tu2025} do not name the layer, and we took the last one; unit-normalised 20\,ms frames. Pool: the middle frame of each annotated phone of 500 training recordings drawn with a fixed seed, with its label. Each test frame takes the most common label among its 10 nearest pool frames with cosine at least 0.7, and no label if none is left; repeated labels are merged. ``Other sentences only'' excludes pool frames from recordings of the test recording's sentence.
+
+\paragraph{Outputs without audio.} \emph{Other learners' errors}: each training reading of the same sentence is aligned with the test recording's canonical phones; where the two canonical phones agree, that reader counts once (or \val{limit.l1.weight} times, in the second version, if of the test speaker's first language), as erring if perceived to say something else. The share was chosen among 0.2 to 0.7, and the weight among 1, 3 and 10, by the usual F1 of the same output built for each training recording from the other training learners. \emph{Phone prior}: for each canonical phone, its error rate in the training annotations and its commonest error; the share was chosen among 0.1 to 0.7 in the same way, each training learner's own annotations left out when building that learner's output.
+
+\section{The rules in formulas}
+\label{app:formulas}
+
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Output for \emph{think} (perceived S IH NG K) & Usual & Usual+diag. & Intermediate & Strict & Canonical only & Strict with diag. \\
+\midrule
+(a) TH IH NG K & FA & FA & FA & FA & FA & FA \\
+(b) TH \textbf{V} IH NG K & TR & FA & TR, FR & FA, FR & FA & FA, FR \\
+(c) S IH NG K & TR & TR & TR & TR & TR & TR \\
+\bottomrule
+\end{tabular}
+\caption{The counts at the TH position of the worked example (Figure~\ref{fig:example}) under the six rules. Only the usual rule prefers (b) to (a). Under the intermediate, strict and strict-with-diagnosis rules, the phone of (b) left without a partner (TH in the alignment with the perceived phones, V in the alignment with the canonical phones) is a false rejection.}
+\label{tab:example}
+\end{table}
+
+For one recording the annotation is a sequence of events $e=(c_e,h_e)$, a canonical and a perceived phone, either possibly empty ($h_e=\varnothing$: deletion; $c_e=\varnothing$: insertion by the learner). With $c$, $h$ and $y$ the canonical, perceived and output sequences, two alignments are made: $\alpha=\mathrm{NW}(h,y)$ and $\beta=\mathrm{NW}(c,y)$; $\alpha(e)$ and $\beta(e)$ are the output phones paired with the event's perceived and canonical phones, or $\varnothing$. Counts are summed over recordings (Table~\ref{tab:rules}).
+
+\begin{center}
+\scriptsize\renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Event, or output phone & Usual (and intermediate) & Canonical only (and strict) \\
+\midrule
+Said correctly, $c_e=h_e$ & TA if $\alpha(e)=h_e$, else FR & TA if $\beta(e)=c_e$, else FR \\
+Substitution, $c_e\neq h_e$ & FA if $\alpha(e)=c_e$, else TR & FA if $\beta(e)=c_e$, else TR \\
+Deletion, $h_e=\varnothing$ & FA if $\beta(e)=c_e$, else TR & FA if $\beta(e)=c_e$, else TR \\
+Insertion by the learner, $c_e=\varnothing$ & TR if $\alpha(e)\neq\varnothing$, else FA & strict: Equation~(\ref{eq:gap}); canonical only: not counted \\
+Output phone that $\alpha$ pairs with no perceived phone & usual: not counted; intermediate: FR & --- \\
+Output phone that $\beta$ pairs with no canonical phone & --- & strict: Equation~(\ref{eq:gap}); canonical only: not counted \\
+\bottomrule
+\end{tabular}
+\captionof{table}{How each rule counts. A usual TR is a correct diagnosis (CD) when $\alpha(e)=h_e$, or, for a deletion, when $\beta(e)=\varnothing$. An output phone at a canonical place the learner deleted is usually unpaired in $\alpha$ too, so the intermediate rule adds an FR for it on top of the deletion's FA or TR; Section~\ref{sec:rescore} gives the loss without these phones.}
+\label{tab:rules}
+\end{center}
+
+Between two consecutive canonical phones $g$, let $a_g$ be the output phones that $\beta$ pairs with no canonical phone and $x_g$ the phones the learner inserted. The strict rule adds to the counts of canonical only
+\begin{equation}\label{eq:gap}
+\Delta\mathrm{TR}=\min(a_g,x_g),\qquad \Delta\mathrm{FR}=(a_g-x_g)^+,\qquad \Delta\mathrm{FA}=(x_g-a_g)^+ .
+\end{equation}
+The intermediate rule has $\mathrm{FR}^{\mathrm{interm.}}=\mathrm{FR}+A$, whence Equation~(\ref{eq:inter}). The usual rule with diagnosis, ours, has $\mathrm{TR}^{\mathrm{diag}}=\mathrm{CD}$, $\mathrm{FR}^{\mathrm{diag}}=\mathrm{FR}$, $\mathrm{FA}^{\mathrm{diag}}=\mathrm{FA}+\mathrm{TR}-\mathrm{CD}$. Each error receives exactly one of TR and FA, and $\min(a_g,x_g)+(x_g-a_g)^+=x_g$, so $E=\mathrm{TR}+\mathrm{FA}$ is $S+D+I$ under five rules (strict with diagnosis included) and $S+D$ under canonical only, whatever the output. $\mathrm{DER}=1-\mathrm{CD}/\mathrm{TR}$ (usual rule), $\mathrm{PER}=d(h,y)/|h|$, with $d$ the edits of $\alpha$, and the insertion rate is $A/|h|$. Strict with diagnosis counts a strict TR as correct ($\mathrm{CD}^{\mathrm{s}}$) at a substitution when $\beta(e)=h_e$, at a deletion when $\beta(e)=\varnothing$, and between canonical phones for the phones common to the multisets $a_g$ and $x_g$; then $\mathrm{TR}=\mathrm{CD}^{\mathrm{s}}$, $\mathrm{FR}=\mathrm{FR}^{\mathrm{strict}}$, $\mathrm{FA}=\mathrm{FA}^{\mathrm{strict}}+\mathrm{TR}^{\mathrm{strict}}-\mathrm{CD}^{\mathrm{s}}$, so its F1 never exceeds the strict one. MCC is computed from the canonical-only counts with $\mathrm{TA}=C-\mathrm{FR}$ (positive class: an error), and set to 0 when a margin is empty. From the same counts, with the miss rate $\mathrm{FA}/(S+D)$ and the false rejection rate $\mathrm{FR}/C$, the normalized expected costs of Appendix~\ref{app:others} are $\mathrm{NEC}_b=\mathrm{FA}/(S+D)+\mathrm{FR}/C$ and $\mathrm{NEC}_2=\mathrm{FA}/(S+D)+2\,\mathrm{FR}/C$ \citep{ferrer2022}; $\mathrm{MCC}=k\,(1-\mathrm{NEC}_b)$, with $k$ a factor that depends on the share of canonical phones the output rejects.
+
+\paragraph{The empty output and random rejection.} With $y$ empty, every correct phone is an FR, every substitution and deletion a TR (only deletions correctly diagnosed) and every insertion an FA, whence
+\begin{equation}\label{eq:empty}
+F_1^{\varnothing}=\frac{2(S+D)}{2(S+D)+C+I}
+\end{equation}
+under the usual, intermediate and strict rules, and
+\begin{equation}
+F_1^{\varnothing,\,\mathrm{canon}}=\frac{2(S+D)}{2(S+D)+C}=\frac{2\pi}{1+\pi},\quad \pi=\frac{S+D}{N},\qquad F_1^{\varnothing,\,\mathrm{diag}}=\frac{2D}{2D+C+S+I}.
+\end{equation}
+These give \val{o.empty.usual}, \val{o.empty.places} and \val{o.empty.heard}, as the scorer does. An output that keeps each canonical phone with probability $1-q$ and replaces or drops it otherwise, independently of the learner, adding no phone and with each output phone paired with its own canonical phone, has under canonical only the expected counts $\mathrm{TR}=q(S+D)$, $\mathrm{FR}=qC$, $\mathrm{FA}=(1-q)(S+D)$, hence
+\begin{equation}
+P=\pi,\qquad R=q,\qquad F_1=\frac{2\pi q}{\pi+q}\le F_1^{\varnothing,\,\mathrm{canon}},
+\end{equation}
+in ratios of expected counts. Under the strict rule FA gains $I$ and $P$ is unchanged. This is the horizontal line of Figure~\ref{fig:plane}.
+
+\paragraph{The bootstrap.} The design is crossed: the test speakers read largely the same sentences. With recordings indexed by speaker $s\in\{1,\dots,6\}$ and sentence $t\in\{1,\dots,T\}$, $T$ the number of distinct test sentences, and count vectors $K_{st}$ (zero if absent), draw $b=1,\dots,B$ takes $u^{(b)}\sim\mathrm{Mult}(6;\frac16,\dots,\frac16)$ and $v^{(b)}\sim\mathrm{Mult}(T;\frac1T,\dots,\frac1T)$ and computes $F_1$ from $K^{(b)}=\sum_{s,t}u^{(b)}_s v^{(b)}_t K_{st}$; a paired difference uses the same $u^{(b)},v^{(b)}$ for both outputs. Intervals are the 2.5 and 97.5 percentiles. $B=1000$, and $B=\val{draws.key}$ for Table~\ref{tab:key} and Table~\ref{tab:cost}, whose first 1000 draws are those of the other tables. Bonferroni intervals for the key differences were also computed (the result files hold them) but are not used: at the level $0.025/m$ for the $m=\val{fam.m}$ differences of the family, their tails rest on a handful of the \val{draws.key} draws, and with six clusters such tails are not reliable. Per speaker, each difference is computed from the counts of that speaker's 150 recordings (Figure~\ref{fig:speakers}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figures/counts}
+\caption{Under the usual rule padding turns false acceptances into true rejections without adding false rejections; the rules that count added phones turn them into tens of thousands of false rejections. Each bar is $2\,\mathrm{TR}+\mathrm{FA}+\mathrm{FR}$ for one output under one rule, scaled to one, so by Equation~(\ref{eq:f1}) its first (blue) share is the F1, printed on the right. Counts from precision and recall: $\mathrm{TR}=R\cdot E$, $\mathrm{FA}=E-\mathrm{TR}$, $\mathrm{FR}=\mathrm{TR}(1/P-1)$.}
+\label{fig:bars}
+\end{figure}
+
+\section{Validation of the scorer}
+\label{app:check}
+
+On the released hypotheses, our usual and strict rules reproduce the two F1s printed by IF-MDD's scorer within \val{check.gap.usual} and \val{check.gap.strict} points (Table~\ref{tab:check}, top). Three other alignments of the output with the perceived phones move the usual F1 of our outputs by \val{align.maxgap} points at most (bottom).
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-check}\par\vspace{6pt}
+\input{generated/tab-align}
+\caption{Top: the released file scored by its own scorer and by ours; the two copies of the corpus differ in the perceived phones of \val{map.heard} recordings and the canonical phones of \val{map.canonical}. Bottom: usual F1 (\%) under four alignments of the output with the perceived phones (Needleman--Wunsch, match $+1$, or plain edit distance, match 0; ties by pairing or by a gap), for our outputs, the padded base (mean of 5 draws) and all 39 phones at each canonical position. The reward for padding does not depend on the alignment.}
+\label{tab:check}
+\end{table}
+
+\section{Per-speaker differences}
+\label{app:speakers}
+
+\begin{table}[H]
+\centering\scriptsize\setlength{\tabcolsep}{2.4pt}
+\input{generated/tab-speakers}
+\caption{Paired differences in F1 (points) for each test speaker, the counts of its 150 recordings summed and scored (the values of Figure~\ref{fig:speakers}, usual and strict rules). Padded: one random phone after each phone, mean of 5 draws. Retrieval $-$ released is positive under the usual rule for \val{spk.retr-rel.upos} speakers and under the strict rule for \val{spk.retr-rel.spos}; TIMIT B $-$ TIMIT A changes sign between the rules for \val{spk.txb-tx.flips}.}
+\label{tab:speakers}
+\end{table}
+
+\section{Further results}
+\label{app:others}
+
+\paragraph{Other public recognizers.} Two recognizers trained on TIMIT's hand labels \citep{timit1993} and HuPER \citep{guo2026} are close to the base under every rule (Figure~\ref{fig:rescore}, Table~\ref{tab:others}). One pair is ordered differently by the usual and strict rules with both paired intervals excluding zero: TIMIT recognizer~B, with the higher PER, leads recognizer~A under the usual rule and trails it under the strict one (Table~\ref{tab:others}, \val{d.txb-tx.usual} and \val{d.txb-tx.strict} with 1000 resamplings); the sign differs between the rules for \val{spk.txb-tx.flips} of the six speakers. The recognizer trained on L2-ARCTIC (Koel Labs) leads the base under every rule, but its training split is unknown and it may have heard the test learners.
+
+\begin{table}[H]
+\centering\scriptsize\setlength{\tabcolsep}{1.9pt}
+\input{generated/tab-others}
+\caption{Public recognizers on the \val{files.all} test recordings: F1 (\%) under the five rules and PER (\%), with 95\,\% intervals for three rules and paired differences from the base (1000 resamplings); and the change of the usual and strict F1 (points) when one random phone is added after each phone. Koel Labs was trained on L2-ARCTIC with an unknown split and is not ranked.}
+\label{tab:others}
+\end{table}
+
+\paragraph{Two variants.} Adding the base recognizer's own second-best phone at each step raises its usual F1 to \val{o.second.usual} and, unlike random padding, its usual F1 with diagnosis to \val{o.second.heard}: the second choice is often the heard phone. Weighting the readers of the test speaker's first language \val{limit.l1.weight} times (share \val{limit.l1}) brings other learners' errors to \val{o.textl1.usual}, above the recognizer (Table~\ref{tab:extra}).
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-extra}
+\caption{Two variants, in the columns of Table~\ref{tab:main}.}
+\label{tab:extra}
+\end{table}
+
+\paragraph{MCC and expected costs.} Table~\ref{tab:cost} gives MCC over canonical phones with its intervals, beside the two normalized expected costs of Section~\ref{sec:protocol} over the same places (Appendix~\ref{app:formulas}; lower is better): NEC$_b$ weighs the two error rates equally, so that accepting every place or rejecting every place scores 1; NEC$_2$ weighs a false rejection twice, as \citet{vidal2023} do, but pooled over phones rather than averaged over them, so that accepting every place scores 1 and rejecting every place 2. NEC$_2$ establishes every difference that MCC establishes in the table; NEC$_b$ does not separate the released hypotheses from either output without audio. These costs were computed after the other results, as a check on the choice of MCC.
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-cost}
+\caption{MCC over canonical phones, NEC$_b$ and NEC$_2$ with 95\,\% intervals over \val{draws.key} resamplings, and the insertion rate (output phones aligned with no heard phone, per heard phone).}
+\label{tab:cost}
+\end{table}
+
+\paragraph{Precision and recall.} Figure~\ref{fig:plane} places the outputs in the precision--recall plane under the usual and the strict rules, and Table~\ref{tab:pr} gives the values.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.66\textwidth]{figures/plane}
+\caption{Outputs that add phones sit high and to the right under the usual rule and fall under the strict rule. Filled markers: usual rule; open markers: strict rule; arrows join the two. Grey curves: equal F1. Horizontal line: the expected precision of rejecting canonical phones at random without adding phones (Appendix~\ref{app:formulas}).}
+\label{fig:plane}
+\end{figure}
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-pr}
+\caption{Precision, recall and F1 (\%) under the usual and the strict rules.}
+\label{tab:pr}
+\end{table}
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-padding}
+\caption{After each output phone, one random phone with probability $p$; mean of 5 draws; F1 in \%.}
+\label{tab:padding}
+\end{table}
+
+\begin{table}[H]
+\centering\footnotesize
+\input{generated/tab-degrade}
+\caption{The annotators' transcription degraded at random at rates 0.1 and 0.4 (one draw each): F1 (\%) under the six rules and MCC over canonical phones. ``Falls'': the kinds of degradation under which the measure falls at every rate (0.05, 0.1, 0.2, 0.4), with the paired interval at 0.4 below zero.}
+\label{tab:degrade}
+\end{table}
+
+\section{Expectations}
+\label{app:predictions}
+
+\begin{table}[H]
+\centering\scriptsize
+\begin{tabular}{@{}p{0.44\textwidth}p{0.38\textwidth}l@{}}
+\toprule
+Expectation, recorded before the measurement & Measured & Outcome \\
+\midrule
+All 39 phones at each canonical position: usual F1 above 80 & \val{i.all.usual} & \val{pred.all} \\
+Other learners' errors: usual F1 above 30 & \val{i.text.usual} & \val{pred.text} \\
+Random phones added raise the usual F1 of the base & \val{o.rand1.usual}, \val{o.rand2.usual}, \val{o.rand4.usual} against \val{o.base.usual}; paired: \val{d.rand1-base.usual}, \val{d.rand2-base.usual}, \val{d.rand4-base.usual} & \val{pred.rand} \\
+Retrieval, re-implemented: strict F1 below 50 & \val{i.retr.strict} & \val{pred.retr.strict} \\
+Retrieval without neighbours from the same sentence: usual F1 lower by 3 points or more & \val{d.retr-retrother.usual} & \val{pred.retr.other} \\
+One random phone per phone of the released hypotheses: usual F1 up by 3 or more, strict F1 down & \val{d.relpad-rel.usual}, \val{d.relpad-rel.strict} & \val{pred.pad} \\
+Four other public recognizers: one random phone per phone raises the usual F1 of each and lowers its strict F1 & usual $+$\val{oth.pad.usual.min} to $+$\val{oth.pad.usual.max}, strict $-$\val{oth.pad.strict.min} to $-$\val{oth.pad.strict.max}; every paired interval excludes zero & \val{pred.oth.pad} \\
+The usual and strict rules order the recognizers never trained on L2-ARCTIC (the base, TIMIT A and B, HuPER) differently for at least one pair & by the point estimates, \val{oth.flips.n} pairs (\val{oth.flips}); with both paired differences established, \val{oth.flips.ci.n} (\val{oth.flips.ci}) & \val{pred.oth.order} \\
+\multicolumn{3}{@{}l}{\emph{Recorded later, before these measurements: the annotation degraded, strict with diagnosis, MCC}} \\
+Oracle: usual, intermediate, usual with diagnosis 100; strict and strict with diagnosis at least 95; canonical only at least 97 & \val{dg.oracle.usual}, \val{dg.oracle.inter}, \val{dg.oracle.heard}; \val{dg.oracle.strict}, \val{dg.oracle.sd}; \val{dg.oracle.places} & \val{pred.c1} \\
+Substitutions and deletions: every rule falls at each rate & kinds under which each rule falls at every rate: usual \val{dg.mono.usual}; intermediate \val{dg.mono.inter}; strict \val{dg.mono.strict}; canonical only \val{dg.mono.places}; heard phone \val{dg.mono.heard}; strict with diagnosis \val{dg.mono.sd} & \val{pred.c2} \\
+Insertions: intermediate, strict and strict with diagnosis fall at each rate, by more than 20 at 0.4; usual and usual with diagnosis within 1 point of the oracle, canonical only within 3 & at 0.4: \val{dg.ins.drop.inter}, \val{dg.ins.drop.strict}, \val{dg.ins.drop.sd}; largest moves \val{dg.ins.usual.max}, \val{dg.ins.heard.max}, \val{dg.ins.places.max} & \val{pred.c3} \\
+Substitutions: usual loses less than usual with diagnosis, strict less than strict with diagnosis, at every rate (point estimates) & at 0.4: \val{dg.sub.0.4.usual} against \val{dg.sub.0.4.heard}; \val{dg.sub.0.4.strict} against \val{dg.sub.0.4.sd} & \val{pred.c4} \\
+Strict with diagnosis: 1, 2, 4 random phones per phone below the base; all 39 phones 0 & \val{c.rand1-base.sd}, \val{c.rand2-base.sd}, \val{c.rand4-base.sd}; \val{o.all.sd} & \val{pred.c5} \\
+Strict with diagnosis: retrieval below the released hypotheses, these above the base and above other learners' errors & \val{c.retr-rel.sd}; \val{c.rel-base.sd}; \val{c.rel-text.sd} & \val{pred.c6} \\
+MCC: 0 for the empty output and all 39 phones; padding lowers the base's & \val{o.empty.mcc}, \val{o.all.mcc.3}; \val{c.rand1-base.mcc}, \val{c.rand4-base.mcc} & \val{pred.c7} \\
+MCC falls with substitutions and deletions, not with insertions & kinds under which it falls: \val{dg.mono.mcc}; insertions 0.4: \val{dg.ins.drop.mcc} & \val{pred.c8} \\
+\bottomrule
+\end{tabular}
+\caption{Expectations and outcomes, with 1000 resamplings as recorded; \val{pred.failed} of \val{pred.n} failed. An expectation is marked held only when its 95\,\% interval supports it too (a standard on the interval alone, recorded with the expectations; it does not ask for the per-speaker signs that ``established'' asks for in the text), and ``point estimate only'' when only the point estimate does (\val{pred.point} here). ``Kinds'': subst., ins., del.\ for the degradations under which a rule falls at every rate with the interval at 0.4 below zero. Two expectations written before these measurements are omitted, because the released file's two printed F1s and our first measurements had already fixed their outcome when they were written: that the released hypotheses lose at least 15 points under the strict rule (they lose \val{rel.loss}), and that the usual and strict rules order differently at least one pair of systems whose usual F1s differ by more than 5 points (the retrieval system and the released hypotheses).}
+\label{tab:predictions}
+\end{table}

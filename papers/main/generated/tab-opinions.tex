@@ -1,0 +1,20 @@
+\begin{tabular}{@{}llllll@{}}
+\toprule
+ & Labels of its & \multicolumn{2}{c}{Alone $-$ base} & \multicolumn{2}{c}{Averaged with the base $-$ base} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Second recognizer & native speech & L2-ARCTIC, held out & Archive learners & L2-ARCTIC, held out & Archive learners \\
+\midrule
+Base fine-tuned on British speech & dictionary & $-$0.039 [$-$0.061, $-$0.015] & $-$0.035 [$-$0.047, $-$0.021] & $-$0.006 [$-$0.016, $+$0.005] & $-$0.005 [$-$0.011, $+$0.002] \\
+\quad with contradictions & dictionary + French-typical c. & $-$0.021 [$-$0.040, $+$0.000] & $-$0.005 [$-$0.017, $+$0.006] & $+$0.004 [$-$0.007, $+$0.015] & \textbf{$+$0.009 [$+$0.003, $+$0.015]} \\
+English encoder, ASR-trained & dictionary + any-sound c. & $-$0.043 [$-$0.083, $-$0.006] & $-$0.024 [$-$0.037, $-$0.010] & $+$0.003 [$-$0.017, $+$0.024] & \textbf{$+$0.012 [$+$0.004, $+$0.019]} \\
+XLS-R 300M (control, British speech) & dictionary & $-$0.037 [$-$0.063, $-$0.004] & $-$0.052 [$-$0.064, $-$0.037] & $+$0.006 [$-$0.008, $+$0.022] & $-$0.005 [$-$0.012, $+$0.003] \\
+XLS-R 300M (control, American speech) & dictionary & $-$0.049 [$-$0.080, $-$0.011] & $-$0.054 [$-$0.071, $-$0.034] & $-$0.002 [$-$0.017, $+$0.017] & $-$0.005 [$-$0.013, $+$0.006] \\
+\midrule
+XLS-R 300M, TIMIT & hand & $+$0.018 [$-$0.011, $+$0.056] & $+$0.007 [$-$0.013, $+$0.021] & \textbf{$+$0.033 [$+$0.015, $+$0.055]} & \textbf{$+$0.026 [$+$0.011, $+$0.034]} \\
+XLS-R 300M, TIMIT, other author & hand & $+$0.023 [$-$0.009, $+$0.065] & $-$0.001 [$-$0.025, $+$0.014] & \textbf{$+$0.036 [$+$0.016, $+$0.062]} & \textbf{$+$0.021 [$+$0.002, $+$0.031]} \\
+HuPER, WavLM large & hand, then corrected & $-$0.009 [$-$0.036, $+$0.025] & $-$0.029 [$-$0.060, $-$0.007] & \textbf{$+$0.018 [$+$0.002, $+$0.037]} & $+$0.011 [$-$0.006, $+$0.024] \\
+\midrule
+XLS-R 300M, TIMIT audio, our run & dictionary & $-$0.052 [$-$0.085, $-$0.007] & $-$0.056 [$-$0.073, $-$0.038] & $-$0.005 [$-$0.023, $+$0.016] & $-$0.005 [$-$0.012, $+$0.003] \\
+XLS-R 300M, TIMIT audio, our run & hand & $+$0.016 [$-$0.003, $+$0.041] & $-$0.003 [$-$0.029, $+$0.019] & \textbf{$+$0.029 [$+$0.016, $+$0.046]} & \textbf{$+$0.019 [$+$0.004, $+$0.032]} \\
+\bottomrule
+\end{tabular}

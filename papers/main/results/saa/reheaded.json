@@ -1,0 +1,141 @@
+{
+ "runs": {
+  "base": "base",
+  "k-head": "k-head-cl11-s0",
+  "k-neutral": "k-neutral-cl11-s0",
+  "reheaded": "k-reheaded-cl11-s0"
+ },
+ "native validation PER (best_val_per)": {
+  "k-head": 0.12653,
+  "k-neutral": 0.06289,
+  "reheaded": 0.06339
+ },
+ "AUC": {
+  "base": {
+   "L2-ARCTIC": [
+    0.7867,
+    0.7355,
+    0.827
+   ],
+   "new learners": [
+    0.7846,
+    0.7617,
+    0.8049
+   ]
+  },
+  "k-head": {
+   "L2-ARCTIC": [
+    0.7769,
+    0.7268,
+    0.818
+   ],
+   "new learners": [
+    0.7797,
+    0.7554,
+    0.7984
+   ]
+  },
+  "k-neutral": {
+   "L2-ARCTIC": [
+    0.7479,
+    0.6972,
+    0.7894
+   ],
+   "new learners": [
+    0.7503,
+    0.7244,
+    0.7746
+   ]
+  },
+  "reheaded": {
+   "L2-ARCTIC": [
+    0.7495,
+    0.6991,
+    0.7902
+   ],
+   "new learners": [
+    0.7523,
+    0.7283,
+    0.7756
+   ]
+  }
+ },
+ "minus": {
+  "reheaded - base": {
+   "L2-ARCTIC": [
+    -0.0371,
+    -0.0482,
+    -0.0262
+   ],
+   "new learners": [
+    -0.0324,
+    -0.044,
+    -0.0206
+   ]
+  },
+  "reheaded - k-head": {
+   "L2-ARCTIC": [
+    -0.0274,
+    -0.0374,
+    -0.0178
+   ],
+   "new learners": [
+    -0.0275,
+    -0.0365,
+    -0.0165
+   ]
+  },
+  "reheaded - k-neutral": {
+   "L2-ARCTIC": [
+    0.0016,
+    0.0,
+    0.0033
+   ],
+   "new learners": [
+    0.0019,
+    -0.0006,
+    0.005
+   ]
+  },
+  "k-head - base": {
+   "L2-ARCTIC": [
+    -0.0098,
+    -0.0155,
+    -0.0042
+   ],
+   "new learners": [
+    -0.0049,
+    -0.011,
+    -0.0003
+   ]
+  },
+  "k-neutral - base": {
+   "L2-ARCTIC": [
+    -0.0388,
+    -0.0501,
+    -0.0275
+   ],
+   "new learners": [
+    -0.0343,
+    -0.0479,
+    -0.0215
+   ]
+  },
+  "k-neutral - k-head": {
+   "L2-ARCTIC": [
+    -0.029,
+    -0.0393,
+    -0.019
+   ],
+   "new learners": [
+    -0.0294,
+    -0.0401,
+    -0.0176
+   ]
+  }
+ },
+ "predictions": {
+  "1. a(reheaded) - a(k-neutral) within +-0.010 on both corpora (point estimates)": true,
+  "2. a(reheaded) - a(k-head) below zero with its interval below zero on L2-ARCTIC": true
+ }
+}

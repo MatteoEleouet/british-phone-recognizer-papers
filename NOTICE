@@ -1,0 +1,28 @@
+Code, result files and lab record of two papers on phone recognition and mispronunciation detection
+Copyright 2026 Mattéo Eleouet
+
+The code of this repository (the .py and .sh files and the Dockerfiles) is licensed under the Apache License,
+Version 2.0; see the file LICENSE.
+
+Other terms apply to the following:
+- Result files computed from a corpus keep the terms of that corpus: those derived from the Speech Accent Archive,
+  CC BY-NC-SA 2.0; those derived from L2-ARCTIC, CC BY-NC 4.0 (among them papers/f1/results/f1-hypotheses.json and
+  its copy in papers/f1/anc/, our recognizers' phone outputs for the L2-ARCTIC test recordings).
+- The bibliography files (*.bib, *.bbl) hold records fetched from doi.org, arxiv.org and the ACL Anthology.
+- The papers are distributed by arXiv under the licence chosen there.
+
+No corpus, recording, annotation, model output or trained weight is included. This work builds on the following
+public data and models, which are not redistributed here:
+- Speech Accent Archive: CC BY-NC-SA 2.0
+- L2-ARCTIC: CC BY-NC 4.0
+- OpenSLR 83 (UK and Ireland English dialect speech data set): CC BY-SA 4.0
+- VCTK 0.92: CC BY 4.0
+- speechocean762: CC BY 4.0
+- LibriSpeech and Multilingual LibriSpeech: CC BY 4.0
+- TIMIT: Garofolo, J. S., Lamel, L. F., Fisher, W. M., Fiscus, J. G., Pallett, D. S., Dahlgren, N. L. (1993).
+  DARPA TIMIT acoustic-phonetic continuous speech corpus.
+- Base model facebook/wav2vec2-xlsr-53-espeak-cv-ft: Apache License 2.0. The other public models used are listed,
+  with their licences, in the papers' appendices.
+
+The software the scripts install (PyTorch, Transformers, ONNX Runtime, eSpeak NG and the others named in the
+Dockerfiles) keeps its own licence and is not included.

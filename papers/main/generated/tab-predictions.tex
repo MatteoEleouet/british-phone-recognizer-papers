@@ -1,0 +1,38 @@
+\begin{tabular}{@{}p{7.9cm}lll@{}}
+\toprule
+Prediction written before the runs & Corpus & Difference in AUC, or AUC & Outcome \\
+\midrule
+Adaptation with dictionary labels lowers detection & Archive contrasts & $-$0.037 [$-$0.082, $+$0.011] & \textbf{not held} \\
+ & L2-ARCTIC & $-$0.039 [$-$0.050, $-$0.028] & held \\
+French-typical contradictions detect better than neutral splices & Archive & $+$0.024 [$+$0.004, $+$0.045] & held \\
+ & Archive contrasts & $+$0.037 [$+$0.004, $+$0.073] & held \\
+ & L2-ARCTIC & $+$0.020 [$+$0.013, $+$0.028] & held \\
+Any-sound contradictions detect better than neutral splices & Archive & $+$0.014 [$-$0.002, $+$0.031] & \textbf{not held} \\
+ & L2-ARCTIC & $+$0.018 [$+$0.012, $+$0.024] & held \\
+Any-sound beat French-typical for learners of other first languages & L2-ARCTIC & $-$0.002 [$-$0.009, $+$0.005] & \textbf{not held} \\
+More hours without contradictions do not raise detection (slope per doubling) & Archive contrasts & $+$0.003 [$-$0.003, $+$0.010] & held \\
+ & L2-ARCTIC & $+$0.002 [$+$0.001, $+$0.004] & \textbf{not held} \\
+More hours with contradictions raise it (slope per doubling) & Archive contrasts & $-$0.000 [$-$0.006, $+$0.006] & \textbf{not held} \\
+ & L2-ARCTIC & $+$0.001 [$-$0.001, $+$0.002] & \textbf{not held} \\
+\midrule
+Adaptation without any splice lowers detection & L2-ARCTIC & $-$0.042 [$-$0.053, $-$0.030] & held \\
+Neutral splices and no splice differ by less than 0.01 (point estimate) & L2-ARCTIC & $+$0.003 [$-$0.001, $+$0.007] & held \\
+The loss is there with only 0.5\,s of speech in view & L2-ARCTIC & $-$0.019 [$-$0.034, $-$0.003] & held \\
+The loss is there with the segmentation-free score & L2-ARCTIC & $-$0.040 [$-$0.053, $-$0.026] & held \\
+\quad and it is smaller than with the ratio (change of the loss) & L2-ARCTIC & $-$0.001 [$-$0.013, $+$0.011] & \textbf{not held} \\
+Training all layers loses more than the output layer alone & L2-ARCTIC & $-$0.029 [$-$0.039, $-$0.019] & held \\
+\midrule
+Detection rises with the share of contradictions: 25\,\% in half of the audio & development & $+$0.002 [$-$0.007, $+$0.011] & \textbf{not held} \\
+\quad 25\,\% in nine tenths of the audio & development & $+$0.000 [$-$0.008, $+$0.008] & \textbf{not held} \\
+An encoder trained for ASR beats the same encoder without that training & development & $+$0.027 [$+$0.010, $+$0.045] & held \\
+The recipe chosen on the development corpus beats the base & Archive & $-$0.010 [$-$0.056, $+$0.037] & \textbf{not held} \\
+ & L2-ARCTIC & $-$0.046 [$-$0.064, $-$0.029] & \textbf{not held} \\
+\midrule
+Human labels of learners alone (2.6\,h) beat the base & Archive & $-$0.001 [$-$0.032, $+$0.025] & \textbf{not held} \\
+More human labels (7.4\,h) beat the base & Archive & $-$0.023 [$-$0.063, $+$0.009] & \textbf{not held} \\
+Retrieval from unannotated native speech beats the base & Archive contrasts & $-$0.073 [$-$0.131, $-$0.021]$^\dagger$ & \textbf{not held} \\
+A TTS model judges single consonants as well as the base & Archive contrasts & AUC 0.582, base 0.850 & \textbf{not held} \\
+Averaging two recognizers frame by frame beats the base & Archive & $-$0.006 [$-$0.040, $+$0.037] & \textbf{not held} \\
+Measured voice onset time agrees with transcribed aspiration & Archive, 7 words & AUC 0.542 [0.489, 0.597] & \textbf{not held} \\
+\bottomrule
+\end{tabular}

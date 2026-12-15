@@ -1,0 +1,383 @@
+{
+ "protocol": "METHODOLOGY.md §4.81, one reading",
+ "arms": {
+  "base": [
+   "base"
+  ],
+  "dictionary labels": [
+   "k-neutral-cl11-s0",
+   "k-neutral-cl11-s1",
+   "k-neutral-cl11-s2"
+  ],
+  "contradictions": [
+   "k-synth-cl11-s0",
+   "k-synth-cl11-s1",
+   "k-synth-cl11-s2"
+  ],
+  "TIMIT, dictionary labels": [
+   "k-timitdict-s0",
+   "k-timitdict-s1"
+  ],
+  "TIMIT, hand labels": [
+   "k-timithand-s0",
+   "k-timithand-s1"
+  ]
+ },
+ "972 learners": {
+  "learners": 972,
+  "errors": {
+   "word-forming": 6607,
+   "non-word": 16962
+  },
+  "share where it writes the dictionary phone": {
+   "base": {
+    "word-forming": [
+     0.55638,
+     0.538711,
+     0.575399
+    ],
+    "non-word": [
+     0.444464,
+     0.432373,
+     0.457535
+    ]
+   },
+   "dictionary labels": {
+    "word-forming": [
+     0.675042,
+     0.65947,
+     0.691002
+    ],
+    "non-word": [
+     0.620839,
+     0.608149,
+     0.633577
+    ]
+   },
+   "contradictions": {
+    "word-forming": [
+     0.562282,
+     0.545695,
+     0.57974
+    ],
+    "non-word": [
+     0.567347,
+     0.555072,
+     0.580576
+    ]
+   },
+   "TIMIT, dictionary labels": {
+    "word-forming": [
+     0.661722,
+     0.646397,
+     0.678192
+    ],
+    "non-word": [
+     0.661921,
+     0.648699,
+     0.676306
+    ]
+   },
+   "TIMIT, hand labels": {
+    "word-forming": [
+     0.523611,
+     0.506697,
+     0.540816
+    ],
+    "non-word": [
+     0.498821,
+     0.48654,
+     0.512693
+    ]
+   }
+  },
+  "delta (recognizer - base)": {
+   "dictionary labels": {
+    "word-forming": [
+     0.118662,
+     0.106823,
+     0.130127
+    ],
+    "non-word": [
+     0.176375,
+     0.168713,
+     0.184189
+    ],
+    "non-word - word-forming": [
+     0.057713,
+     0.045759,
+     0.070376
+    ]
+   },
+   "contradictions": {
+    "word-forming": [
+     0.005903,
+     -0.003775,
+     0.015823
+    ],
+    "non-word": [
+     0.122883,
+     0.115846,
+     0.130432
+    ],
+    "non-word - word-forming": [
+     0.11698,
+     0.105358,
+     0.12915
+    ]
+   },
+   "TIMIT, dictionary labels": {
+    "word-forming": [
+     0.105343,
+     0.094757,
+     0.115781
+    ],
+    "non-word": [
+     0.217457,
+     0.209075,
+     0.22589
+    ],
+    "non-word - word-forming": [
+     0.112114,
+     0.099464,
+     0.124901
+    ]
+   },
+   "TIMIT, hand labels": {
+    "word-forming": [
+     -0.032768,
+     -0.042576,
+     -0.02299
+    ],
+    "non-word": [
+     0.054357,
+     0.04637,
+     0.062855
+    ],
+    "non-word - word-forming": [
+     0.087125,
+     0.076155,
+     0.098893
+    ]
+   }
+  }
+ },
+ "L2-ARCTIC (24)": {
+  "learners": 24,
+  "errors": {
+   "word-forming": 2266,
+   "non-word": 2755
+  },
+  "share where it writes the dictionary phone": {
+   "base": {
+    "word-forming": [
+     0.692851,
+     0.611348,
+     0.780186
+    ],
+    "non-word": [
+     0.552087,
+     0.475743,
+     0.644123
+    ]
+   },
+   "dictionary labels": {
+    "word-forming": [
+     0.753016,
+     0.683161,
+     0.822672
+    ],
+    "non-word": [
+     0.643436,
+     0.568305,
+     0.733368
+    ]
+   },
+   "TIMIT, dictionary labels": {
+    "word-forming": [
+     0.767432,
+     0.701122,
+     0.833101
+    ],
+    "non-word": [
+     0.647731,
+     0.577891,
+     0.729698
+    ]
+   },
+   "TIMIT, hand labels": {
+    "word-forming": [
+     0.669903,
+     0.592035,
+     0.752099
+    ],
+    "non-word": [
+     0.492922,
+     0.42034,
+     0.580488
+    ]
+   }
+  },
+  "delta (recognizer - base)": {
+   "dictionary labels": {
+    "word-forming": [
+     0.060165,
+     0.028292,
+     0.091136
+    ],
+    "non-word": [
+     0.091349,
+     0.078647,
+     0.103615
+    ],
+    "non-word - word-forming": [
+     0.031184,
+     -0.000279,
+     0.06271
+    ]
+   },
+   "TIMIT, dictionary labels": {
+    "word-forming": [
+     0.074581,
+     0.040459,
+     0.107201
+    ],
+    "non-word": [
+     0.095644,
+     0.076472,
+     0.111711
+    ],
+    "non-word - word-forming": [
+     0.021064,
+     -0.012076,
+     0.052427
+    ]
+   },
+   "TIMIT, hand labels": {
+    "word-forming": [
+     -0.022948,
+     -0.053754,
+     0.006077
+    ],
+    "non-word": [
+     -0.059165,
+     -0.073489,
+     -0.047676
+    ],
+    "non-word - word-forming": [
+     -0.036217,
+     -0.062961,
+     -0.01
+    ]
+   }
+  }
+ },
+ "L2-ARCTIC substitutions without a lexicon word (not classed)": 51,
+ "not done": {
+  "L2-ARCTIC, contradictions": "no outputs of k-synth-cl11-s1, k-synth-cl11-s2 on L2-ARCTIC; the arm pools three seeds and is not read with fewer",
+  "SynthAnglish, contradictions": "no outputs of k-synth-cl11-s1, k-synth-cl11-s2 on SynthAnglish",
+  "SynthAnglish, TIMIT, dictionary labels": "no outputs of k-timitdict-s0, k-timitdict-s1 on SynthAnglish",
+  "SynthAnglish, TIMIT, hand labels": "no outputs of k-timithand-s0, k-timithand-s1 on SynthAnglish"
+ },
+ "post hoc: non-word - word-forming within canonical-heard pairs": {
+  "note": "post hoc, asked after §4.81's numbers were known; descriptive, not a prediction",
+  "972 learners, dictionary labels": {
+   "pairs (in both classes)": 110,
+   "errors in those pairs": {
+    "word-forming": 5335,
+    "non-word": 9578
+   },
+   "errors outside those pairs": 8656,
+   "weights": "each pair by its number of errors, both classes, in each draw",
+   "base share, word-forming": [
+    0.546983,
+    0.527661,
+    0.57188
+   ],
+   "base share, non-word": [
+    0.477251,
+    0.458946,
+    0.500743
+   ],
+   "delta, word-forming": [
+    0.128891,
+    0.111056,
+    0.143074
+   ],
+   "delta, non-word": [
+    0.164224,
+    0.154601,
+    0.177378
+   ],
+   "delta, non-word - word-forming": [
+    0.035333,
+    0.020515,
+    0.056593
+   ]
+  }
+ },
+ "SynthAnglish traps (counts only)": {
+  "pairs": {
+   "context": 28,
+   "neutral": 28
+  },
+  "recognizers": {
+   "base": {
+    "context": {
+     "changes": 28,
+     "expected phone written (per run)": {
+      "base": 6
+     },
+     "share": 0.2143
+    },
+    "neutral": {
+     "changes": 28,
+     "expected phone written (per run)": {
+      "base": 1
+     },
+     "share": 0.0357
+    }
+   },
+   "dictionary labels": {
+    "context": {
+     "changes": 28,
+     "expected phone written (per run)": {
+      "k-neutral-cl11-s0": 11,
+      "k-neutral-cl11-s1": 11,
+      "k-neutral-cl11-s2": 11
+     },
+     "share": 0.3929
+    },
+    "neutral": {
+     "changes": 28,
+     "expected phone written (per run)": {
+      "k-neutral-cl11-s0": 2,
+      "k-neutral-cl11-s1": 2,
+      "k-neutral-cl11-s2": 2
+     },
+     "share": 0.0714
+    }
+   }
+  }
+ },
+ "predictions": {
+  "1": {
+   "as written": "On the 972 learners, Δ(dictionary labels) is larger for non-word errors than for word-forming ones: the difference of the two Δ above zero with its interval above zero.",
+   "word-forming errors": 6607,
+   "difference [point, low, high]": [
+    0.057713,
+    0.045759,
+    0.070376
+   ],
+   "verdict": "holds"
+  },
+  "2": {
+   "as written": "On SynthAnglish, the dictionary-label recognizer writes the expected phone more often in `context` traps than in `neutral` ones, by more than the base does (counts, point estimates).",
+   "context - neutral": {
+    "dictionary labels": 0.3215,
+    "base": 0.1786
+   },
+   "verdict": "holds"
+  }
+ }
+}

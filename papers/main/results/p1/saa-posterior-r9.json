@@ -1,0 +1,254 @@
+{
+ "speakers": 43,
+ "units": 219,
+ "reliable_units": 181,
+ "contrast_units": 39,
+ "reliable": {
+  "base-broad": {
+   "gop_pooled": 0.8143,
+   "gop_per_speaker": 0.7827,
+   "gop_phone_stratified": 0.7799,
+   "lpr_pooled": 0.8263,
+   "lpr_per_speaker": 0.7962,
+   "lpr_phone_stratified": 0.7872
+  },
+  "kb-fused": {
+   "gop_pooled": 0.8103,
+   "gop_per_speaker": 0.7924,
+   "gop_phone_stratified": 0.7775,
+   "gop_pooled_diff": [
+    -0.0174,
+    -0.0042,
+    0.0108
+   ],
+   "gop_per_speaker_diff": [
+    -0.0087,
+    0.0091,
+    0.0288
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0196,
+    -0.0027,
+    0.0174
+   ],
+   "lpr_pooled": 0.8107,
+   "lpr_per_speaker": 0.7932,
+   "lpr_phone_stratified": 0.7785,
+   "lpr_pooled_diff": [
+    -0.0274,
+    -0.0158,
+    -0.0024
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0203,
+    -0.0038,
+    0.0146
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0266,
+    -0.0089,
+    0.0106
+   ]
+  },
+  "koel+base-broad": {
+   "gop_pooled": 0.8337,
+   "gop_per_speaker": 0.8157,
+   "gop_phone_stratified": 0.8004,
+   "gop_pooled_diff": [
+    0.0091,
+    0.0192,
+    0.0318
+   ],
+   "gop_per_speaker_diff": [
+    0.0208,
+    0.0327,
+    0.0453
+   ],
+   "gop_phone_stratified_diff": [
+    0.0047,
+    0.0205,
+    0.0378
+   ],
+   "lpr_pooled": 0.8592,
+   "lpr_per_speaker": 0.8501,
+   "lpr_phone_stratified": 0.8163,
+   "lpr_pooled_diff": [
+    0.0218,
+    0.0328,
+    0.0464
+   ],
+   "lpr_per_speaker_diff": [
+    0.0366,
+    0.0532,
+    0.0706
+   ],
+   "lpr_phone_stratified_diff": [
+    0.0162,
+    0.0294,
+    0.0436
+   ]
+  },
+  "koel": {
+   "gop_pooled": 0.8426,
+   "gop_per_speaker": 0.8356,
+   "gop_phone_stratified": 0.8051,
+   "gop_pooled_diff": [
+    0.0076,
+    0.0279,
+    0.0515
+   ],
+   "gop_per_speaker_diff": [
+    0.0264,
+    0.0522,
+    0.0778
+   ],
+   "gop_phone_stratified_diff": [
+    0.0022,
+    0.0258,
+    0.05
+   ],
+   "lpr_pooled": 0.8446,
+   "lpr_per_speaker": 0.8374,
+   "lpr_phone_stratified": 0.8061,
+   "lpr_pooled_diff": [
+    0.0007,
+    0.0183,
+    0.0373
+   ],
+   "lpr_per_speaker_diff": [
+    0.017,
+    0.0405,
+    0.0647
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0021,
+    0.019,
+    0.0399
+   ]
+  }
+ },
+ "contrast": {
+  "base-broad": {
+   "gop_pooled": 0.7921,
+   "gop_per_speaker": 0.7194,
+   "gop_phone_stratified": 0.8544,
+   "lpr_pooled": 0.8243,
+   "lpr_per_speaker": 0.767,
+   "lpr_phone_stratified": 0.8586
+  },
+  "kb-fused": {
+   "gop_pooled": 0.8484,
+   "gop_per_speaker": 0.8056,
+   "gop_phone_stratified": 0.8356,
+   "gop_pooled_diff": [
+    0.0322,
+    0.0564,
+    0.0842
+   ],
+   "gop_per_speaker_diff": [
+    0.0556,
+    0.0854,
+    0.1181
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0421,
+    -0.0188,
+    0.0016
+   ],
+   "lpr_pooled": 0.8528,
+   "lpr_per_speaker": 0.8144,
+   "lpr_phone_stratified": 0.8386,
+   "lpr_pooled_diff": [
+    0.01,
+    0.0286,
+    0.0491
+   ],
+   "lpr_per_speaker_diff": [
+    0.0199,
+    0.047,
+    0.0732
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0409,
+    -0.0197,
+    -0.0016
+   ]
+  },
+  "koel+base-broad": {
+   "gop_pooled": 0.8492,
+   "gop_per_speaker": 0.8012,
+   "gop_phone_stratified": 0.8523,
+   "gop_pooled_diff": [
+    0.0404,
+    0.057,
+    0.0777
+   ],
+   "gop_per_speaker_diff": [
+    0.0606,
+    0.081,
+    0.1051
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0218,
+    -0.0018,
+    0.0153
+   ],
+   "lpr_pooled": 0.8832,
+   "lpr_per_speaker": 0.8528,
+   "lpr_phone_stratified": 0.8626,
+   "lpr_pooled_diff": [
+    0.0434,
+    0.0588,
+    0.0776
+   ],
+   "lpr_per_speaker_diff": [
+    0.0656,
+    0.0853,
+    0.1067
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0122,
+    0.0044,
+    0.0202
+   ]
+  },
+  "koel": {
+   "gop_pooled": 0.8775,
+   "gop_per_speaker": 0.8538,
+   "gop_phone_stratified": 0.8361,
+   "gop_pooled_diff": [
+    0.0545,
+    0.0853,
+    0.1217
+   ],
+   "gop_per_speaker_diff": [
+    0.0945,
+    0.1329,
+    0.1766
+   ],
+   "gop_phone_stratified_diff": [
+    -0.0462,
+    -0.0179,
+    0.0085
+   ],
+   "lpr_pooled": 0.8784,
+   "lpr_per_speaker": 0.8584,
+   "lpr_phone_stratified": 0.8357,
+   "lpr_pooled_diff": [
+    0.031,
+    0.0539,
+    0.0811
+   ],
+   "lpr_per_speaker_diff": [
+    0.0581,
+    0.09,
+    0.1265
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0514,
+    -0.0224,
+    0.0036
+   ]
+  }
+ }
+}

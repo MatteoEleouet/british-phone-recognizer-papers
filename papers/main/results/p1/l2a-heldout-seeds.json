@@ -1,0 +1,539 @@
+{
+ "positions": 14730,
+ "errors": 2635,
+ "speakers": 6,
+ "common_utterances": 781,
+ "models": {
+  "base": {
+   "gop_pooled": 0.7917,
+   "gop_per_speaker": 0.7691,
+   "gop_phone_stratified": 0.7856,
+   "by_l1_gop": {
+    "arabic": 0.8674,
+    "hindi": 0.6924,
+    "korean": 0.6049,
+    "mandarin": 0.7548,
+    "spanish": 0.8118,
+    "vietnamese": 0.8834
+   },
+   "lpr_pooled": 0.8051,
+   "lpr_per_speaker": 0.7854,
+   "lpr_phone_stratified": 0.7902,
+   "by_l1_lpr": {
+    "arabic": 0.8743,
+    "hindi": 0.7034,
+    "korean": 0.6434,
+    "mandarin": 0.7783,
+    "spanish": 0.8248,
+    "vietnamese": 0.8884
+   }
+  },
+  "f1-lpft": {
+   "gop_pooled": 0.7387,
+   "gop_per_speaker": 0.7168,
+   "gop_phone_stratified": 0.7439,
+   "by_l1_gop": {
+    "arabic": 0.7861,
+    "hindi": 0.6277,
+    "korean": 0.5814,
+    "mandarin": 0.7201,
+    "spanish": 0.7455,
+    "vietnamese": 0.8398
+   },
+   "lpr_pooled": 0.7452,
+   "lpr_per_speaker": 0.723,
+   "lpr_phone_stratified": 0.7502,
+   "by_l1_lpr": {
+    "arabic": 0.7945,
+    "hindi": 0.635,
+    "korean": 0.5839,
+    "mandarin": 0.7277,
+    "spanish": 0.7513,
+    "vietnamese": 0.8454
+   },
+   "lpr_pooled_diff": [
+    -0.0745,
+    -0.0599,
+    -0.0478
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0722,
+    -0.0627,
+    -0.0521
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0596,
+    -0.0409,
+    -0.0201
+   ]
+  },
+  "f1-lpft-s1": {
+   "gop_pooled": 0.7448,
+   "gop_per_speaker": 0.7232,
+   "gop_phone_stratified": 0.7468,
+   "by_l1_gop": {
+    "arabic": 0.7897,
+    "hindi": 0.6378,
+    "korean": 0.5916,
+    "mandarin": 0.7265,
+    "spanish": 0.7503,
+    "vietnamese": 0.8429
+   },
+   "lpr_pooled": 0.7492,
+   "lpr_per_speaker": 0.727,
+   "lpr_phone_stratified": 0.752,
+   "by_l1_lpr": {
+    "arabic": 0.7942,
+    "hindi": 0.6434,
+    "korean": 0.5915,
+    "mandarin": 0.7318,
+    "spanish": 0.7538,
+    "vietnamese": 0.8471
+   },
+   "lpr_pooled_diff": [
+    -0.0702,
+    -0.0559,
+    -0.0447
+   ],
+   "lpr_per_speaker_diff": [
+    -0.069,
+    -0.0585,
+    -0.0479
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0563,
+    -0.0389,
+    -0.0204
+   ]
+  },
+  "f1-lpft-s2": {
+   "gop_pooled": 0.7415,
+   "gop_per_speaker": 0.719,
+   "gop_phone_stratified": 0.7467,
+   "by_l1_gop": {
+    "arabic": 0.7845,
+    "hindi": 0.635,
+    "korean": 0.5788,
+    "mandarin": 0.7261,
+    "spanish": 0.7485,
+    "vietnamese": 0.8409
+   },
+   "lpr_pooled": 0.7461,
+   "lpr_per_speaker": 0.7229,
+   "lpr_phone_stratified": 0.7514,
+   "by_l1_lpr": {
+    "arabic": 0.7898,
+    "hindi": 0.6402,
+    "korean": 0.5787,
+    "mandarin": 0.7308,
+    "spanish": 0.7517,
+    "vietnamese": 0.846
+   },
+   "lpr_pooled_diff": [
+    -0.0745,
+    -0.059,
+    -0.0475
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0738,
+    -0.0628,
+    -0.0511
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0576,
+    -0.0395,
+    -0.0204
+   ]
+  },
+  "r5-lpft-l2a": {
+   "gop_pooled": 0.8528,
+   "gop_per_speaker": 0.8496,
+   "gop_phone_stratified": 0.7836,
+   "by_l1_gop": {
+    "arabic": 0.8641,
+    "hindi": 0.7431,
+    "korean": 0.85,
+    "mandarin": 0.8829,
+    "spanish": 0.8501,
+    "vietnamese": 0.9075
+   },
+   "lpr_pooled": 0.8583,
+   "lpr_per_speaker": 0.856,
+   "lpr_phone_stratified": 0.7896,
+   "by_l1_lpr": {
+    "arabic": 0.8762,
+    "hindi": 0.7498,
+    "korean": 0.8601,
+    "mandarin": 0.8893,
+    "spanish": 0.8513,
+    "vietnamese": 0.9093
+   },
+   "lpr_pooled_diff": [
+    0.0171,
+    0.0532,
+    0.1079
+   ],
+   "lpr_per_speaker_diff": [
+    0.0198,
+    0.0674,
+    0.1348
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0235,
+    -0.0006,
+    0.0187
+   ]
+  },
+  "r5-lpft-l2a-s1": {
+   "gop_pooled": 0.8541,
+   "gop_per_speaker": 0.8512,
+   "gop_phone_stratified": 0.7856,
+   "by_l1_gop": {
+    "arabic": 0.8653,
+    "hindi": 0.7473,
+    "korean": 0.8517,
+    "mandarin": 0.8835,
+    "spanish": 0.8525,
+    "vietnamese": 0.9071
+   },
+   "lpr_pooled": 0.8591,
+   "lpr_per_speaker": 0.8571,
+   "lpr_phone_stratified": 0.7911,
+   "by_l1_lpr": {
+    "arabic": 0.8775,
+    "hindi": 0.7531,
+    "korean": 0.8607,
+    "mandarin": 0.8895,
+    "spanish": 0.8526,
+    "vietnamese": 0.909
+   },
+   "lpr_pooled_diff": [
+    0.0178,
+    0.054,
+    0.1092
+   ],
+   "lpr_per_speaker_diff": [
+    0.0209,
+    0.0691,
+    0.1352
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0205,
+    0.0009,
+    0.0197
+   ]
+  },
+  "r5-lpft-l2a-s2": {
+   "gop_pooled": 0.8553,
+   "gop_per_speaker": 0.8526,
+   "gop_phone_stratified": 0.7859,
+   "by_l1_gop": {
+    "arabic": 0.8701,
+    "hindi": 0.7487,
+    "korean": 0.8513,
+    "mandarin": 0.8862,
+    "spanish": 0.8518,
+    "vietnamese": 0.9077
+   },
+   "lpr_pooled": 0.8595,
+   "lpr_per_speaker": 0.8575,
+   "lpr_phone_stratified": 0.7911,
+   "by_l1_lpr": {
+    "arabic": 0.8786,
+    "hindi": 0.7543,
+    "korean": 0.8595,
+    "mandarin": 0.8908,
+    "spanish": 0.8525,
+    "vietnamese": 0.9091
+   },
+   "lpr_pooled_diff": [
+    0.0181,
+    0.0544,
+    0.1092
+   ],
+   "lpr_per_speaker_diff": [
+    0.0215,
+    0.0694,
+    0.1349
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0203,
+    0.0009,
+    0.0197
+   ]
+  },
+  "base-broad": {
+   "gop_pooled": 0.7917,
+   "gop_per_speaker": 0.7691,
+   "gop_phone_stratified": 0.7858,
+   "by_l1_gop": {
+    "arabic": 0.8674,
+    "hindi": 0.6916,
+    "korean": 0.6073,
+    "mandarin": 0.7556,
+    "spanish": 0.8079,
+    "vietnamese": 0.8851
+   },
+   "lpr_pooled": 0.8048,
+   "lpr_per_speaker": 0.785,
+   "lpr_phone_stratified": 0.7902,
+   "by_l1_lpr": {
+    "arabic": 0.8747,
+    "hindi": 0.7026,
+    "korean": 0.6435,
+    "mandarin": 0.7784,
+    "spanish": 0.8205,
+    "vietnamese": 0.8901
+   },
+   "lpr_pooled_diff": [
+    -0.0023,
+    -0.0003,
+    0.001
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0022,
+    -0.0004,
+    0.0008
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0021,
+    -0.0,
+    0.0016
+   ]
+  },
+  "f1-lpft-broad": {
+   "gop_pooled": 0.7388,
+   "gop_per_speaker": 0.7168,
+   "gop_phone_stratified": 0.744,
+   "by_l1_gop": {
+    "arabic": 0.7861,
+    "hindi": 0.6277,
+    "korean": 0.5815,
+    "mandarin": 0.7202,
+    "spanish": 0.7455,
+    "vietnamese": 0.8398
+   },
+   "lpr_pooled": 0.7452,
+   "lpr_per_speaker": 0.723,
+   "lpr_phone_stratified": 0.7502,
+   "by_l1_lpr": {
+    "arabic": 0.7946,
+    "hindi": 0.635,
+    "korean": 0.5839,
+    "mandarin": 0.7277,
+    "spanish": 0.7513,
+    "vietnamese": 0.8454
+   },
+   "lpr_pooled_diff": [
+    -0.0744,
+    -0.0599,
+    -0.0478
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0721,
+    -0.0626,
+    -0.0521
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0596,
+    -0.0408,
+    -0.0201
+   ]
+  },
+  "f1-lpft-s1-broad": {
+   "gop_pooled": 0.7448,
+   "gop_per_speaker": 0.7232,
+   "gop_phone_stratified": 0.7467,
+   "by_l1_gop": {
+    "arabic": 0.7897,
+    "hindi": 0.6379,
+    "korean": 0.5918,
+    "mandarin": 0.7265,
+    "spanish": 0.7503,
+    "vietnamese": 0.8429
+   },
+   "lpr_pooled": 0.7492,
+   "lpr_per_speaker": 0.727,
+   "lpr_phone_stratified": 0.752,
+   "by_l1_lpr": {
+    "arabic": 0.7943,
+    "hindi": 0.6435,
+    "korean": 0.5914,
+    "mandarin": 0.7318,
+    "spanish": 0.7538,
+    "vietnamese": 0.847
+   },
+   "lpr_pooled_diff": [
+    -0.0701,
+    -0.0559,
+    -0.0447
+   ],
+   "lpr_per_speaker_diff": [
+    -0.069,
+    -0.0585,
+    -0.048
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0563,
+    -0.039,
+    -0.0205
+   ]
+  },
+  "f1-lpft-s2-broad": {
+   "gop_pooled": 0.7416,
+   "gop_per_speaker": 0.719,
+   "gop_phone_stratified": 0.7467,
+   "by_l1_gop": {
+    "arabic": 0.7845,
+    "hindi": 0.635,
+    "korean": 0.579,
+    "mandarin": 0.7261,
+    "spanish": 0.7486,
+    "vietnamese": 0.8409
+   },
+   "lpr_pooled": 0.7462,
+   "lpr_per_speaker": 0.7229,
+   "lpr_phone_stratified": 0.7514,
+   "by_l1_lpr": {
+    "arabic": 0.7899,
+    "hindi": 0.6402,
+    "korean": 0.5787,
+    "mandarin": 0.7308,
+    "spanish": 0.7518,
+    "vietnamese": 0.846
+   },
+   "lpr_pooled_diff": [
+    -0.0745,
+    -0.0589,
+    -0.0475
+   ],
+   "lpr_per_speaker_diff": [
+    -0.0738,
+    -0.0628,
+    -0.0511
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0576,
+    -0.0395,
+    -0.0204
+   ]
+  },
+  "r5-lpft-l2a-broad": {
+   "gop_pooled": 0.8527,
+   "gop_per_speaker": 0.8495,
+   "gop_phone_stratified": 0.7836,
+   "by_l1_gop": {
+    "arabic": 0.864,
+    "hindi": 0.7431,
+    "korean": 0.85,
+    "mandarin": 0.8829,
+    "spanish": 0.8498,
+    "vietnamese": 0.9073
+   },
+   "lpr_pooled": 0.8582,
+   "lpr_per_speaker": 0.8559,
+   "lpr_phone_stratified": 0.7895,
+   "by_l1_lpr": {
+    "arabic": 0.8761,
+    "hindi": 0.7498,
+    "korean": 0.8601,
+    "mandarin": 0.8894,
+    "spanish": 0.851,
+    "vietnamese": 0.9092
+   },
+   "lpr_pooled_diff": [
+    0.017,
+    0.0531,
+    0.1079
+   ],
+   "lpr_per_speaker_diff": [
+    0.0197,
+    0.0673,
+    0.1347
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0236,
+    -0.0007,
+    0.0187
+   ]
+  },
+  "r5-lpft-l2a-s1-broad": {
+   "gop_pooled": 0.854,
+   "gop_per_speaker": 0.8511,
+   "gop_phone_stratified": 0.7856,
+   "by_l1_gop": {
+    "arabic": 0.8653,
+    "hindi": 0.7473,
+    "korean": 0.8518,
+    "mandarin": 0.883,
+    "spanish": 0.8522,
+    "vietnamese": 0.907
+   },
+   "lpr_pooled": 0.859,
+   "lpr_per_speaker": 0.857,
+   "lpr_phone_stratified": 0.7911,
+   "by_l1_lpr": {
+    "arabic": 0.8775,
+    "hindi": 0.7531,
+    "korean": 0.8608,
+    "mandarin": 0.889,
+    "spanish": 0.8524,
+    "vietnamese": 0.9089
+   },
+   "lpr_pooled_diff": [
+    0.0177,
+    0.0539,
+    0.1091
+   ],
+   "lpr_per_speaker_diff": [
+    0.0208,
+    0.0688,
+    0.1352
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0205,
+    0.0008,
+    0.0196
+   ]
+  },
+  "r5-lpft-l2a-s2-broad": {
+   "gop_pooled": 0.8553,
+   "gop_per_speaker": 0.8526,
+   "gop_phone_stratified": 0.786,
+   "by_l1_gop": {
+    "arabic": 0.8701,
+    "hindi": 0.7487,
+    "korean": 0.8513,
+    "mandarin": 0.8862,
+    "spanish": 0.8518,
+    "vietnamese": 0.9076
+   },
+   "lpr_pooled": 0.8595,
+   "lpr_per_speaker": 0.8575,
+   "lpr_phone_stratified": 0.7911,
+   "by_l1_lpr": {
+    "arabic": 0.8786,
+    "hindi": 0.7543,
+    "korean": 0.8595,
+    "mandarin": 0.8908,
+    "spanish": 0.8525,
+    "vietnamese": 0.9091
+   },
+   "lpr_pooled_diff": [
+    0.0181,
+    0.0544,
+    0.1092
+   ],
+   "lpr_per_speaker_diff": [
+    0.0215,
+    0.0694,
+    0.1349
+   ],
+   "lpr_phone_stratified_diff": [
+    -0.0203,
+    0.0009,
+    0.0198
+   ]
+  }
+ }
+}

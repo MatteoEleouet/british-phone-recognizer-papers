@@ -1,0 +1,20 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Usual rule} & \multicolumn{3}{c}{Strict rule} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Output & Precision & Recall & F1 & Precision & Recall & F1 \\
+\midrule
+Released hypotheses & \val{o.rel.usual.p} & \val{o.rel.usual.r} & \val{o.rel.usual} & \val{o.rel.strict.p} & \val{o.rel.strict.r} & \val{o.rel.strict} \\
+Retrieval, re-implemented & \val{o.retr.usual.p} & \val{o.retr.usual.r} & \val{o.retr.usual} & \val{o.retr.strict.p} & \val{o.retr.strict.r} & \val{o.retr.strict} \\
+Koel Labs (not ranked) & \val{o.koel.usual.p} & \val{o.koel.usual.r} & \val{o.koel.usual} & \val{o.koel.strict.p} & \val{o.koel.strict.r} & \val{o.koel.strict} \\
+Base recognizer & \val{o.base.usual.p} & \val{o.base.usual.r} & \val{o.base.usual} & \val{o.base.strict.p} & \val{o.base.strict.r} & \val{o.base.strict} \\
+TIMIT recognizer A & \val{o.tx.usual.p} & \val{o.tx.usual.r} & \val{o.tx.usual} & \val{o.tx.strict.p} & \val{o.tx.strict.r} & \val{o.tx.strict} \\
+TIMIT recognizer B & \val{o.txb.usual.p} & \val{o.txb.usual.r} & \val{o.txb.usual} & \val{o.txb.strict.p} & \val{o.txb.strict.r} & \val{o.txb.strict} \\
+HuPER & \val{o.hup.usual.p} & \val{o.hup.usual.r} & \val{o.hup.usual} & \val{o.hup.strict.p} & \val{o.hup.strict.r} & \val{o.hup.strict} \\
+Other learners' errors & \val{o.text.usual.p} & \val{o.text.usual.r} & \val{o.text.usual} & \val{o.text.strict.p} & \val{o.text.strict.r} & \val{o.text.strict} \\
+Phone prior & \val{o.prior.usual.p} & \val{o.prior.usual.r} & \val{o.prior.usual} & \val{o.prior.strict.p} & \val{o.prior.strict.r} & \val{o.prior.strict} \\
+Base, 1 random phone added & \val{o.rand1.usual.p} & \val{o.rand1.usual.r} & \val{o.rand1.usual} & \val{o.rand1.strict.p} & \val{o.rand1.strict.r} & \val{o.rand1.strict} \\
+All 39 phones at each place & \val{o.all.usual.p} & \val{o.all.usual.r} & \val{o.all.usual} & \val{o.all.strict.p} & \val{o.all.strict.r} & \val{o.all.strict} \\
+Empty output & \val{o.empty.usual.p} & \val{o.empty.usual.r} & \val{o.empty.usual} & \val{o.empty.strict.p} & \val{o.empty.strict.r} & \val{o.empty.strict} \\
+\bottomrule
+\end{tabular}

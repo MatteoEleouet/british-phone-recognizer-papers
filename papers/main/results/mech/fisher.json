@@ -1,0 +1,1235 @@
+{
+ "utterances": 500,
+ "draws": 2,
+ "frames": null,
+ "groups": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "final norm",
+  "output layer",
+  "positional convolution",
+  "projection"
+ ],
+ "overlap": {
+  "1": {
+   "learners and natives": 0.9559,
+   "learners, two halves": 0.9787,
+   "natives, two halves": 0.9594
+  },
+  "2": {
+   "learners and natives": 0.9587,
+   "learners, two halves": 0.9767,
+   "natives, two halves": 0.9645
+  },
+  "3": {
+   "learners and natives": 0.9671,
+   "learners, two halves": 0.9809,
+   "natives, two halves": 0.9718
+  },
+  "4": {
+   "learners and natives": 0.9642,
+   "learners, two halves": 0.9807,
+   "natives, two halves": 0.9666
+  },
+  "5": {
+   "learners and natives": 0.9663,
+   "learners, two halves": 0.9803,
+   "natives, two halves": 0.9685
+  },
+  "6": {
+   "learners and natives": 0.9522,
+   "learners, two halves": 0.9793,
+   "natives, two halves": 0.9538
+  },
+  "7": {
+   "learners and natives": 0.9432,
+   "learners, two halves": 0.9726,
+   "natives, two halves": 0.9533
+  },
+  "8": {
+   "learners and natives": 0.9519,
+   "learners, two halves": 0.9625,
+   "natives, two halves": 0.9627
+  },
+  "9": {
+   "learners and natives": 0.947,
+   "learners, two halves": 0.9674,
+   "natives, two halves": 0.9583
+  },
+  "10": {
+   "learners and natives": 0.9524,
+   "learners, two halves": 0.9635,
+   "natives, two halves": 0.9562
+  },
+  "11": {
+   "learners and natives": 0.9527,
+   "learners, two halves": 0.9658,
+   "natives, two halves": 0.9533
+  },
+  "12": {
+   "learners and natives": 0.9468,
+   "learners, two halves": 0.9618,
+   "natives, two halves": 0.948
+  },
+  "13": {
+   "learners and natives": 0.9534,
+   "learners, two halves": 0.967,
+   "natives, two halves": 0.9567
+  },
+  "14": {
+   "learners and natives": 0.9715,
+   "learners, two halves": 0.9799,
+   "natives, two halves": 0.9752
+  },
+  "15": {
+   "learners and natives": 0.9807,
+   "learners, two halves": 0.9887,
+   "natives, two halves": 0.9883
+  },
+  "16": {
+   "learners and natives": 0.9833,
+   "learners, two halves": 0.9916,
+   "natives, two halves": 0.9916
+  },
+  "17": {
+   "learners and natives": 0.9865,
+   "learners, two halves": 0.9937,
+   "natives, two halves": 0.9925
+  },
+  "18": {
+   "learners and natives": 0.988,
+   "learners, two halves": 0.9976,
+   "natives, two halves": 0.9969
+  },
+  "19": {
+   "learners and natives": 0.9877,
+   "learners, two halves": 0.998,
+   "natives, two halves": 0.9974
+  },
+  "20": {
+   "learners and natives": 0.9703,
+   "learners, two halves": 0.9982,
+   "natives, two halves": 0.9978
+  },
+  "21": {
+   "learners and natives": 0.9981,
+   "learners, two halves": 0.9998,
+   "natives, two halves": 0.9998
+  },
+  "22": {
+   "learners and natives": 0.9903,
+   "learners, two halves": 0.9989,
+   "natives, two halves": 0.9992
+  },
+  "23": {
+   "learners and natives": 0.9895,
+   "learners, two halves": 0.9983,
+   "natives, two halves": 0.9983
+  },
+  "24": {
+   "learners and natives": 0.9923,
+   "learners, two halves": 0.9984,
+   "natives, two halves": 0.9985
+  },
+  "final norm": {
+   "learners and natives": 0.9975,
+   "learners, two halves": 0.9988,
+   "natives, two halves": 0.9987
+  },
+  "output layer": {
+   "learners and natives": 0.9566,
+   "learners, two halves": 0.9753,
+   "natives, two halves": 0.9703
+  },
+  "positional convolution": {
+   "learners and natives": 0.9513,
+   "learners, two halves": 0.979,
+   "natives, two halves": 0.9457
+  },
+  "projection": {
+   "learners and natives": 0.938,
+   "learners, two halves": 0.9677,
+   "natives, two halves": 0.9421
+  }
+ },
+ "share of the Fisher": {
+  "learners": {
+   "1": 0.061,
+   "2": 0.0535,
+   "3": 0.0441,
+   "4": 0.0423,
+   "5": 0.037,
+   "6": 0.0394,
+   "7": 0.0443,
+   "8": 0.04,
+   "9": 0.0407,
+   "10": 0.0316,
+   "11": 0.0279,
+   "12": 0.0266,
+   "13": 0.0304,
+   "14": 0.0428,
+   "15": 0.0448,
+   "16": 0.0211,
+   "17": 0.0111,
+   "18": 0.0057,
+   "19": 0.0056,
+   "20": 0.0047,
+   "21": 0.1613,
+   "22": 0.0108,
+   "23": 0.0016,
+   "24": 0.0007,
+   "final norm": 0.0005,
+   "output layer": 0.0078,
+   "positional convolution": 0.0157,
+   "projection": 0.1468
+  },
+  "natives": {
+   "1": 0.0488,
+   "2": 0.0418,
+   "3": 0.0373,
+   "4": 0.0392,
+   "5": 0.0361,
+   "6": 0.0418,
+   "7": 0.0424,
+   "8": 0.0322,
+   "9": 0.0356,
+   "10": 0.0281,
+   "11": 0.0266,
+   "12": 0.0256,
+   "13": 0.0297,
+   "14": 0.0431,
+   "15": 0.047,
+   "16": 0.0229,
+   "17": 0.0121,
+   "18": 0.0061,
+   "19": 0.0061,
+   "20": 0.0052,
+   "21": 0.2304,
+   "22": 0.0145,
+   "23": 0.0015,
+   "24": 0.0007,
+   "final norm": 0.0004,
+   "output layer": 0.0072,
+   "positional convolution": 0.0144,
+   "projection": 0.123
+  }
+ },
+ "displacement": {
+  "k-head-cl11-s0": {
+   "1": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "2": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "3": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "4": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "5": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "6": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "7": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "8": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "9": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "10": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "11": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "12": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "13": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "14": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "15": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "16": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "17": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "18": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "19": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "20": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "21": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "22": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "23": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "24": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "final norm": {
+    "squared displacement": 0.7940917015075684,
+    "half Fisher-weighted, learners": 7.722627924522385e-05,
+    "half Fisher-weighted, natives": 6.342116830637679e-05
+   },
+   "output layer": {
+    "squared displacement": 137.65867614746094,
+    "half Fisher-weighted, learners": 0.0005380967049859464,
+    "half Fisher-weighted, natives": 0.000445253390353173
+   },
+   "positional convolution": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   },
+   "projection": {
+    "squared displacement": 0.0,
+    "half Fisher-weighted, learners": 0.0,
+    "half Fisher-weighted, natives": 0.0
+   }
+  },
+  "f1-lpft": {
+   "1": {
+    "squared displacement": 1.5444235801696777,
+    "half Fisher-weighted, learners": 1.656374297454022e-05,
+    "half Fisher-weighted, natives": 1.2593434803420678e-05
+   },
+   "2": {
+    "squared displacement": 0.8456133008003235,
+    "half Fisher-weighted, learners": 5.526283075596439e-06,
+    "half Fisher-weighted, natives": 4.0015274862525985e-06
+   },
+   "3": {
+    "squared displacement": 0.7697020173072815,
+    "half Fisher-weighted, learners": 2.434114549032529e-06,
+    "half Fisher-weighted, natives": 1.8407923789709457e-06
+   },
+   "4": {
+    "squared displacement": 0.8405895233154297,
+    "half Fisher-weighted, learners": 3.710186319949571e-06,
+    "half Fisher-weighted, natives": 3.1490810670220526e-06
+   },
+   "5": {
+    "squared displacement": 1.0334376096725464,
+    "half Fisher-weighted, learners": 2.7757887437473983e-06,
+    "half Fisher-weighted, natives": 2.3550312562292675e-06
+   },
+   "6": {
+    "squared displacement": 1.2349992990493774,
+    "half Fisher-weighted, learners": 2.8918518637510715e-06,
+    "half Fisher-weighted, natives": 2.733773726504296e-06
+   },
+   "7": {
+    "squared displacement": 1.2647725343704224,
+    "half Fisher-weighted, learners": 4.420522600412369e-06,
+    "half Fisher-weighted, natives": 3.7496158711292082e-06
+   },
+   "8": {
+    "squared displacement": 1.1050894260406494,
+    "half Fisher-weighted, learners": 2.585738002380822e-06,
+    "half Fisher-weighted, natives": 1.7876161564345239e-06
+   },
+   "9": {
+    "squared displacement": 1.004654884338379,
+    "half Fisher-weighted, learners": 3.1160659546003444e-06,
+    "half Fisher-weighted, natives": 2.4167845822375966e-06
+   },
+   "10": {
+    "squared displacement": 1.0186752080917358,
+    "half Fisher-weighted, learners": 1.7832976482168306e-06,
+    "half Fisher-weighted, natives": 1.3878052413929254e-06
+   },
+   "11": {
+    "squared displacement": 1.0985653400421143,
+    "half Fisher-weighted, learners": 1.7142093611255405e-06,
+    "half Fisher-weighted, natives": 1.436234128959768e-06
+   },
+   "12": {
+    "squared displacement": 1.2455449104309082,
+    "half Fisher-weighted, learners": 1.7796471638575895e-06,
+    "half Fisher-weighted, natives": 1.529204610051238e-06
+   },
+   "13": {
+    "squared displacement": 1.4879035949707031,
+    "half Fisher-weighted, learners": 1.980278284463566e-06,
+    "half Fisher-weighted, natives": 1.6836102076922543e-06
+   },
+   "14": {
+    "squared displacement": 2.056110382080078,
+    "half Fisher-weighted, learners": 5.32981857759296e-06,
+    "half Fisher-weighted, natives": 4.777137746714288e-06
+   },
+   "15": {
+    "squared displacement": 2.979550838470459,
+    "half Fisher-weighted, learners": 4.6005147851246875e-06,
+    "half Fisher-weighted, natives": 4.351309598860098e-06
+   },
+   "16": {
+    "squared displacement": 2.9411966800689697,
+    "half Fisher-weighted, learners": 2.0091204078198643e-06,
+    "half Fisher-weighted, natives": 1.9407916624913923e-06
+   },
+   "17": {
+    "squared displacement": 2.864670515060425,
+    "half Fisher-weighted, learners": 1.0241362815577304e-06,
+    "half Fisher-weighted, natives": 1.0356045549997361e-06
+   },
+   "18": {
+    "squared displacement": 2.326000928878784,
+    "half Fisher-weighted, learners": 4.1731343003448274e-07,
+    "half Fisher-weighted, natives": 4.0475165974385163e-07
+   },
+   "19": {
+    "squared displacement": 1.9528294801712036,
+    "half Fisher-weighted, learners": 3.54627587739742e-07,
+    "half Fisher-weighted, natives": 3.4657082892408653e-07
+   },
+   "20": {
+    "squared displacement": 1.8583738803863525,
+    "half Fisher-weighted, learners": 2.573727044818952e-07,
+    "half Fisher-weighted, natives": 2.431936536595458e-07
+   },
+   "21": {
+    "squared displacement": 2.5062570571899414,
+    "half Fisher-weighted, learners": 5.760034014201665e-07,
+    "half Fisher-weighted, natives": 5.861932095285738e-07
+   },
+   "22": {
+    "squared displacement": 3.1241283416748047,
+    "half Fisher-weighted, learners": 5.782126777376106e-07,
+    "half Fisher-weighted, natives": 6.227251674317813e-07
+   },
+   "23": {
+    "squared displacement": 6.406538486480713,
+    "half Fisher-weighted, learners": 2.5293635985690344e-07,
+    "half Fisher-weighted, natives": 2.0286552171455696e-07
+   },
+   "24": {
+    "squared displacement": 8.66597843170166,
+    "half Fisher-weighted, learners": 1.5087462656993011e-07,
+    "half Fisher-weighted, natives": 1.2422226802755176e-07
+   },
+   "final norm": {
+    "squared displacement": 0.9179266691207886,
+    "half Fisher-weighted, learners": 8.718798926565796e-05,
+    "half Fisher-weighted, natives": 7.154949707910419e-05
+   },
+   "output layer": {
+    "squared displacement": 200.17715454101562,
+    "half Fisher-weighted, learners": 0.0006806164747104049,
+    "half Fisher-weighted, natives": 0.0005611221422441304
+   },
+   "positional convolution": {
+    "squared displacement": 1.3990553617477417,
+    "half Fisher-weighted, learners": 3.022715873157722e-06,
+    "half Fisher-weighted, natives": 2.4095709250104846e-06
+   },
+   "projection": {
+    "squared displacement": 0.09220946580171585,
+    "half Fisher-weighted, learners": 1.155114750872599e-05,
+    "half Fisher-weighted, natives": 8.113787771435454e-06
+   }
+  },
+  "k-neutral-cl11-s0": {
+   "1": {
+    "squared displacement": 1.7179163694381714,
+    "half Fisher-weighted, learners": 2.046849112957716e-05,
+    "half Fisher-weighted, natives": 1.586529288033489e-05
+   },
+   "2": {
+    "squared displacement": 1.026479959487915,
+    "half Fisher-weighted, learners": 6.78558717481792e-06,
+    "half Fisher-weighted, natives": 4.787553734786343e-06
+   },
+   "3": {
+    "squared displacement": 1.0002107620239258,
+    "half Fisher-weighted, learners": 3.0212961519282544e-06,
+    "half Fisher-weighted, natives": 2.285588607264799e-06
+   },
+   "4": {
+    "squared displacement": 1.0986287593841553,
+    "half Fisher-weighted, learners": 3.884145371557679e-06,
+    "half Fisher-weighted, natives": 3.2286741316056577e-06
+   },
+   "5": {
+    "squared displacement": 1.3273570537567139,
+    "half Fisher-weighted, learners": 3.36671837430913e-06,
+    "half Fisher-weighted, natives": 2.8869444577139802e-06
+   },
+   "6": {
+    "squared displacement": 1.5319660902023315,
+    "half Fisher-weighted, learners": 3.5025054785364773e-06,
+    "half Fisher-weighted, natives": 3.358866479175049e-06
+   },
+   "7": {
+    "squared displacement": 1.5489073991775513,
+    "half Fisher-weighted, learners": 5.122959919390269e-06,
+    "half Fisher-weighted, natives": 4.450168034964008e-06
+   },
+   "8": {
+    "squared displacement": 1.326132893562317,
+    "half Fisher-weighted, learners": 3.1334445793618215e-06,
+    "half Fisher-weighted, natives": 2.250900251965504e-06
+   },
+   "9": {
+    "squared displacement": 1.127578616142273,
+    "half Fisher-weighted, learners": 3.4764850624924293e-06,
+    "half Fisher-weighted, natives": 2.7474952730699442e-06
+   },
+   "10": {
+    "squared displacement": 1.084941029548645,
+    "half Fisher-weighted, learners": 2.066992692562053e-06,
+    "half Fisher-weighted, natives": 1.6287497146549867e-06
+   },
+   "11": {
+    "squared displacement": 1.1463792324066162,
+    "half Fisher-weighted, learners": 1.9124765913147712e-06,
+    "half Fisher-weighted, natives": 1.643574705667561e-06
+   },
+   "12": {
+    "squared displacement": 1.2492332458496094,
+    "half Fisher-weighted, learners": 1.8894382947109989e-06,
+    "half Fisher-weighted, natives": 1.6028193385864142e-06
+   },
+   "13": {
+    "squared displacement": 1.5360620021820068,
+    "half Fisher-weighted, learners": 2.099145376632805e-06,
+    "half Fisher-weighted, natives": 1.790526653167035e-06
+   },
+   "14": {
+    "squared displacement": 2.274754762649536,
+    "half Fisher-weighted, learners": 7.144206847442547e-06,
+    "half Fisher-weighted, natives": 6.34278967481805e-06
+   },
+   "15": {
+    "squared displacement": 3.4363369941711426,
+    "half Fisher-weighted, learners": 5.347806563804625e-06,
+    "half Fisher-weighted, natives": 5.036728907725774e-06
+   },
+   "16": {
+    "squared displacement": 3.43818998336792,
+    "half Fisher-weighted, learners": 2.4948303689598106e-06,
+    "half Fisher-weighted, natives": 2.4133962597261416e-06
+   },
+   "17": {
+    "squared displacement": 3.328488826751709,
+    "half Fisher-weighted, learners": 1.2646642062463798e-06,
+    "half Fisher-weighted, natives": 1.2914233593619429e-06
+   },
+   "18": {
+    "squared displacement": 2.754260301589966,
+    "half Fisher-weighted, learners": 5.003795990887738e-07,
+    "half Fisher-weighted, natives": 4.834726610170037e-07
+   },
+   "19": {
+    "squared displacement": 2.300018072128296,
+    "half Fisher-weighted, learners": 4.48594732915808e-07,
+    "half Fisher-weighted, natives": 4.437264067291835e-07
+   },
+   "20": {
+    "squared displacement": 2.1634085178375244,
+    "half Fisher-weighted, learners": 3.1496230690208904e-07,
+    "half Fisher-weighted, natives": 3.012124523138482e-07
+   },
+   "21": {
+    "squared displacement": 2.842498779296875,
+    "half Fisher-weighted, learners": 6.789447866140108e-07,
+    "half Fisher-weighted, natives": 7.03196860740718e-07
+   },
+   "22": {
+    "squared displacement": 3.5100855827331543,
+    "half Fisher-weighted, learners": 3.842032754164393e-07,
+    "half Fisher-weighted, natives": 3.386213336398214e-07
+   },
+   "23": {
+    "squared displacement": 7.077651500701904,
+    "half Fisher-weighted, learners": 2.7399772761782515e-07,
+    "half Fisher-weighted, natives": 2.2045092862299498e-07
+   },
+   "24": {
+    "squared displacement": 9.531716346740723,
+    "half Fisher-weighted, learners": 1.65227646675703e-07,
+    "half Fisher-weighted, natives": 1.3640791962643561e-07
+   },
+   "final norm": {
+    "squared displacement": 0.9524920582771301,
+    "half Fisher-weighted, learners": 9.172377758659422e-05,
+    "half Fisher-weighted, natives": 7.530285802204162e-05
+   },
+   "output layer": {
+    "squared displacement": 207.57598876953125,
+    "half Fisher-weighted, learners": 0.0006896196864545345,
+    "half Fisher-weighted, natives": 0.0005735012819059193
+   },
+   "positional convolution": {
+    "squared displacement": 1.755120038986206,
+    "half Fisher-weighted, learners": 3.7695913306379225e-06,
+    "half Fisher-weighted, natives": 3.0278877147793537e-06
+   },
+   "projection": {
+    "squared displacement": 0.10964792966842651,
+    "half Fisher-weighted, learners": 1.3842003681929782e-05,
+    "half Fisher-weighted, natives": 9.912510904541705e-06
+   }
+  },
+  "k-neutral-cl11-s1": {
+   "1": {
+    "squared displacement": 1.7317978143692017,
+    "half Fisher-weighted, learners": 1.9924600564991124e-05,
+    "half Fisher-weighted, natives": 1.531203270133119e-05
+   },
+   "2": {
+    "squared displacement": 1.023941993713379,
+    "half Fisher-weighted, learners": 6.765592843294144e-06,
+    "half Fisher-weighted, natives": 4.8579886424704455e-06
+   },
+   "3": {
+    "squared displacement": 1.004260778427124,
+    "half Fisher-weighted, learners": 3.1702384148957208e-06,
+    "half Fisher-weighted, natives": 2.3797840640327195e-06
+   },
+   "4": {
+    "squared displacement": 1.0847232341766357,
+    "half Fisher-weighted, learners": 3.836921678157523e-06,
+    "half Fisher-weighted, natives": 3.2356456358684227e-06
+   },
+   "5": {
+    "squared displacement": 1.318197250366211,
+    "half Fisher-weighted, learners": 3.315520416435902e-06,
+    "half Fisher-weighted, natives": 2.8497363473434234e-06
+   },
+   "6": {
+    "squared displacement": 1.5444847345352173,
+    "half Fisher-weighted, learners": 3.4972288176504662e-06,
+    "half Fisher-weighted, natives": 3.372292439962621e-06
+   },
+   "7": {
+    "squared displacement": 1.5156713724136353,
+    "half Fisher-weighted, learners": 5.05226535096881e-06,
+    "half Fisher-weighted, natives": 4.368515419628238e-06
+   },
+   "8": {
+    "squared displacement": 1.3045525550842285,
+    "half Fisher-weighted, learners": 3.1069532724359306e-06,
+    "half Fisher-weighted, natives": 2.23830670620373e-06
+   },
+   "9": {
+    "squared displacement": 1.1118676662445068,
+    "half Fisher-weighted, learners": 3.399261458980618e-06,
+    "half Fisher-weighted, natives": 2.7034034246753436e-06
+   },
+   "10": {
+    "squared displacement": 1.0733399391174316,
+    "half Fisher-weighted, learners": 2.0005631995445583e-06,
+    "half Fisher-weighted, natives": 1.5715402241767151e-06
+   },
+   "11": {
+    "squared displacement": 1.1309195756912231,
+    "half Fisher-weighted, learners": 1.8746072782960255e-06,
+    "half Fisher-weighted, natives": 1.6114283880597213e-06
+   },
+   "12": {
+    "squared displacement": 1.23737370967865,
+    "half Fisher-weighted, learners": 1.9408287244004896e-06,
+    "half Fisher-weighted, natives": 1.65324797762878e-06
+   },
+   "13": {
+    "squared displacement": 1.5254766941070557,
+    "half Fisher-weighted, learners": 2.120152430507005e-06,
+    "half Fisher-weighted, natives": 1.8084000430462766e-06
+   },
+   "14": {
+    "squared displacement": 2.26712703704834,
+    "half Fisher-weighted, learners": 6.665074579359498e-06,
+    "half Fisher-weighted, natives": 5.926235644437838e-06
+   },
+   "15": {
+    "squared displacement": 3.412348747253418,
+    "half Fisher-weighted, learners": 5.2693590077979024e-06,
+    "half Fisher-weighted, natives": 4.937282938044518e-06
+   },
+   "16": {
+    "squared displacement": 3.404054880142212,
+    "half Fisher-weighted, learners": 2.487432311681914e-06,
+    "half Fisher-weighted, natives": 2.413175934634637e-06
+   },
+   "17": {
+    "squared displacement": 3.3071045875549316,
+    "half Fisher-weighted, learners": 1.2381290162011283e-06,
+    "half Fisher-weighted, natives": 1.2639791293622693e-06
+   },
+   "18": {
+    "squared displacement": 2.7370502948760986,
+    "half Fisher-weighted, learners": 4.988744990441774e-07,
+    "half Fisher-weighted, natives": 4.837893925468961e-07
+   },
+   "19": {
+    "squared displacement": 2.2829747200012207,
+    "half Fisher-weighted, learners": 4.3881013311874995e-07,
+    "half Fisher-weighted, natives": 4.3213142930653703e-07
+   },
+   "20": {
+    "squared displacement": 2.1755101680755615,
+    "half Fisher-weighted, learners": 3.1149758683568507e-07,
+    "half Fisher-weighted, natives": 2.9950118118904356e-07
+   },
+   "21": {
+    "squared displacement": 2.8254153728485107,
+    "half Fisher-weighted, learners": 6.744875236108783e-07,
+    "half Fisher-weighted, natives": 7.181979526649229e-07
+   },
+   "22": {
+    "squared displacement": 3.4454731941223145,
+    "half Fisher-weighted, learners": 3.1041253123476054e-07,
+    "half Fisher-weighted, natives": 2.409093724509148e-07
+   },
+   "23": {
+    "squared displacement": 7.003251075744629,
+    "half Fisher-weighted, learners": 2.6976073286277824e-07,
+    "half Fisher-weighted, natives": 2.1702419417124474e-07
+   },
+   "24": {
+    "squared displacement": 9.421844482421875,
+    "half Fisher-weighted, learners": 1.6172600680874893e-07,
+    "half Fisher-weighted, natives": 1.335324526507975e-07
+   },
+   "final norm": {
+    "squared displacement": 0.9544859528541565,
+    "half Fisher-weighted, learners": 9.183844667859375e-05,
+    "half Fisher-weighted, natives": 7.532407471444458e-05
+   },
+   "output layer": {
+    "squared displacement": 208.46966552734375,
+    "half Fisher-weighted, learners": 0.0006935783894732594,
+    "half Fisher-weighted, natives": 0.0005741231143474579
+   },
+   "positional convolution": {
+    "squared displacement": 1.8218172788619995,
+    "half Fisher-weighted, learners": 3.850728262477787e-06,
+    "half Fisher-weighted, natives": 3.101971287833294e-06
+   },
+   "projection": {
+    "squared displacement": 0.11073587089776993,
+    "half Fisher-weighted, learners": 1.4171017028274946e-05,
+    "half Fisher-weighted, natives": 1.0168491826334503e-05
+   }
+  },
+  "k-plain-cl11-s0": {
+   "1": {
+    "squared displacement": 1.603997826576233,
+    "half Fisher-weighted, learners": 1.9028719179914333e-05,
+    "half Fisher-weighted, natives": 1.4569228369509801e-05
+   },
+   "2": {
+    "squared displacement": 0.9316173791885376,
+    "half Fisher-weighted, learners": 6.543315521412296e-06,
+    "half Fisher-weighted, natives": 4.712519967142725e-06
+   },
+   "3": {
+    "squared displacement": 0.8797405362129211,
+    "half Fisher-weighted, learners": 2.722274075495079e-06,
+    "half Fisher-weighted, natives": 2.086948597934679e-06
+   },
+   "4": {
+    "squared displacement": 0.9692633748054504,
+    "half Fisher-weighted, learners": 4.20294372815988e-06,
+    "half Fisher-weighted, natives": 3.5181165003450587e-06
+   },
+   "5": {
+    "squared displacement": 1.1773133277893066,
+    "half Fisher-weighted, learners": 3.261599431425566e-06,
+    "half Fisher-weighted, natives": 2.765154249573243e-06
+   },
+   "6": {
+    "squared displacement": 1.3817278146743774,
+    "half Fisher-weighted, learners": 3.17039712172118e-06,
+    "half Fisher-weighted, natives": 3.033329221580061e-06
+   },
+   "7": {
+    "squared displacement": 1.403960943222046,
+    "half Fisher-weighted, learners": 4.969223027728731e-06,
+    "half Fisher-weighted, natives": 4.330709998612292e-06
+   },
+   "8": {
+    "squared displacement": 1.2062703371047974,
+    "half Fisher-weighted, learners": 2.7028422664443497e-06,
+    "half Fisher-weighted, natives": 1.910598939502961e-06
+   },
+   "9": {
+    "squared displacement": 1.0704830884933472,
+    "half Fisher-weighted, learners": 3.2234374884865247e-06,
+    "half Fisher-weighted, natives": 2.5730751076480374e-06
+   },
+   "10": {
+    "squared displacement": 1.0600093603134155,
+    "half Fisher-weighted, learners": 1.936541366376332e-06,
+    "half Fisher-weighted, natives": 1.5297639492928283e-06
+   },
+   "11": {
+    "squared displacement": 1.1346369981765747,
+    "half Fisher-weighted, learners": 1.8232325373901404e-06,
+    "half Fisher-weighted, natives": 1.5994410205166787e-06
+   },
+   "12": {
+    "squared displacement": 1.267730474472046,
+    "half Fisher-weighted, learners": 1.7225681858690223e-06,
+    "half Fisher-weighted, natives": 1.468976961405133e-06
+   },
+   "13": {
+    "squared displacement": 1.5673688650131226,
+    "half Fisher-weighted, learners": 2.1207713416515617e-06,
+    "half Fisher-weighted, natives": 1.8025625649897847e-06
+   },
+   "14": {
+    "squared displacement": 2.312997579574585,
+    "half Fisher-weighted, learners": 6.445814506150782e-06,
+    "half Fisher-weighted, natives": 5.784586392110214e-06
+   },
+   "15": {
+    "squared displacement": 3.477504253387451,
+    "half Fisher-weighted, learners": 5.20160210726317e-06,
+    "half Fisher-weighted, natives": 4.885062480752822e-06
+   },
+   "16": {
+    "squared displacement": 3.4678966999053955,
+    "half Fisher-weighted, learners": 2.4310224944201764e-06,
+    "half Fisher-weighted, natives": 2.3396955839416478e-06
+   },
+   "17": {
+    "squared displacement": 3.3603103160858154,
+    "half Fisher-weighted, learners": 1.2413162266966538e-06,
+    "half Fisher-weighted, natives": 1.255160668733879e-06
+   },
+   "18": {
+    "squared displacement": 2.7623023986816406,
+    "half Fisher-weighted, learners": 4.987771262676688e-07,
+    "half Fisher-weighted, natives": 4.827504085369583e-07
+   },
+   "19": {
+    "squared displacement": 2.299823760986328,
+    "half Fisher-weighted, learners": 4.3761770029959735e-07,
+    "half Fisher-weighted, natives": 4.311641816912015e-07
+   },
+   "20": {
+    "squared displacement": 2.2099406719207764,
+    "half Fisher-weighted, learners": 3.0971170872362563e-07,
+    "half Fisher-weighted, natives": 2.9272786150613683e-07
+   },
+   "21": {
+    "squared displacement": 2.974008321762085,
+    "half Fisher-weighted, learners": 6.659032578681945e-07,
+    "half Fisher-weighted, natives": 6.66545417971065e-07
+   },
+   "22": {
+    "squared displacement": 3.7365617752075195,
+    "half Fisher-weighted, learners": 5.386659154282825e-07,
+    "half Fisher-weighted, natives": 5.335527362149151e-07
+   },
+   "23": {
+    "squared displacement": 7.594714164733887,
+    "half Fisher-weighted, learners": 2.945353401173634e-07,
+    "half Fisher-weighted, natives": 2.3672048143907887e-07
+   },
+   "24": {
+    "squared displacement": 10.307926177978516,
+    "half Fisher-weighted, learners": 1.8156841008476476e-07,
+    "half Fisher-weighted, natives": 1.496327257655139e-07
+   },
+   "final norm": {
+    "squared displacement": 0.9614710807800293,
+    "half Fisher-weighted, learners": 9.262251114705577e-05,
+    "half Fisher-weighted, natives": 7.603254925925285e-05
+   },
+   "output layer": {
+    "squared displacement": 206.31613159179688,
+    "half Fisher-weighted, learners": 0.0006883987807668746,
+    "half Fisher-weighted, natives": 0.0005720817134715617
+   },
+   "positional convolution": {
+    "squared displacement": 1.7295403480529785,
+    "half Fisher-weighted, learners": 3.6071523936698213e-06,
+    "half Fisher-weighted, natives": 2.8595447929546935e-06
+   },
+   "projection": {
+    "squared displacement": 0.10152626037597656,
+    "half Fisher-weighted, learners": 1.2936971870658454e-05,
+    "half Fisher-weighted, natives": 9.241590305464342e-06
+   }
+  },
+  "k-synth-cl11-s0": {
+   "1": {
+    "squared displacement": 1.6497647762298584,
+    "half Fisher-weighted, learners": 1.838331445469521e-05,
+    "half Fisher-weighted, natives": 1.4216480849427171e-05
+   },
+   "2": {
+    "squared displacement": 1.023974895477295,
+    "half Fisher-weighted, learners": 6.515178938570898e-06,
+    "half Fisher-weighted, natives": 4.68262032882194e-06
+   },
+   "3": {
+    "squared displacement": 1.0011436939239502,
+    "half Fisher-weighted, learners": 3.1223107725963928e-06,
+    "half Fisher-weighted, natives": 2.366574335610494e-06
+   },
+   "4": {
+    "squared displacement": 1.0795129537582397,
+    "half Fisher-weighted, learners": 3.6223102597432444e-06,
+    "half Fisher-weighted, natives": 3.0387861897906987e-06
+   },
+   "5": {
+    "squared displacement": 1.2976006269454956,
+    "half Fisher-weighted, learners": 3.31969249600661e-06,
+    "half Fisher-weighted, natives": 2.8424783522496e-06
+   },
+   "6": {
+    "squared displacement": 1.5319982767105103,
+    "half Fisher-weighted, learners": 3.4870738545578206e-06,
+    "half Fisher-weighted, natives": 3.373650315552368e-06
+   },
+   "7": {
+    "squared displacement": 1.5438792705535889,
+    "half Fisher-weighted, learners": 4.769781298818998e-06,
+    "half Fisher-weighted, natives": 4.0915469980973285e-06
+   },
+   "8": {
+    "squared displacement": 1.3396103382110596,
+    "half Fisher-weighted, learners": 3.2876159821171314e-06,
+    "half Fisher-weighted, natives": 2.3229233647725778e-06
+   },
+   "9": {
+    "squared displacement": 1.1479339599609375,
+    "half Fisher-weighted, learners": 3.4238792068208568e-06,
+    "half Fisher-weighted, natives": 2.7298044642520836e-06
+   },
+   "10": {
+    "squared displacement": 1.1154694557189941,
+    "half Fisher-weighted, learners": 2.1928981368546374e-06,
+    "half Fisher-weighted, natives": 1.7319184735242743e-06
+   },
+   "11": {
+    "squared displacement": 1.1523239612579346,
+    "half Fisher-weighted, learners": 1.83145425580733e-06,
+    "half Fisher-weighted, natives": 1.578981368766108e-06
+   },
+   "12": {
+    "squared displacement": 1.261577844619751,
+    "half Fisher-weighted, learners": 2.017618498939555e-06,
+    "half Fisher-weighted, natives": 1.7132640550698852e-06
+   },
+   "13": {
+    "squared displacement": 1.565673828125,
+    "half Fisher-weighted, learners": 2.0909130853397073e-06,
+    "half Fisher-weighted, natives": 1.7803124592319364e-06
+   },
+   "14": {
+    "squared displacement": 2.392794609069824,
+    "half Fisher-weighted, learners": 6.642885637120344e-06,
+    "half Fisher-weighted, natives": 5.931954092375236e-06
+   },
+   "15": {
+    "squared displacement": 3.740530014038086,
+    "half Fisher-weighted, learners": 5.713157861464424e-06,
+    "half Fisher-weighted, natives": 5.370690359995933e-06
+   },
+   "16": {
+    "squared displacement": 3.724764585494995,
+    "half Fisher-weighted, learners": 2.511952743589063e-06,
+    "half Fisher-weighted, natives": 2.4122480226651533e-06
+   },
+   "17": {
+    "squared displacement": 3.5558922290802,
+    "half Fisher-weighted, learners": 1.3084480769975926e-06,
+    "half Fisher-weighted, natives": 1.3339454199012835e-06
+   },
+   "18": {
+    "squared displacement": 2.9409823417663574,
+    "half Fisher-weighted, learners": 5.281863195705228e-07,
+    "half Fisher-weighted, natives": 5.131578859618457e-07
+   },
+   "19": {
+    "squared displacement": 2.4319474697113037,
+    "half Fisher-weighted, learners": 4.590779667523748e-07,
+    "half Fisher-weighted, natives": 4.522231051851122e-07
+   },
+   "20": {
+    "squared displacement": 2.2925710678100586,
+    "half Fisher-weighted, learners": 3.252390001762251e-07,
+    "half Fisher-weighted, natives": 3.075044219258416e-07
+   },
+   "21": {
+    "squared displacement": 2.9368770122528076,
+    "half Fisher-weighted, learners": 9.361842217003868e-07,
+    "half Fisher-weighted, natives": 1.0108143442266737e-06
+   },
+   "22": {
+    "squared displacement": 3.4763307571411133,
+    "half Fisher-weighted, learners": 3.3002447707985993e-07,
+    "half Fisher-weighted, natives": 2.6531873231760983e-07
+   },
+   "23": {
+    "squared displacement": 6.8832597732543945,
+    "half Fisher-weighted, learners": 2.646113443915965e-07,
+    "half Fisher-weighted, natives": 2.130394562982474e-07
+   },
+   "24": {
+    "squared displacement": 9.063193321228027,
+    "half Fisher-weighted, learners": 1.5436252454037458e-07,
+    "half Fisher-weighted, natives": 1.2758668788137584e-07
+   },
+   "final norm": {
+    "squared displacement": 0.9412155151367188,
+    "half Fisher-weighted, learners": 9.069703082786873e-05,
+    "half Fisher-weighted, natives": 7.44629796827212e-05
+   },
+   "output layer": {
+    "squared displacement": 208.12493896484375,
+    "half Fisher-weighted, learners": 0.0006871898076497018,
+    "half Fisher-weighted, natives": 0.0005723202484659851
+   },
+   "positional convolution": {
+    "squared displacement": 1.739060640335083,
+    "half Fisher-weighted, learners": 3.692432301249937e-06,
+    "half Fisher-weighted, natives": 2.9483558137144428e-06
+   },
+   "projection": {
+    "squared displacement": 0.10687041282653809,
+    "half Fisher-weighted, learners": 1.3572261195804458e-05,
+    "half Fisher-weighted, natives": 9.685682925919537e-06
+   }
+  },
+  "k-wide-cl11-s1": {
+   "1": {
+    "squared displacement": 1.7091883420944214,
+    "half Fisher-weighted, learners": 1.7197780834976584e-05,
+    "half Fisher-weighted, natives": 1.3387833860178944e-05
+   },
+   "2": {
+    "squared displacement": 1.1748744249343872,
+    "half Fisher-weighted, learners": 7.3347850957361516e-06,
+    "half Fisher-weighted, natives": 5.264040737529285e-06
+   },
+   "3": {
+    "squared displacement": 1.188907265663147,
+    "half Fisher-weighted, learners": 3.941092472814489e-06,
+    "half Fisher-weighted, natives": 2.947122766272514e-06
+   },
+   "4": {
+    "squared displacement": 1.2094240188598633,
+    "half Fisher-weighted, learners": 3.784024102060357e-06,
+    "half Fisher-weighted, natives": 3.145119535474805e-06
+   },
+   "5": {
+    "squared displacement": 1.3996142148971558,
+    "half Fisher-weighted, learners": 3.476876372587867e-06,
+    "half Fisher-weighted, natives": 2.979119017254561e-06
+   },
+   "6": {
+    "squared displacement": 1.5999927520751953,
+    "half Fisher-weighted, learners": 3.8132002373458818e-06,
+    "half Fisher-weighted, natives": 3.6361907405080274e-06
+   },
+   "7": {
+    "squared displacement": 1.5775021314620972,
+    "half Fisher-weighted, learners": 4.996700226911344e-06,
+    "half Fisher-weighted, natives": 4.3255577111267485e-06
+   },
+   "8": {
+    "squared displacement": 1.3542089462280273,
+    "half Fisher-weighted, learners": 3.2627904147375375e-06,
+    "half Fisher-weighted, natives": 2.337253363293712e-06
+   },
+   "9": {
+    "squared displacement": 1.1229383945465088,
+    "half Fisher-weighted, learners": 3.355061608090182e-06,
+    "half Fisher-weighted, natives": 2.6966094992530998e-06
+   },
+   "10": {
+    "squared displacement": 1.0787440538406372,
+    "half Fisher-weighted, learners": 1.9927119865315035e-06,
+    "half Fisher-weighted, natives": 1.5752975741634145e-06
+   },
+   "11": {
+    "squared displacement": 1.126737356185913,
+    "half Fisher-weighted, learners": 1.8002017441176577e-06,
+    "half Fisher-weighted, natives": 1.5557390042886254e-06
+   },
+   "12": {
+    "squared displacement": 1.2347592115402222,
+    "half Fisher-weighted, learners": 1.855156710917072e-06,
+    "half Fisher-weighted, natives": 1.5771928474350716e-06
+   },
+   "13": {
+    "squared displacement": 1.5283362865447998,
+    "half Fisher-weighted, learners": 2.152600018234807e-06,
+    "half Fisher-weighted, natives": 1.8395766119283508e-06
+   },
+   "14": {
+    "squared displacement": 2.3469274044036865,
+    "half Fisher-weighted, learners": 7.109604212018894e-06,
+    "half Fisher-weighted, natives": 6.3938882703951094e-06
+   },
+   "15": {
+    "squared displacement": 3.5746514797210693,
+    "half Fisher-weighted, learners": 5.545432031794917e-06,
+    "half Fisher-weighted, natives": 5.20388994118548e-06
+   },
+   "16": {
+    "squared displacement": 3.56223726272583,
+    "half Fisher-weighted, learners": 2.513817889848724e-06,
+    "half Fisher-weighted, natives": 2.4261009912152076e-06
+   },
+   "17": {
+    "squared displacement": 3.3721299171447754,
+    "half Fisher-weighted, learners": 1.2392868029564852e-06,
+    "half Fisher-weighted, natives": 1.26342422390735e-06
+   },
+   "18": {
+    "squared displacement": 2.773054599761963,
+    "half Fisher-weighted, learners": 5.261960609459493e-07,
+    "half Fisher-weighted, natives": 5.159330953574681e-07
+   },
+   "19": {
+    "squared displacement": 2.303178310394287,
+    "half Fisher-weighted, learners": 4.4930945364285435e-07,
+    "half Fisher-weighted, natives": 4.4543929789142567e-07
+   },
+   "20": {
+    "squared displacement": 2.1837844848632812,
+    "half Fisher-weighted, learners": 3.1580765380567755e-07,
+    "half Fisher-weighted, natives": 3.015249490090355e-07
+   },
+   "21": {
+    "squared displacement": 2.750619888305664,
+    "half Fisher-weighted, learners": 9.138706786870898e-07,
+    "half Fisher-weighted, natives": 1.0268935284329928e-06
+   },
+   "22": {
+    "squared displacement": 3.245039463043213,
+    "half Fisher-weighted, learners": 4.3673796312759805e-07,
+    "half Fisher-weighted, natives": 4.177865093879518e-07
+   },
+   "23": {
+    "squared displacement": 6.307133197784424,
+    "half Fisher-weighted, learners": 2.453714387229411e-07,
+    "half Fisher-weighted, natives": 1.9760470593155333e-07
+   },
+   "24": {
+    "squared displacement": 8.160432815551758,
+    "half Fisher-weighted, learners": 1.382753680445603e-07,
+    "half Fisher-weighted, natives": 1.1418890011327676e-07
+   },
+   "final norm": {
+    "squared displacement": 0.9293912649154663,
+    "half Fisher-weighted, learners": 8.943226566771045e-05,
+    "half Fisher-weighted, natives": 7.335730333579704e-05
+   },
+   "output layer": {
+    "squared displacement": 213.0980224609375,
+    "half Fisher-weighted, learners": 0.0006973250419832766,
+    "half Fisher-weighted, natives": 0.0005786916590295732
+   },
+   "positional convolution": {
+    "squared displacement": 1.6917701959609985,
+    "half Fisher-weighted, learners": 3.7436934690049384e-06,
+    "half Fisher-weighted, natives": 3.0393248380278237e-06
+   },
+   "projection": {
+    "squared displacement": 0.10532192140817642,
+    "half Fisher-weighted, learners": 1.3496653082256671e-05,
+    "half Fisher-weighted, natives": 9.652803782955743e-06
+   }
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{"split": "fr-train", "utterances": 9775, "hours": 10.86}
+{"split": "fr-val", "utterances": 291, "hours": 0.49}
+{"audio_seconds_to_load": 20}
+{"split": "asr", "utterances": 9775, "hours": 10.87}
+{"split": "asr-val", "utterances": 291, "hours": 0.49}
+{"split": "fr-train", "utterances": 9775, "hours": 10.86}
+{"split": "fr-val", "utterances": 291, "hours": 0.49}
+{"epoch": 0, "val_loss": 0.6257, "val_per": 0.12653, "frame_entropy": 0.1621, "blank_share": 0.7675, "fr_val_per": 0.16034}
+{"step": 22, "grad_spike": 67.92, "top": [["wav2vec2.feature_projection.projection.weight", 43.15], ["wav2vec2.encoder.layers.0.final_layer_norm.weight", 17.23], ["wav2vec2.encoder.layers.20.layer_norm.weight", 15.87], ["wav2vec2.encoder.layers.2.layer_norm.weight", 14.42], ["wav2vec2.encoder.pos_conv_embed.conv.parametrizations.weight.original1", 13.81]]}
+{"step": 23, "grad_spike": 243.16, "top": [["wav2vec2.encoder.layers.20.layer_norm.weight", 177.85], ["wav2vec2.feature_projection.projection.weight", 111.4], ["wav2vec2.encoder.layers.0.final_layer_norm.weight", 61.31], ["wav2vec2.encoder.layers.1.final_layer_norm.weight", 46.51], ["wav2vec2.encoder.pos_conv_embed.conv.parametrizations.weight.original1", 32.66]]}
+{"step": 39, "grad_spike": 56.01, "top": [["wav2vec2.feature_projection.projection.weight", 37.3], ["wav2vec2.encoder.layers.20.layer_norm.weight", 15.25], ["wav2vec2.encoder.layers.0.final_layer_norm.weight", 13.12], ["wav2vec2.encoder.pos_conv_embed.conv.parametrizations.weight.original1", 11.18], ["wav2vec2.encoder.layers.0.feed_forward.intermediate_dense.weight", 10.12]]}
+{"step": 100, "total": 2720, "train_loss": 0.9168, "val_loss": 0.5799, "val_per": 0.11775, "grad_norm_mean": 13.558, "grad_norm_max": 243.16, "lr": 1.86e-06}
+{"step": 200, "total": 2720, "train_loss": 0.7225, "val_loss": 0.5155, "val_per": 0.10672, "grad_norm_mean": 3.741, "grad_norm_max": 28.135, "lr": 3.69e-06}
+{"step": 300, "total": 2720, "train_loss": 0.6071, "val_loss": 0.4729, "val_per": 0.09795, "grad_norm_mean": 3.509, "grad_norm_max": 29.407, "lr": 4.94e-06}
+{"step": 400, "total": 2720, "train_loss": 0.5449, "val_loss": 0.4439, "val_per": 0.08873, "grad_norm_mean": 2.112, "grad_norm_max": 7.082, "lr": 4.74e-06}
+{"step": 500, "total": 2720, "train_loss": 0.4989, "val_loss": 0.4185, "val_per": 0.08269, "grad_norm_mean": 1.939, "grad_norm_max": 4.008, "lr": 4.53e-06}
+{"step": 600, "total": 2720, "train_loss": 0.4433, "val_loss": 0.4036, "val_per": 0.0792, "grad_norm_mean": 1.973, "grad_norm_max": 11.537, "lr": 4.33e-06}
+{"step": 700, "total": 2720, "train_loss": 0.4334, "val_loss": 0.3861, "val_per": 0.0759, "grad_norm_mean": 2.111, "grad_norm_max": 12.613, "lr": 4.13e-06}
+{"step": 800, "total": 2720, "train_loss": 0.4242, "val_loss": 0.3816, "val_per": 0.07391, "grad_norm_mean": 1.801, "grad_norm_max": 5.335, "lr": 3.92e-06}
+{"epoch": 1, "val_loss": 0.3743, "val_per": 0.07291, "seconds": 238, "frame_entropy": 0.0887, "blank_share": 0.7678, "fr_val_per": 0.09552}
+{"step": 900, "total": 2720, "train_loss": 0.3965, "val_loss": 0.3796, "val_per": 0.07379, "grad_norm_mean": 1.766, "grad_norm_max": 3.3, "lr": 3.72e-06}
+{"step": 1000, "total": 2720, "train_loss": 0.3997, "val_loss": 0.364, "val_per": 0.07186, "grad_norm_mean": 1.781, "grad_norm_max": 5.241, "lr": 3.51e-06}
+{"step": 1100, "total": 2720, "train_loss": 0.3771, "val_loss": 0.3604, "val_per": 0.07098, "grad_norm_mean": 1.727, "grad_norm_max": 4.661, "lr": 3.31e-06}
+{"step": 1200, "total": 2720, "train_loss": 0.3552, "val_loss": 0.3491, "val_per": 0.06837, "grad_norm_mean": 1.803, "grad_norm_max": 7.371, "lr": 3.1e-06}
+{"step": 1300, "total": 2720, "train_loss": 0.3472, "val_loss": 0.3493, "val_per": 0.0675, "grad_norm_mean": 1.585, "grad_norm_max": 3.29, "lr": 2.9e-06}
+{"step": 1400, "total": 2720, "train_loss": 0.3415, "val_loss": 0.3488, "val_per": 0.06787, "grad_norm_mean": 2.165, "grad_norm_max": 24.657, "lr": 2.7e-06}
+{"step": 1500, "total": 2720, "train_loss": 0.335, "val_loss": 0.3453, "val_per": 0.067, "grad_norm_mean": 1.673, "grad_norm_max": 7.904, "lr": 2.49e-06}
+{"step": 1600, "total": 2720, "train_loss": 0.3287, "val_loss": 0.3379, "val_per": 0.06588, "grad_norm_mean": 1.642, "grad_norm_max": 10.432, "lr": 2.29e-06}
+{"step": 1700, "total": 2720, "train_loss": 0.336, "val_loss": 0.3349, "val_per": 0.06557, "grad_norm_mean": 1.567, "grad_norm_max": 3.11, "lr": 2.08e-06}
+{"epoch": 2, "val_loss": 0.3322, "val_per": 0.06494, "seconds": 240, "frame_entropy": 0.0754, "blank_share": 0.7681, "fr_val_per": 0.08543}
+{"step": 1800, "total": 2720, "train_loss": 0.324, "val_loss": 0.3307, "val_per": 0.06476, "grad_norm_mean": 1.556, "grad_norm_max": 3.09, "lr": 1.88e-06}
+{"step": 1900, "total": 2720, "train_loss": 0.3296, "val_loss": 0.3335, "val_per": 0.06469, "grad_norm_mean": 1.626, "grad_norm_max": 8.087, "lr": 1.67e-06}
+{"step": 2000, "total": 2720, "train_loss": 0.3065, "val_loss": 0.3268, "val_per": 0.06407, "grad_norm_mean": 1.52, "grad_norm_max": 3.282, "lr": 1.47e-06}
+{"step": 2100, "total": 2720, "train_loss": 0.3139, "val_loss": 0.3266, "val_per": 0.06345, "grad_norm_mean": 1.747, "grad_norm_max": 15.933, "lr": 1.27e-06}
+{"step": 2200, "total": 2720, "train_loss": 0.3069, "val_loss": 0.3258, "val_per": 0.0632, "grad_norm_mean": 1.515, "grad_norm_max": 3.804, "lr": 1.06e-06}
+{"step": 2300, "total": 2720, "train_loss": 0.2931, "val_loss": 0.3252, "val_per": 0.06314, "grad_norm_mean": 1.572, "grad_norm_max": 5.993, "lr": 8.58e-07}
+{"step": 2400, "total": 2720, "train_loss": 0.3059, "val_loss": 0.3236, "val_per": 0.06283, "grad_norm_mean": 1.72, "grad_norm_max": 15.013, "lr": 6.54e-07}
+{"step": 2500, "total": 2720, "train_loss": 0.3244, "val_loss": 0.3221, "val_per": 0.06345, "grad_norm_mean": 1.587, "grad_norm_max": 3.803, "lr": 4.49e-07}
+{"step": 2600, "total": 2720, "train_loss": 0.303, "val_loss": 0.3219, "val_per": 0.06308, "grad_norm_mean": 1.523, "grad_norm_max": 4.08, "lr": 2.45e-07}
+{"epoch": 3, "val_loss": 0.3214, "val_per": 0.0632, "seconds": 240, "frame_entropy": 0.0707, "blank_share": 0.7687, "fr_val_per": 0.08306}
+{"step": 2700, "total": 2720, "train_loss": 0.3117, "val_loss": 0.321, "val_per": 0.06283, "grad_norm_mean": 1.606, "grad_norm_max": 8.518, "lr": 4.08e-08}
+{"epoch": 4, "val_loss": 0.3213, "val_per": 0.06289, "seconds": 24, "frame_entropy": 0.0705, "blank_share": 0.769, "fr_val_per": 0.08306}
+{"best_val_per": 0.06289, "base_val_per": 0.12653}
+{"exported": "model.onnx"}

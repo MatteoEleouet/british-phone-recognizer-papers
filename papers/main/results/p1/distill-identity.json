@@ -1,0 +1,114 @@
+{
+ "slice": "first 100 of the 972 (sorted)",
+ "same vocabulary": true,
+ "same frames and outputs on every recording": true,
+ "outputs per frame": 392,
+ "merged symbols (blank included)": 264,
+ "GPU score against the cached CPU score (with blank), largest difference": {
+  "k-synth-cl11-s0": 3.552713678800501e-15,
+  "k-synth-a3m-cl11-s0@a3-9-16": 3.552713678800501e-15
+ },
+ "GPU score against the cached CPU score, units unscored in one only": {
+  "k-synth-cl11-s0": 0,
+  "k-synth-a3m-cl11-s0@a3-9-16": 0
+ },
+ "spikes of the free run also a spike of the limited run (share)": 0.8405,
+ "spikes of the free run where the limited run's spike is the same symbol (share)": 0.7465,
+ "round 9's pair (base and KoelLabs): spikes of the base also a spike of KoelLabs (share)": 0.5811,
+ "round 9's pair: spikes of KoelLabs also a spike of the base (share)": 0.637,
+ "the limited run's spikes also a spike of the free run (share)": 0.7974,
+ "against the pair (mean of the two scores), reliable units": {
+  "(a) pool over the full vocabulary, then merged": {
+   "with blank (the paper's score)": {
+    "largest difference": 17.310828,
+    "mean difference": 0.459251,
+    "99th percentile": 4.212238,
+    "share above 0.1": 0.454,
+    "mean signed (variant - pair)": 0.055311,
+    "Pearson r": 0.957769,
+    "units": 18100,
+    "unscored in one only": 0
+   },
+   "without blank": {
+    "largest difference": 17.310828,
+    "mean difference": 0.214038,
+    "99th percentile": 2.30569,
+    "share above 0.1": 0.373,
+    "mean signed (variant - pair)": -0.057849,
+    "Pearson r": 0.98605,
+    "units": 18100,
+    "unscored in one only": 0
+   }
+  },
+  "(b) pool of the merged posteriors": {
+   "with blank (the paper's score)": {
+    "largest difference": 17.307648,
+    "mean difference": 0.456738,
+    "99th percentile": 4.19503,
+    "share above 0.1": 0.4467,
+    "mean signed (variant - pair)": 0.052137,
+    "Pearson r": 0.957678,
+    "units": 18100,
+    "unscored in one only": 0
+   },
+   "without blank": {
+    "largest difference": 17.307648,
+    "mean difference": 0.211271,
+    "99th percentile": 2.322213,
+    "share above 0.1": 0.3646,
+    "mean signed (variant - pair)": -0.059692,
+    "Pearson r": 0.985559,
+    "units": 18100,
+    "unscored in one only": 0
+   }
+  },
+  "(c) the two recognizers on the pool's alignment, averaged": {
+   "with blank (the paper's score)": {
+    "largest difference": 17.307648,
+    "mean difference": 0.415514,
+    "99th percentile": 5.12319,
+    "share above 0.1": 0.2599,
+    "mean signed (variant - pair)": 0.237282,
+    "Pearson r": 0.952933,
+    "units": 18100,
+    "unscored in one only": 0
+   },
+   "without blank": {
+    "largest difference": 17.307648,
+    "mean difference": 0.154417,
+    "99th percentile": 2.305256,
+    "share above 0.1": 0.2188,
+    "mean signed (variant - pair)": 0.040666,
+    "Pearson r": 0.987484,
+    "units": 18100,
+    "unscored in one only": 0
+   }
+  },
+  "(d) arithmetic mean of the posteriors (Kurata and Audhkhasi's fusion), then merged": {
+   "with blank (the paper's score)": {
+    "largest difference": 15.50115,
+    "mean difference": 0.703843,
+    "99th percentile": 5.214273,
+    "share above 0.1": 0.7182,
+    "mean signed (variant - pair)": 0.354281,
+    "Pearson r": 0.930844,
+    "units": 18100,
+    "unscored in one only": 0
+   },
+   "without blank": {
+    "largest difference": 12.898867,
+    "mean difference": 0.450186,
+    "99th percentile": 3.739948,
+    "share above 0.1": 0.6787,
+    "mean signed (variant - pair)": 0.091037,
+    "Pearson r": 0.966938,
+    "units": 18100,
+    "unscored in one only": 0
+   }
+  }
+ },
+ "spread of the pair's score (standard deviation), for scale": {
+  "with blank (the paper's score)": 3.2959,
+  "without blank": 3.3644
+ }
+}

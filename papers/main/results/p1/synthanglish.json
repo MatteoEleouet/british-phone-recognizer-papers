@@ -1,0 +1,330 @@
+{
+ "note": "SynthAnglish (synthetic voices, asked errors not checked by a listener), METHODOLOGY.md §4.61; [value, low, high].",
+ "asked changes": 660,
+ "changes": 660,
+ "voices": 30,
+ "consonant changes": 431,
+ "written": {
+  "base": {
+   "dictionary phone": [
+    0.3864,
+    0.3168,
+    0.4569
+   ],
+   "asked phone": [
+    0.4788,
+    0.4154,
+    0.5424
+   ],
+   "dictionary phone, consonant changes": [
+    0.3643,
+    0.288,
+    0.4451
+   ]
+  },
+  "dictionary labels": {
+   "dictionary phone": [
+    0.4848,
+    0.4154,
+    0.5567
+   ],
+   "asked phone": [
+    0.4515,
+    0.3852,
+    0.5179
+   ],
+   "dictionary phone, consonant changes": [
+    0.4462,
+    0.3699,
+    0.5297
+   ]
+  },
+  "TIMIT recognizer": {
+   "dictionary phone": [
+    0.2606,
+    0.2035,
+    0.319
+   ],
+   "asked phone": [
+    0.5333,
+    0.4727,
+    0.5929
+   ],
+   "dictionary phone, consonant changes": [
+    0.2436,
+    0.1818,
+    0.3118
+   ]
+  },
+  "TIMIT audio, dictionary labels, seed 0": {
+   "dictionary phone": [
+    0.3667,
+    0.3017,
+    0.4342
+   ],
+   "asked phone": [
+    0.4788,
+    0.4146,
+    0.5433
+   ],
+   "dictionary phone, consonant changes": [
+    0.3341,
+    0.2639,
+    0.4113
+   ]
+  },
+  "TIMIT audio, dictionary labels, seed 1": {
+   "dictionary phone": [
+    0.3864,
+    0.3209,
+    0.4543
+   ],
+   "asked phone": [
+    0.4864,
+    0.421,
+    0.55
+   ],
+   "dictionary phone, consonant changes": [
+    0.355,
+    0.2857,
+    0.4324
+   ]
+  },
+  "TIMIT audio, hand labels, seed 0": {
+   "dictionary phone": [
+    0.2379,
+    0.1812,
+    0.2996
+   ],
+   "asked phone": [
+    0.5212,
+    0.4564,
+    0.5844
+   ],
+   "dictionary phone, consonant changes": [
+    0.2088,
+    0.1528,
+    0.2751
+   ]
+  },
+  "TIMIT audio, hand labels, seed 1": {
+   "dictionary phone": [
+    0.2515,
+    0.1939,
+    0.3115
+   ],
+   "asked phone": [
+    0.5106,
+    0.4465,
+    0.5719
+   ],
+   "dictionary phone, consonant changes": [
+    0.2135,
+    0.1562,
+    0.2797
+   ]
+  }
+ },
+ "written, differences": {
+  "dictionary labels - base": {
+   "dictionary phone": [
+    0.0985,
+    0.0656,
+    0.134
+   ],
+   "asked phone": [
+    -0.0273,
+    -0.0589,
+    0.0058
+   ],
+   "dictionary phone, consonant changes": [
+    0.082,
+    0.0426,
+    0.1226
+   ]
+  },
+  "TIMIT recognizer - base": {
+   "dictionary phone": [
+    -0.1258,
+    -0.1753,
+    -0.0779
+   ],
+   "asked phone": [
+    0.0545,
+    0.0179,
+    0.0931
+   ],
+   "dictionary phone, consonant changes": [
+    -0.1206,
+    -0.1754,
+    -0.0633
+   ]
+  },
+  "TIMIT audio, dictionary labels, seed 0 - TIMIT audio, hand labels, seed 0": {
+   "dictionary phone": [
+    0.1288,
+    0.0921,
+    0.1713
+   ],
+   "asked phone": [
+    -0.0424,
+    -0.0801,
+    -0.0048
+   ],
+   "dictionary phone, consonant changes": [
+    0.1253,
+    0.079,
+    0.1745
+   ]
+  },
+  "TIMIT audio, dictionary labels, seed 1 - TIMIT audio, hand labels, seed 1": {
+   "dictionary phone": [
+    0.1348,
+    0.0987,
+    0.1761
+   ],
+   "asked phone": [
+    -0.0242,
+    -0.0663,
+    0.0145
+   ],
+   "dictionary phone, consonant changes": [
+    0.1415,
+    0.0976,
+    0.1893
+   ]
+  }
+ },
+ "flagged": {
+  "base": [
+   0.1985,
+   0.1592,
+   0.2405
+  ],
+  "dictionary labels": [
+   0.4237,
+   0.3566,
+   0.4874
+  ],
+  "TIMIT recognizer": [
+   0.4379,
+   0.3721,
+   0.5007
+  ],
+  "base + TIMIT recognizer": [
+   0.4788,
+   0.4121,
+   0.5466
+  ],
+  "base + dictionary labels": [
+   0.4672,
+   0.3962,
+   0.5381
+  ],
+  "base + TIMIT audio, dictionary labels, seed 0": [
+   0.453,
+   0.3824,
+   0.5263
+  ],
+  "base + TIMIT audio, dictionary labels, seed 1": [
+   0.4333,
+   0.3659,
+   0.5008
+  ],
+  "base + TIMIT audio, hand labels, seed 0": [
+   0.45,
+   0.3841,
+   0.5157
+  ],
+  "base + TIMIT audio, hand labels, seed 1": [
+   0.4379,
+   0.3725,
+   0.5035
+  ]
+ },
+ "flagged, differences": {
+  "base + TIMIT recognizer - base": [
+   0.2803,
+   0.2201,
+   0.3401
+  ],
+  "base + dictionary labels - base": [
+   0.2687,
+   0.2092,
+   0.3295
+  ],
+  "base + TIMIT recognizer - base + dictionary labels": [
+   0.0116,
+   -0.0218,
+   0.0437
+  ],
+  "dictionary labels - base": [
+   0.2253,
+   0.1674,
+   0.2836
+  ],
+  "base + TIMIT audio, dictionary labels, seed 0 - base": [
+   0.2545,
+   0.1915,
+   0.3168
+  ],
+  "base + TIMIT audio, dictionary labels, seed 1 - base": [
+   0.2348,
+   0.1755,
+   0.296
+  ],
+  "base + TIMIT audio, hand labels, seed 0 - base": [
+   0.2515,
+   0.1949,
+   0.3113
+  ],
+  "base + TIMIT audio, hand labels, seed 1 - base": [
+   0.2394,
+   0.1839,
+   0.297
+  ],
+  "base + TIMIT audio, hand labels, seed 0 - base + TIMIT audio, dictionary labels, seed 0": [
+   -0.003,
+   -0.0343,
+   0.0304
+  ],
+  "base + TIMIT audio, hand labels, seed 1 - base + TIMIT audio, dictionary labels, seed 1": [
+   0.0045,
+   -0.0299,
+   0.037
+  ]
+ },
+ "thresholds": {
+  "base": [
+   5.8254
+  ],
+  "dictionary labels": [
+   2.9792,
+   2.9953,
+   3.02
+  ],
+  "TIMIT recognizer": [
+   5.7757
+  ],
+  "base + TIMIT recognizer": [
+   3.8745
+  ],
+  "base + dictionary labels": [
+   2.3256,
+   2.3206,
+   2.2995
+  ],
+  "base + TIMIT audio, dictionary labels, seed 0": [
+   4.6331
+  ],
+  "base + TIMIT audio, dictionary labels, seed 1": [
+   4.8293
+  ],
+  "base + TIMIT audio, hand labels, seed 0": [
+   4.8733
+  ],
+  "base + TIMIT audio, hand labels, seed 1": [
+   4.9101
+  ]
+ }
+}
